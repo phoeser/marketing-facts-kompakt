@@ -100,7 +100,10 @@
    "verwechslung": "",
    "studien": [
     "checkout-com-agentic-commerce-2026",
-    "forrester-agentic-commerce-2026"
+    "forrester-agentic-commerce-2026",
+    "allouah-ki-agenten-einkauf-2025",
+    "bitkom-digitaler-handel-2026",
+    "human-security-state-of-ai-traffic-2026"
    ],
    "folgen": [
     9
@@ -137,7 +140,10 @@
    "verwechslung": "Attribution ist nicht Inkrementalität – sie verteilt Erfolg, ohne zu prüfen, ob er ohne Werbung ausgeblieben wäre.",
    "studien": [
     "blake-nosko-tadelis-ebay-2014",
-    "gordon-et-al-facebook-experimente-2019"
+    "gordon-et-al-facebook-experimente-2019",
+    "hsieh-du-lu-smart-tv-single-source-2026",
+    "lambrecht-tucker-zhang-tv-online-substitution-2024",
+    "podscribe-performance-benchmark-q1-2026"
    ],
    "folgen": [
     10
@@ -160,7 +166,10 @@
     "arf-attention-validation-2024",
     "nelson-field-2020-attention-economy",
     "brightfish-aufmerksamkeit-medien-2018",
-    "vccp-amplified-1-5-sekunden-2025"
+    "vccp-amplified-1-5-sekunden-2025",
+    "eisend-humor-werbung-meta-2009",
+    "heath-nairn-bottomley-emotion-aufmerksamkeit-2009",
+    "dentsu-lumen-audio-attention-2023"
    ],
    "folgen": [
     5
@@ -180,7 +189,9 @@
    "verwechslung": "",
    "studien": [
     "iri-tropicana-redesign-2009",
-    "system1-tiktok-short-form-branding-study"
+    "system1-tiktok-short-form-branding-study",
+    "fehle-tsyplakov-zdorovtsov-super-bowl-stocks-2005",
+    "newstead-romaniuk-15-vs-30-sekunden-2010"
    ],
    "folgen": [
     13
@@ -267,7 +278,8 @@
    "verwechslung": "",
    "studien": [
     "otterly-chatgpt-ads-study-2026",
-    "similarweb-advertising-in-ai-2026"
+    "similarweb-advertising-in-ai-2026",
+    "kaiser-schulze-chatgpt-ads-rollout-2026"
    ],
    "folgen": [
     2,
@@ -289,7 +301,10 @@
     "ascarza-retention-futility-2018",
     "ascarza-iyengar-schleicher-proaktive-kuendigungspraevention-2016",
     "de-haan-verhoef-wiesel-feedback-metrics-retention-2015",
-    "romaniuk-sharp-2003-salience-defection"
+    "romaniuk-sharp-2003-salience-defection",
+    "einav-klopack-mahoney-selling-subscriptions-2025",
+    "fader-hardie-contractual-heterogeneity-2010",
+    "knox-van-oest-complaints-recovery-2014"
    ],
    "folgen": [
     29
@@ -330,7 +345,10 @@
    "verwechslung": "",
    "studien": [
     "fader-hardie-lee-counting-customers-bgnbd-2005",
-    "kumar-venkatesan-ibm-clv-2008"
+    "kumar-venkatesan-ibm-clv-2008",
+    "malthouse-blattberg-clv-prognose-2005",
+    "fader-hardie-contractual-heterogeneity-2010",
+    "donkers-verhoef-dejong-clv-versicherung-2007"
    ],
    "folgen": [
     29,
@@ -353,7 +371,10 @@
     "eu-sweep-dark-patterns-online-shops-2023",
     "eu-behavioural-study-unfair-practices-digital-2022",
     "mathur-et-al-dark-patterns-at-scale-2019",
-    "luguri-strahilevitz-shining-light-dark-patterns-2021"
+    "luguri-strahilevitz-shining-light-dark-patterns-2021",
+    "hils-woods-boehme-consent-management-2020",
+    "bielova-et-al-cookie-banner-design-2024",
+    "machuletz-boehme-consent-dialoge-default-2020"
    ],
    "folgen": [
     28
@@ -443,7 +464,8 @@
     "ravichandran-korula-google-cookies-publisher-revenue-2019",
     "google-privacy-preserving-signals-test-2024",
     "gu-johnson-kobayashi-cookies-field-experiment-2026",
-    "cma-privacy-sandbox-testing-summary-2025"
+    "cma-privacy-sandbox-testing-summary-2025",
+    "peukert-bechtold-batikas-kretschmer-dsgvo-spillover-2022"
    ],
    "folgen": [
     30
@@ -488,7 +510,10 @@
     "romaniuk-sharp-2003-salience-defection",
     "romaniuk-2022-category-entry-points-b2b",
     "romaniuk-sharp-2004-brand-salience",
-    "romaniuk-bogomolova-dallolmo-riley-2012-brand-image-usage"
+    "romaniuk-bogomolova-dallolmo-riley-2012-brand-image-usage",
+    "hartnett-kennedy-sharp-greenacre-creative-that-sells-2016",
+    "newstead-romaniuk-15-vs-30-sekunden-2010",
+    "varan-nenycz-thiel-kennedy-bellman-spotlaenge-2020"
    ],
    "folgen": [
     3,
@@ -513,7 +538,10 @@
     "aridor-che-salz-dsgvo-datenindustrie-2023",
     "johnson-shriver-goldberg-dsgvo-marktkonzentration-2023",
     "etracker-consent-benchmark-2025",
-    "nouwens-et-al-dark-patterns-consent-popups-2020"
+    "nouwens-et-al-dark-patterns-consent-popups-2020",
+    "hils-woods-boehme-consent-management-2020",
+    "kraft-skiera-koschella-att-opt-in-2023",
+    "bielova-et-al-cookie-banner-design-2024"
    ],
    "folgen": [
     30,
@@ -536,7 +564,10 @@
     "system1-busting-wear-out-myth-2023",
     "rab-system1-audio-effie-profit-2026",
     "dmexco-kantar-deutsche-werbung-2025",
-    "system1-fluent-devices-ipa-2019"
+    "system1-fluent-devices-ipa-2019",
+    "chandrasekaran-srinivasan-sihi-super-bowl-search-2018",
+    "pham-geuens-de-pelsmacker-ad-evoked-feelings-2013",
+    "hornik-miniero-werbeappelle-meta-2010"
    ],
    "folgen": [
     4,
@@ -625,7 +656,9 @@
    "studien": [
     "ipsos-werbung-ki-antworten-2026",
     "otterly-chatgpt-ads-study-2026",
-    "similarweb-advertising-in-ai-2026"
+    "similarweb-advertising-in-ai-2026",
+    "kaiser-schulze-chatgpt-ads-rollout-2026",
+    "se-ranking-ai-mode-anzeigen-2026"
    ],
    "folgen": [
     33,
@@ -648,7 +681,10 @@
     "chen-geo-dominate-ai-search-2025",
     "martinez-critical-survey-geo-2026",
     "aggarwal-geo-generative-engine-optimization-2024",
-    "chu-hou-2026-incumbent-advantage-llm"
+    "chu-hou-2026-incumbent-advantage-llm",
+    "chen-koudas-what-drives-ai-citations-2026",
+    "liu-et-al-fragility-ai-search-2026",
+    "pfrommer-ranking-manipulation-2024"
    ],
    "folgen": [
     31,
@@ -673,7 +709,10 @@
    "text": "Geo-Experimente brauchen keine Nutzerdaten und funktionieren auch für Offline-Medien. Bekannt ist das eBay-Experiment, bei dem Markensuchanzeigen in Teilen der USA abgeschaltet wurden – mit kaum messbarem Umsatzverlust.",
    "verwechslung": "",
    "studien": [
-    "blake-nosko-tadelis-ebay-2014"
+    "blake-nosko-tadelis-ebay-2014",
+    "coviello-gneezy-goette-edmunds-2017",
+    "stoller-plakatverbot-tabak-schweiz-2026",
+    "gabel-molitor-spann-prospektverbot-saarland-2024"
    ],
    "folgen": [
     10
@@ -740,7 +779,10 @@
     "beichert-bayerl-goldenberg-lanz-2024-revenue-influencer",
     "wies-bleier-edeling-2023-goldilocks-influencers",
     "pan-blut-ghiassaleh-lee-2025-influencer-meta-analysis",
-    "spoerl-wang-krause-henkel-2025-influencer-predictors"
+    "spoerl-wang-krause-henkel-2025-influencer-predictors",
+    "knoll-matthes-prominente-testimonials-meta-2017",
+    "brinson-lemon-bender-graham-podcast-psr-2023",
+    "scrunch-youtube-sponsoring-ki-2026"
    ],
    "folgen": [
     19
@@ -762,7 +804,10 @@
     "johnson-lewis-nubbemeyer-ghost-ads-2017",
     "gordon-et-al-facebook-experimente-2019",
     "blake-nosko-tadelis-ebay-2014",
-    "johnson-lewis-reiley-add-more-ads-2013"
+    "johnson-lewis-reiley-add-more-ads-2013",
+    "coviello-gneezy-goette-edmunds-2017",
+    "hsieh-du-lu-smart-tv-single-source-2026",
+    "lambrecht-tucker-zhang-tv-online-substitution-2024"
    ],
    "folgen": [
     10,
@@ -809,7 +854,9 @@
     "eisend-et-al-2020-disclosing-sponsored-content-meta",
     "koning-voorveld-2025-ai-disclosure-trust",
     "baek-kim-kim-2024-ai-disclosure-donation-ads",
-    "luo-et-al-chatbot-disclosure-2019"
+    "luo-et-al-chatbot-disclosure-2019",
+    "wojdynski-evans-native-ads-kennzeichnung-2016",
+    "medienanstalten-transparenz-check-podcasts-2022"
    ],
    "folgen": [
     14,
@@ -853,7 +900,10 @@
     "amsive-ai-overviews-brand-2025",
     "seer-aio-impact-ctr-2025",
     "ahrefs-ai-overviews-ctr-2026",
-    "sistrix-ai-overviews-deutschland-2026"
+    "sistrix-ai-overviews-deutschland-2026",
+    "ahrefs-ai-overview-trigger-2025",
+    "ahrefs-ai-overviews-markensuchen-2026",
+    "se-ranking-ai-overviews-ymyl-2024"
    ],
    "folgen": [
     12,
@@ -877,7 +927,8 @@
     "lewis-worn-out-or-just-getting-started-2015",
     "johnson-lewis-reiley-add-more-ads-2013",
     "tellis-effective-frequency-1997",
-    "baek-chen-ma-mitrofanov-email-frequency-2024"
+    "baek-chen-ma-mitrofanov-email-frequency-2024",
+    "zhang-kumar-cosguner-email-frequenz-2017"
    ],
    "folgen": [
     38,
@@ -921,7 +972,10 @@
     "morgan-rego-satisfaction-loyalty-metrics-2006",
     "van-doorn-leeflang-tijs-satisfaction-replication-2013",
     "keiningham-et-al-nps-longitudinal-2007",
-    "de-haan-verhoef-wiesel-feedback-metrics-retention-2015"
+    "de-haan-verhoef-wiesel-feedback-metrics-retention-2015",
+    "otto-szymanski-varadarajan-zufriedenheit-meta-2020",
+    "jacobson-mizik-zufriedenheit-fehlbewertung-2009",
+    "fornell-et-al-kundenzufriedenheit-aktienrendite-2006"
    ],
    "folgen": [
     27,
@@ -1051,7 +1105,9 @@
     "blake-nosko-tadelis-ebay-2014",
     "simonov-nosko-rao-brand-keywords-2018",
     "rutz-bucklin-generic-branded-spillover-2011",
-    "golden-horton-search-ads-wettbewerber-2021"
+    "golden-horton-search-ads-wettbewerber-2021",
+    "coviello-gneezy-goette-edmunds-2017",
+    "chan-kumar-ma-koehler-organic-rank-2012"
    ],
    "folgen": [
     10
@@ -1165,7 +1221,10 @@
     "romaniuk-2022-category-entry-points-b2b",
     "romaniuk-bogomolova-dallolmo-riley-2012-brand-image-usage",
     "ward-yang-romaniuk-beal-2020-brand-identity-elements",
-    "romaniuk-nenycz-thiel-2013-loyalty-associations"
+    "romaniuk-nenycz-thiel-2013-loyalty-associations",
+    "johar-pham-sponsorenerkennung-1999",
+    "hohenheim-voeth-wm-studie-2022",
+    "ipsos-wm-sponsorenkenntnis-2014"
    ],
    "folgen": [
     16,
@@ -1248,7 +1307,8 @@
     "ascarza-retention-futility-2018",
     "reichheld-sasser-zero-defections-1990",
     "reichheld-bain-brief-cutting-costs-2001",
-    "reichheld-schefter-e-loyalty-2000"
+    "reichheld-schefter-e-loyalty-2000",
+    "hydock-paharia-blair-brand-pick-a-side-2020"
    ],
    "folgen": [
     29
@@ -1270,7 +1330,10 @@
     "mertens-et-al-nudging-meta-2022",
     "maier-et-al-no-evidence-nudging-2022",
     "dellavigna-linos-nudge-units-2022",
-    "jachimowicz-et-al-defaults-meta-2019"
+    "jachimowicz-et-al-defaults-meta-2019",
+    "hallsworth-list-steuerbriefe-sozialnormen-2017",
+    "handel-traegheit-krankenversicherung-2013",
+    "hummel-maedche-nudging-effektstaerken-2019"
    ],
    "folgen": [
     21,
@@ -1293,7 +1356,9 @@
     "he-hollenbeck-proserpio-market-fake-reviews-2022",
     "spiegel-powerreviews-online-reviews-sales-2017",
     "luca-reviews-reputation-revenue-yelp-2016",
-    "floyd-online-reviews-retail-sales-meta-2014"
+    "floyd-online-reviews-retail-sales-meta-2014",
+    "gartner-digital-markets-making-the-list-2025",
+    "brightlocal-local-consumer-review-survey-2026"
    ],
    "folgen": [
     34
@@ -1338,7 +1403,9 @@
     "bleier-eisenbeiss-vertrauen-personalisierung-2015",
     "sahni-wheeler-chintagunta-email-2018",
     "mckinsey-value-of-personalization-2021",
-    "nobile-cantoni-personalisierung-2023"
+    "nobile-cantoni-personalisierung-2023",
+    "kim-kim-choi-push-personalisierung-2025",
+    "wattal-et-al-email-namensansprache-2012"
    ],
    "folgen": [
     8
@@ -1375,7 +1442,8 @@
    "verwechslung": "",
    "studien": [
     "bijmolt-van-heerde-pieters-price-elasticity-2005",
-    "sethuraman-tellis-briesch-advertising-elasticities-2011"
+    "sethuraman-tellis-briesch-advertising-elasticities-2011",
+    "cakir-balagtas-packungsverkleinerung-2014"
    ],
    "folgen": [
     24,
@@ -1398,7 +1466,10 @@
     "strulov-shlain-left-digit-bias-2023",
     "ariely-economist-decoy-2008",
     "escher-et-al-precise-price-endings-2026",
-    "blake-et-al-drip-pricing-stubhub-2021"
+    "blake-et-al-drip-pricing-stubhub-2021",
+    "anderson-simester-kundenverstimmung-2010",
+    "kahneman-knetsch-thaler-fairness-1986",
+    "atlas-bartels-periodische-preise-2018"
    ],
    "folgen": [
     25
@@ -1418,7 +1489,8 @@
    "text": "Programmatische Werbung ermöglicht Targeting in Echtzeit, bringt aber eine lange Kette von Zwischenhändlern mit sich. Untersuchungen wie die ISBA/PwC-Studie fanden, dass nur rund die Hälfte des Budgets bei den Medien ankommt und ein Teil gar nicht nachverfolgbar ist.",
    "verwechslung": "",
    "studien": [
-    "johnson-lewis-reiley-when-less-is-more-2017"
+    "johnson-lewis-reiley-when-less-is-more-2017",
+    "ahmad-sen-eesley-brynjolfsson-werbung-desinformation-2024"
    ],
    "folgen": [
     5
@@ -1462,7 +1534,10 @@
     "profound-ai-platform-citation-patterns-2025",
     "sistrix-ai-citation-drift-2026",
     "ahrefs-ai-mode-vs-ai-overviews-2025",
-    "semrush-most-cited-domains-ai-2025"
+    "semrush-most-cited-domains-ai-2025",
+    "chen-koudas-what-drives-ai-citations-2026",
+    "liu-et-al-fragility-ai-search-2026",
+    "yext-ai-citations-brand-managed-2025"
    ],
    "folgen": [
     35,
@@ -1485,7 +1560,8 @@
     "nijs-et-al-category-demand-promotions-2001",
     "ehrenberg-hammond-goodhardt-promotions-1994",
     "pauwels-hanssens-siddarth-promotions-2002",
-    "dekimpe-et-al-promotions-manufacturers-retailers-2003"
+    "dekimpe-et-al-promotions-manufacturers-retailers-2003",
+    "bawa-shoemaker-gratisproben-feldexperiment-2004"
    ],
    "folgen": [
     24
@@ -1504,7 +1580,8 @@
    "text": "Referenzpreise entstehen aus früheren Preisen, Konkurrenzangeboten oder Streichpreisen. Durchgestrichene Preise können Käufe deutlich steigern, weshalb das Recht sie regelt: In der EU muss als Bezug der niedrigste Preis der letzten 30 Tage angegeben werden.",
    "verwechslung": "",
    "studien": [
-    "kalyanaram-winer-reference-price-1995"
+    "kalyanaram-winer-reference-price-1995",
+    "kahneman-knetsch-thaler-fairness-1986"
    ],
    "folgen": [
     25,
@@ -1550,7 +1627,10 @@
     "klein-many-labs-1-2014",
     "hagger-et-al-ego-depletion-2016",
     "kristal-et-al-signing-first-replication-2020",
-    "hubbard-armstrong-replications-marketing-1994"
+    "hubbard-armstrong-replications-marketing-1994",
+    "kohavi-et-al-rounded-shapes-replikation-2026",
+    "bottomley-holden-markenerweiterung-generalisierung-2001",
+    "scheibehenne-greifeneder-todd-auswahlueberlastung-moderatoren-2009"
    ],
    "folgen": [
     21,
@@ -1637,7 +1717,8 @@
    "studien": [
     "leenheer-van-heerde-bijmolt-smidts-2007-self-selection",
     "allcott-site-selection-bias-2015",
-    "chen-evanschitzky-blut-2026-loyalty-program-meta-analysis"
+    "chen-evanschitzky-blut-2026-loyalty-program-meta-analysis",
+    "hsieh-du-lu-smart-tv-single-source-2026"
    ],
    "folgen": [
     18,
@@ -1660,7 +1741,9 @@
     "ahrefs-ai-brand-visibility-correlations-2025",
     "seer-brand-awareness-llm-visibility-2025",
     "sparktoro-gumshoe-ai-brand-recommendations-2026",
-    "martinez-measuring-geo-visibility-prompt-corpora-2026"
+    "martinez-measuring-geo-visibility-prompt-corpora-2026",
+    "kandpal-et-al-long-tail-knowledge-2023",
+    "mallen-et-al-popqa-2023"
    ],
    "folgen": [
     15,
@@ -1748,7 +1831,10 @@
     "allcott-opower-social-norms-2011",
     "goldstein-cialdini-griskevicius-hotel-handtuecher-2008",
     "bohner-schlueter-handtuch-replikation-2014",
-    "thinkbox-adnormal-behaviour-2022"
+    "thinkbox-adnormal-behaviour-2022",
+    "hallsworth-list-steuerbriefe-sozialnormen-2017",
+    "salganik-dodds-watts-musiklab-sozialer-einfluss-2006",
+    "cai-chen-fang-bestseller-liste-restaurant-2009"
    ],
    "folgen": [
     34,
@@ -1790,7 +1876,8 @@
    "verwechslung": "",
    "studien": [
     "ahrefs-schema-ai-citations-2026",
-    "williams-cook-fake-schema-test-2026"
+    "williams-cook-fake-schema-test-2026",
+    "chen-koudas-what-drives-ai-citations-2026"
    ],
    "folgen": [
     39
@@ -1812,7 +1899,9 @@
     "blake-nosko-tadelis-ebay-2014",
     "dinner-van-heerde-neslin-2014-cross-channel",
     "sparktoro-similarweb-zero-click-2026",
-    "sparktoro-datos-zero-click-2024"
+    "sparktoro-datos-zero-click-2024",
+    "coviello-gneezy-goette-edmunds-2017",
+    "chan-kumar-ma-koehler-organic-rank-2012"
    ],
    "folgen": [
     10,
@@ -1878,7 +1967,9 @@
     "bisbee-et-al-synthetic-replacements-2024",
     "gartner-b2b-buyer-survey-2024-erhebung",
     "chen-zhu-zheng-synthetic-users-fail-2026",
-    "ey-aaru-ai-simulation-wealth-2025"
+    "ey-aaru-ai-simulation-wealth-2025",
+    "johar-pham-sponsorenerkennung-1999",
+    "zawisza-lobban-implicit-gender-attitudes-ads-2015"
    ],
    "folgen": [
     11,
@@ -1939,7 +2030,8 @@
     "pechmann-stewart-wearin-wearout-review-1988",
     "chae-bruno-feinberg-wearout-or-weariness-2019",
     "kantar-wear-in-debate-2024",
-    "blair-advertising-wearin-wearout-1988"
+    "blair-advertising-wearin-wearout-1988",
+    "heath-nairn-bottomley-emotion-aufmerksamkeit-2009"
    ],
    "folgen": [
     38
@@ -1957,7 +2049,9 @@
    "kurz": "Bezahlte Werbekontakte, die nie ein Mensch gesehen hat – etwa durch Bots oder versteckte Anzeigen.",
    "text": "Werbebetrug reicht von Bot-Traffic über gefälschte Webseiten bis zu gestapelten, unsichtbaren Anzeigen. Schätzungen zum Umfang gehen weit auseinander und stammen häufig von Anbietern von Prüfdiensten.",
    "verwechslung": "",
-   "studien": [],
+   "studien": [
+    "ana-white-ops-bot-baseline-2014"
+   ],
    "folgen": [
     5
    ],
@@ -2001,7 +2095,9 @@
     "ahrefs-ai-overviews-ctr-2026",
     "seer-aio-impact-ctr-2025",
     "amsive-ai-overviews-brand-2025",
-    "sistrix-ai-overviews-deutschland-2026"
+    "sistrix-ai-overviews-deutschland-2026",
+    "wang-et-al-ai-search-referrals-2026",
+    "ahrefs-ai-vs-search-traffic-benchmark-2026"
    ],
    "folgen": [
     12
