@@ -83,3 +83,7 @@ footer nav a{color:var(--mute);margin-right:14px}
 .gbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:16px 0}
 .gbox h2{font-size:17px;margin:0 0 8px}.gbox ul{margin:0;padding-left:20px}.gbox li{margin:4px 0}
 .warn{border-left:3px solid #d8b44a}
+details.belege{margin:26px 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:4px 18px}
+details.belege summary{cursor:pointer;font-weight:700;padding:12px 0}
+details.belege ol{padding-left:22px;margin:4px 0 14px}details.belege li{margin:12px 0;font-size:15px}
+details.belege .bl{display:block;margin-top:3px}details.belege .an{display:block;color:var(--mute);font-size:13.5px;margin-top:3px}

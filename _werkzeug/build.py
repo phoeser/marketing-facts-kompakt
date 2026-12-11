@@ -311,9 +311,10 @@ for _n in ("studien.py", "studien.json"):
     if not os.path.exists(os.path.join(_hier, _n)):
         _r = urllib.request.Request("https://raw.githubusercontent.com/phoeser/marketing-facts-kompakt/main/_werkzeug/" + _n, headers={"User-Agent": "mfk-site-builder"})
         open(os.path.join(_hier, _n), "wb").write(urllib.request.urlopen(_r, timeout=60).read())
-for _n in ("glossar.py", "glossar.json"):
+for _n in ("glossar.py", "glossar.json", "belege.py"):
     if not os.path.exists(os.path.join(_hier, _n)):
         _r = urllib.request.Request("https://raw.githubusercontent.com/phoeser/marketing-facts-kompakt/main/_werkzeug/" + _n, headers={"User-Agent": "mfk-site-builder"})
         open(os.path.join(_hier, _n), "wb").write(urllib.request.urlopen(_r, timeout=60).read())
 exec(open(os.path.join(_hier, "studien.py"), encoding="utf-8").read())
 exec(open(os.path.join(_hier, "glossar.py"), encoding="utf-8").read())
+exec(open(os.path.join(_hier, "belege.py"), encoding="utf-8").read())

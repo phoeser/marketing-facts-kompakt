@@ -613,3 +613,7 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [Werbebetrug (Ad Fraud)](https://marketing-facts.de/glossar/ad-fraud/): Bezahlte Werbekontakte, die nie ein Mensch gesehen hat – etwa durch Bots oder versteckte Anzeigen.
 - [Werbeelastizität](https://marketing-facts.de/glossar/werbeelastizitaet/): Prozentuale Absatzänderung bei 1 % mehr Werbeausgaben.
 - [Zero-Click-Suche](https://marketing-facts.de/glossar/zero-click/): Suchanfragen, nach denen Nutzer auf kein Ergebnis klicken, weil die Antwort schon auf der Suchseite steht.
+
+## Belege je Folge
+
+- [Alle Aussagen der Podcastfolgen mit Quelle (JSON)](https://marketing-facts.de/folge/belege.json)
