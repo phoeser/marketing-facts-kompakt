@@ -351,7 +351,8 @@
   ],
   "verwandt": [
    "digital-fairness-act",
-   "nudging"
+   "nudging",
+   "default-effekt"
   ],
   "studien": [
    "eu-sweep-dark-patterns-online-shops-2023",
@@ -742,7 +743,8 @@
   ],
   "verwandt": [
    "engagement-rate",
-   "kennzeichnung-werbung"
+   "kennzeichnung-werbung",
+   "parasoziale-beziehung"
   ],
   "studien": [
    "beichert-bayerl-goldenberg-lanz-2024-revenue-influencer",
@@ -928,7 +930,8 @@
   ],
   "verwandt": [
    "nps",
-   "loyalitaet"
+   "loyalitaet",
+   "service-recovery-paradox"
   ],
   "studien": [
    "morgan-rego-satisfaction-loyalty-metrics-2006",
@@ -1270,7 +1273,8 @@
   ],
   "verwandt": [
    "replikationskrise",
-   "dark-patterns"
+   "dark-patterns",
+   "default-effekt"
   ],
   "studien": [
    "mertens-et-al-nudging-meta-2022",
@@ -1400,7 +1404,8 @@
   "verwandt": [
    "anchoring",
    "decoy-effekt",
-   "referenzpreis"
+   "referenzpreis",
+   "shrinkflation"
   ],
   "studien": [
    "strulov-shlain-left-digit-bias-2023",
@@ -1443,7 +1448,8 @@
   ],
   "verwandt": [
    "replikationskrise",
-   "meta-analyse"
+   "meta-analyse",
+   "p-hacking"
   ],
   "studien": [
    "scheibehenne-greifeneder-todd-choice-overload-2010",
@@ -1465,7 +1471,8 @@
   ],
   "verwandt": [
    "geo",
-   "ai-overviews"
+   "ai-overviews",
+   "ki-halluzination"
   ],
   "studien": [
    "profound-ai-platform-citation-patterns-2025",
@@ -1513,7 +1520,8 @@
   ],
   "verwandt": [
    "anchoring",
-   "preispsychologie"
+   "preispsychologie",
+   "preisfairness"
   ],
   "studien": [
    "kalyanaram-winer-reference-price-1995",
@@ -1554,7 +1562,8 @@
   ],
   "verwandt": [
    "publication-bias",
-   "mfk-score"
+   "mfk-score",
+   "auswahlueberlastung"
   ],
   "studien": [
    "klein-many-labs-1-2014",
@@ -2009,6 +2018,269 @@
    "sistrix-ai-overviews-deutschland-2026",
    "wang-et-al-ai-search-referrals-2026",
    "ahrefs-ai-vs-search-traffic-benchmark-2026"
+  ]
+ },
+ {
+  "id": "service-recovery-paradox",
+  "begriff": "Service-Recovery-Paradox",
+  "en": "Service Recovery Paradox",
+  "kurz": "Die Annahme, dass Kunden nach einer gut gelösten Panne zufriedener sind als ganz ohne Panne.",
+  "text": "Eine Meta-Analyse findet nach guter Wiedergutmachung zwar etwas höhere Zufriedenheit als ohne Panne, aber keinen Effekt auf Wiederkauf oder Weiterempfehlung. In großen Kundenbefragungen tritt das Paradox selten und nur schwach auf, und nach einer zweiten Panne verschwindet es. Gute Wiedergutmachung lohnt sich trotzdem, nur eben als Schadensbegrenzung, nicht als Loyalitätstreiber.",
+  "verwechslung": "Heißt nicht, dass Pannen gut fürs Geschäft sind. Besser als eine gut gelöste Panne ist meist gar keine.",
+  "folgen": [
+   70
+  ],
+  "verwandt": [
+   "kundenzufriedenheit",
+   "loyalitaet",
+   "churn"
+  ],
+  "studien": [
+   "de-matos-henrique-rossi-service-recovery-paradox-2007",
+   "michel-meuter-service-recovery-paradox-overrated-2008",
+   "maxham-netemeyer-multiple-service-failures-2002",
+   "magnini-et-al-service-recovery-paradox-myth-2007"
+  ]
+ },
+ {
+  "id": "shrinkflation",
+  "begriff": "Shrinkflation",
+  "en": "Shrinkflation",
+  "kurz": "Weniger Inhalt zum gleichen Preis: eine versteckte Preiserhöhung über die Packungsgröße.",
+  "text": "Kunden bemerken kleinere Packungen seltener als höhere Preise, weil sie Größenänderungen über mehrere Dimensionen schlecht einschätzen. Fällt es auf, gilt die Verkleinerung aber als unfairer als eine offene Preiserhöhung, weil sie als Täuschung empfunden wird. Ein klarer Hinweis auf der Packung gleicht diesen Unterschied in Experimenten weitgehend aus.",
+  "verwechslung": "Nicht zu verwechseln mit „Skimpflation“, bei der die Qualität statt der Menge sinkt.",
+  "folgen": [
+   54
+  ],
+  "verwandt": [
+   "preisfairness",
+   "preispsychologie",
+   "referenzpreis",
+   "preiselastizitaet"
+  ],
+  "studien": [
+   "evangelidis-shrinkflation-aversion-2024",
+   "zuehlsdorf-shrinkflation-vzbv-2024",
+   "cakir-balagtas-packungsverkleinerung-2014",
+   "ordabayeva-chandon-packungsgroesse-2013"
+  ]
+ },
+ {
+  "id": "markenerweiterung",
+  "begriff": "Markenerweiterung",
+  "en": "Brand Extension",
+  "kurz": "Eine etablierte Marke wird auf ein neues Produkt oder eine neue Kategorie übertragen.",
+  "text": "Über drei Jahrzehnte Forschung zeigen: Erfolg hängt vor allem davon ab, wie gut die Erweiterung zur Marke passt und wie stark die Ursprungsmarke ist. Beide Effekte sind solide, aber bescheiden, und sie unterscheiden sich nach Marke und Kultur. Eine schlecht passende Erweiterung kann auf die Ursprungsmarke zurückwirken, das passiert aber nur unter bestimmten Bedingungen.",
+  "verwechslung": "Markenerweiterung (neue Kategorie) ist nicht dasselbe wie Linienerweiterung (neue Sorte oder Größe in derselben Kategorie).",
+  "folgen": [
+   62
+  ],
+  "verwandt": [
+   "branding-werbung",
+   "mental-availability",
+   "meta-analyse"
+  ],
+  "studien": [
+   "peng-et-al-meta-markenerweiterung-2023",
+   "aaker-keller-markenerweiterung-1990",
+   "bottomley-holden-markenerweiterung-generalisierung-2001",
+   "voelckner-sattler-erfolgsfaktoren-markenerweiterung-2006",
+   "milberg-et-al-meta-negative-rueckwirkung-2023",
+   "loken-john-markenverwaesserung-1993"
+  ]
+ },
+ {
+  "id": "auswahlueberlastung",
+  "begriff": "Auswahlüberlastung",
+  "en": "Choice Overload",
+  "kurz": "Die These, dass zu viele Optionen Menschen vom Entscheiden oder Kaufen abhalten.",
+  "text": "Berühmt wurde die These durch die Marmeladen-Studie mit 6 statt 24 Sorten. Meta-Analysen über viele Experimente finden im Mittel aber praktisch keinen Effekt. Er tritt nur unter bestimmten Bedingungen auf, etwa bei komplexen Sortimenten, schwierigen Entscheidungen oder wenn man die Wahl begründen muss.",
+  "verwechslung": "Heißt nicht, dass ein kleineres Sortiment automatisch mehr verkauft. Entscheidend ist, wie leicht sich die Auswahl überblicken lässt.",
+  "folgen": [],
+  "verwandt": [
+   "replikationskrise",
+   "nudging",
+   "decoy-effekt"
+  ],
+  "studien": [
+   "scheibehenne-greifeneder-todd-choice-overload-2010",
+   "chernev-boeckenholt-goodman-choice-overload-2015",
+   "iyengar-lepper-jam-study-2000",
+   "iyengar-huberman-jiang-401k-fondsauswahl-2004",
+   "scheibehenne-greifeneder-todd-auswahlueberlastung-moderatoren-2009"
+  ]
+ },
+ {
+  "id": "default-effekt",
+  "begriff": "Default-Effekt",
+  "en": "Default Effect",
+  "kurz": "Menschen bleiben überwiegend bei der voreingestellten Option.",
+  "text": "Voreinstellungen gehören zu den stärksten Hebeln der Verhaltensökonomie: Ob automatisch gespart, ein Organspendeausweis angenommen oder Cookies akzeptiert werden, hängt stark davon ab, was voreingestellt ist. Die Effekte streuen aber, im Konsumbereich sind sie größer als anderswo. Trägheit kann Kunden auch schaden, etwa wenn sie in ungünstig gewordenen Tarifen bleiben.",
+  "verwechslung": "Ein Default, der Kunden gegen ihr Interesse festhält, kann rechtlich als Dark Pattern gelten.",
+  "folgen": [],
+  "verwandt": [
+   "nudging",
+   "dark-patterns",
+   "consent"
+  ],
+  "studien": [
+   "jachimowicz-et-al-defaults-meta-2019",
+   "johnson-goldstein-do-defaults-save-lives-2003",
+   "chetty-et-al-aktive-passive-sparer-daenemark-2014",
+   "handel-traegheit-krankenversicherung-2013",
+   "machuletz-boehme-consent-dialoge-default-2020"
+  ]
+ },
+ {
+  "id": "fresh-start-effekt",
+  "begriff": "Fresh-Start-Effekt",
+  "en": "Fresh Start Effect",
+  "kurz": "Nach markanten Zeitpunkten wie Neujahr, Monatsbeginn oder Geburtstag gehen Menschen eher neue Ziele an.",
+  "text": "Suchanfragen zu Diäten, Fitnessstudio-Besuche und Zielverträge steigen nach solchen Zeitmarken deutlich. Ob sich der Effekt für Kampagnen nutzen lässt, ist gemischt: Spar-Briefe mit Neuanfang-Bezug wirkten, Erinnerungen zur Medikamenteneinnahme dagegen nicht. Diesen Nullbefund veröffentlichten die Entdecker des Effekts selbst.",
+  "verwechslung": "Zeigt erhöhte Bereitschaft, Ziele anzugehen, nicht dass die Vorsätze auch durchgehalten werden.",
+  "folgen": [
+   42
+  ],
+  "verwandt": [
+   "nudging",
+   "personalisierung"
+  ],
+  "studien": [
+   "dai-milkman-riis-fresh-start-2014",
+   "beshears-dai-milkman-benartzi-fresh-start-savings-2021",
+   "dai-et-al-fresh-start-medication-2017",
+   "dai-milkman-riis-imperfections-2015",
+   "koo-dai-mai-song-anticipated-landmarks-2020"
+  ]
+ },
+ {
+  "id": "preisfairness",
+  "begriff": "Preisfairness",
+  "en": "Price Fairness",
+  "kurz": "Ob Kunden einen Preis oder eine Preisänderung als gerecht empfinden.",
+  "text": "Kunden akzeptieren eher, wenn gestiegene Kosten weitergegeben werden, als wenn ein Anbieter eine Nachfragespitze ausnutzt. Sie überschätzen meist die Gewinne von Unternehmen und halten Preise deshalb oft für zu hoch. Als unfair erlebte Preise kosten Umsatz: Wer kurz nach dem Kauf denselben Artikel günstiger sieht, kauft danach messbar weniger.",
+  "verwechslung": "Fair heißt nicht billig. Es geht um die wahrgenommene Begründung, nicht um die absolute Höhe.",
+  "folgen": [
+   54
+  ],
+  "verwandt": [
+   "shrinkflation",
+   "referenzpreis",
+   "preispsychologie"
+  ],
+  "studien": [
+   "kahneman-knetsch-thaler-fairness-1986",
+   "anderson-simester-kundenverstimmung-2010",
+   "bolton-warlop-alba-preisfairness-2003",
+   "evangelidis-shrinkflation-aversion-2024"
+  ]
+ },
+ {
+  "id": "ambush-marketing",
+  "begriff": "Ambush-Marketing",
+  "en": "Ambush Marketing",
+  "kurz": "Eine Marke ohne offizielle Sponsorenrechte erweckt bei einem Großereignis den Eindruck, Sponsor zu sein.",
+  "text": "Weil Menschen Sponsoren nicht genau erinnern, sondern rekonstruieren, halten sie große, thematisch passende Marken oft für Sponsoren, auch wenn diese gar keinen Vertrag haben. Bei Fußball-Weltmeisterschaften nannte regelmäßig ein Fünftel bis ein Viertel der Befragten in Deutschland Marken, die kein offizieller Partner waren. Offizielle Sponsoren mit wenig Bezug zum Sport bleiben dagegen oft unbekannt.",
+  "verwechslung": "Nicht jede Verwechslung ist Ambush-Marketing. Ein Teil entsteht ohne Zutun der Marke, einfach weil sie zum Thema passt.",
+  "folgen": [
+   64
+  ],
+  "verwandt": [
+   "imagetransfer",
+   "mental-availability",
+   "reichweite"
+  ],
+  "studien": [
+   "johar-pham-sponsorenerkennung-1999",
+   "ipsos-wm-sponsorenkenntnis-2014",
+   "hohenheim-voeth-wm-studie-2022",
+   "hive-wm-2026-medienwert-2026"
+  ]
+ },
+ {
+  "id": "imagetransfer",
+  "begriff": "Imagetransfer",
+  "en": "Image Transfer",
+  "kurz": "Beim Sponsoring gehen Eigenschaften des Events oder Teams auf die Marke über.",
+  "text": "Experimente zeigen, dass Sponsoring Marke und Event in der Wahrnehmung näher zusammenrückt, vor allem wenn beide funktional zusammenpassen. Über viele Studien geht eine gute Passung mit besserem Markenimage und höherer Kaufabsicht einher. Die Belege stammen allerdings überwiegend aus Befragungen und Laborversuchen, Umsatzeffekte sind kaum gemessen.",
+  "verwechslung": "Imagetransfer ist nicht dasselbe wie Bekanntheit. Eine Marke kann durch Sponsoring bekannter werden, ohne dass sich ihr Image ändert.",
+  "folgen": [
+   64
+  ],
+  "verwandt": [
+   "ambush-marketing",
+   "emotionale-werbung",
+   "branding-werbung"
+  ],
+  "studien": [
+   "liu-liu-meta-event-marken-fit-2025",
+   "gwinner-eaton-imagetransfer-sponsoring-1999",
+   "kwon-ratneshwar-kim-replikation-imagetransfer-2016"
+  ]
+ },
+ {
+  "id": "parasoziale-beziehung",
+  "begriff": "Parasoziale Beziehung",
+  "en": "Parasocial Relationship",
+  "kurz": "Eine einseitige, gefühlt persönliche Bindung des Publikums an Hosts oder Creator.",
+  "text": "Hörer und Follower erleben Hosts wie Bekannte, obwohl die Beziehung nur in eine Richtung läuft. Erste Studien zu Podcasts deuten an, dass Hörer mit enger Bindung Werbebotschaften des Hosts weniger kritisch prüfen. Die Befundlage ist noch dünn und beruht vor allem auf Befragungen und Textanalysen.",
+  "verwechslung": "Eine enge Bindung macht Werbung nicht automatisch wirksamer. Fühlen sich Hörer getäuscht, kann sie auch Vertrauen kosten.",
+  "folgen": [
+   60
+  ],
+  "verwandt": [
+   "influencer-marketing",
+   "kennzeichnung-werbung"
+  ],
+  "studien": [
+   "brinson-lemon-bender-graham-podcast-psr-2023",
+   "vilceanu-parasocial-podcast-reviews-2025"
+  ]
+ },
+ {
+  "id": "p-hacking",
+  "begriff": "p-Hacking",
+  "en": "p-Hacking",
+  "kurz": "Daten oder Testlaufzeit werden so lange angepasst, bis ein signifikantes Ergebnis erscheint.",
+  "text": "Im Marketing passiert das vor allem bei A/B-Tests, die abgebrochen werden, sobald das Dashboard einen Gewinner anzeigt. Das erhöht den Anteil falscher Gewinner deutlich. Hinzu kommt der „Fluch des Gewinners“: Wer nur die erfolgreichen Tests aufaddiert, überschätzt den Gesamteffekt systematisch.",
+  "verwechslung": "Kein Betrug im engeren Sinn. Meist entsteht p-Hacking aus gut gemeinten, aber unsauberen Testgewohnheiten.",
+  "folgen": [
+   56
+  ],
+  "verwandt": [
+   "publication-bias",
+   "replikationskrise",
+   "holdout",
+   "inkrementalitaet"
+  ],
+  "studien": [
+   "berman-pekelis-p-hacking-ab-tests-2018",
+   "lee-shen-winners-curse-airbnb-2018",
+   "georgiev-1001-ab-tests-2022"
+  ]
+ },
+ {
+  "id": "ki-halluzination",
+  "begriff": "KI-Halluzination",
+  "en": "AI Hallucination",
+  "kurz": "Ein Sprachmodell gibt plausibel klingende, aber falsche oder nicht belegte Inhalte aus.",
+  "text": "Für Marken heißt das: KI-Assistenten können falsche Preise, Produktmerkmale oder Fakten über ein Unternehmen verbreiten. Wie oft das passiert, hängt stark vom Modell und von der Aufgabe ab. Auch neuere Reasoning-Modelle sind nicht automatisch zuverlässiger, und zitierte Quellen decken nicht immer die Aussage.",
+  "verwechslung": "Eine Halluzination ist nicht dasselbe wie eine veraltete Information. Manchmal stimmt die Quelle nicht mehr, das Modell hat aber korrekt wiedergegeben.",
+  "folgen": [
+   41,
+   55
+  ],
+  "verwandt": [
+   "ki-quellenwahl",
+   "share-of-model",
+   "geo",
+   "ai-overviews"
+  ],
+  "studien": [
+   "vectara-hallucination-leaderboard-2026",
+   "searchable-ai-brand-misinformation-2026",
+   "newsguard-ai-false-claim-monitor-2025",
+   "samieyan-sahneh-multimodale-suche-2026"
   ]
  }
 ]

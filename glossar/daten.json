@@ -2,7 +2,7 @@
  "name": "MFK-Marketing-Glossar",
  "lizenz": "CC BY 4.0",
  "quelle": "https://marketing-facts.de/glossar/",
- "anzahl": 92,
+ "anzahl": 104,
  "begriffe": [
   {
    "id": "60-40-regel",
@@ -115,6 +115,29 @@
    "url": "https://marketing-facts.de/glossar/agentic-commerce/"
   },
   {
+   "id": "ambush-marketing",
+   "begriff": "Ambush-Marketing",
+   "en": "Ambush Marketing",
+   "kurz": "Eine Marke ohne offizielle Sponsorenrechte erweckt bei einem Großereignis den Eindruck, Sponsor zu sein.",
+   "text": "Weil Menschen Sponsoren nicht genau erinnern, sondern rekonstruieren, halten sie große, thematisch passende Marken oft für Sponsoren, auch wenn diese gar keinen Vertrag haben. Bei Fußball-Weltmeisterschaften nannte regelmäßig ein Fünftel bis ein Viertel der Befragten in Deutschland Marken, die kein offizieller Partner waren. Offizielle Sponsoren mit wenig Bezug zum Sport bleiben dagegen oft unbekannt.",
+   "verwechslung": "Nicht jede Verwechslung ist Ambush-Marketing. Ein Teil entsteht ohne Zutun der Marke, einfach weil sie zum Thema passt.",
+   "studien": [
+    "johar-pham-sponsorenerkennung-1999",
+    "ipsos-wm-sponsorenkenntnis-2014",
+    "hohenheim-voeth-wm-studie-2022",
+    "hive-wm-2026-medienwert-2026"
+   ],
+   "folgen": [
+    64
+   ],
+   "verwandt": [
+    "imagetransfer",
+    "mental-availability",
+    "reichweite"
+   ],
+   "url": "https://marketing-facts.de/glossar/ambush-marketing/"
+  },
+  {
    "id": "anchoring",
    "begriff": "Ankereffekt",
    "en": "Anchoring Effect",
@@ -179,6 +202,28 @@
     "wear-out"
    ],
    "url": "https://marketing-facts.de/glossar/aufmerksamkeit-werbung/"
+  },
+  {
+   "id": "auswahlueberlastung",
+   "begriff": "Auswahlüberlastung",
+   "en": "Choice Overload",
+   "kurz": "Die These, dass zu viele Optionen Menschen vom Entscheiden oder Kaufen abhalten.",
+   "text": "Berühmt wurde die These durch die Marmeladen-Studie mit 6 statt 24 Sorten. Meta-Analysen über viele Experimente finden im Mittel aber praktisch keinen Effekt. Er tritt nur unter bestimmten Bedingungen auf, etwa bei komplexen Sortimenten, schwierigen Entscheidungen oder wenn man die Wahl begründen muss.",
+   "verwechslung": "Heißt nicht, dass ein kleineres Sortiment automatisch mehr verkauft. Entscheidend ist, wie leicht sich die Auswahl überblicken lässt.",
+   "studien": [
+    "scheibehenne-greifeneder-todd-choice-overload-2010",
+    "chernev-boeckenholt-goodman-choice-overload-2015",
+    "iyengar-lepper-jam-study-2000",
+    "iyengar-huberman-jiang-401k-fondsauswahl-2004",
+    "scheibehenne-greifeneder-todd-auswahlueberlastung-moderatoren-2009"
+   ],
+   "folgen": [],
+   "verwandt": [
+    "replikationskrise",
+    "nudging",
+    "decoy-effekt"
+   ],
+   "url": "https://marketing-facts.de/glossar/auswahlueberlastung/"
   },
   {
    "id": "branding-werbung",
@@ -381,9 +426,32 @@
    ],
    "verwandt": [
     "digital-fairness-act",
-    "nudging"
+    "nudging",
+    "default-effekt"
    ],
    "url": "https://marketing-facts.de/glossar/dark-patterns/"
+  },
+  {
+   "id": "default-effekt",
+   "begriff": "Default-Effekt",
+   "en": "Default Effect",
+   "kurz": "Menschen bleiben überwiegend bei der voreingestellten Option.",
+   "text": "Voreinstellungen gehören zu den stärksten Hebeln der Verhaltensökonomie: Ob automatisch gespart, ein Organspendeausweis angenommen oder Cookies akzeptiert werden, hängt stark davon ab, was voreingestellt ist. Die Effekte streuen aber, im Konsumbereich sind sie größer als anderswo. Trägheit kann Kunden auch schaden, etwa wenn sie in ungünstig gewordenen Tarifen bleiben.",
+   "verwechslung": "Ein Default, der Kunden gegen ihr Interesse festhält, kann rechtlich als Dark Pattern gelten.",
+   "studien": [
+    "jachimowicz-et-al-defaults-meta-2019",
+    "johnson-goldstein-do-defaults-save-lives-2003",
+    "chetty-et-al-aktive-passive-sparer-daenemark-2014",
+    "handel-traegheit-krankenversicherung-2013",
+    "machuletz-boehme-consent-dialoge-default-2020"
+   ],
+   "folgen": [],
+   "verwandt": [
+    "nudging",
+    "dark-patterns",
+    "consent"
+   ],
+   "url": "https://marketing-facts.de/glossar/default-effekt/"
   },
   {
    "id": "digital-fairness-act",
@@ -625,6 +693,29 @@
    "url": "https://marketing-facts.de/glossar/esov/"
   },
   {
+   "id": "fresh-start-effekt",
+   "begriff": "Fresh-Start-Effekt",
+   "en": "Fresh Start Effect",
+   "kurz": "Nach markanten Zeitpunkten wie Neujahr, Monatsbeginn oder Geburtstag gehen Menschen eher neue Ziele an.",
+   "text": "Suchanfragen zu Diäten, Fitnessstudio-Besuche und Zielverträge steigen nach solchen Zeitmarken deutlich. Ob sich der Effekt für Kampagnen nutzen lässt, ist gemischt: Spar-Briefe mit Neuanfang-Bezug wirkten, Erinnerungen zur Medikamenteneinnahme dagegen nicht. Diesen Nullbefund veröffentlichten die Entdecker des Effekts selbst.",
+   "verwechslung": "Zeigt erhöhte Bereitschaft, Ziele anzugehen, nicht dass die Vorsätze auch durchgehalten werden.",
+   "studien": [
+    "dai-milkman-riis-fresh-start-2014",
+    "beshears-dai-milkman-benartzi-fresh-start-savings-2021",
+    "dai-et-al-fresh-start-medication-2017",
+    "dai-milkman-riis-imperfections-2015",
+    "koo-dai-mai-song-anticipated-landmarks-2020"
+   ],
+   "folgen": [
+    42
+   ],
+   "verwandt": [
+    "nudging",
+    "personalisierung"
+   ],
+   "url": "https://marketing-facts.de/glossar/fresh-start-effekt/"
+  },
+  {
    "id": "light-buyers",
    "begriff": "Gelegenheitskäufer",
    "en": "Light Buyers",
@@ -769,6 +860,28 @@
    "url": "https://marketing-facts.de/glossar/holdout/"
   },
   {
+   "id": "imagetransfer",
+   "begriff": "Imagetransfer",
+   "en": "Image Transfer",
+   "kurz": "Beim Sponsoring gehen Eigenschaften des Events oder Teams auf die Marke über.",
+   "text": "Experimente zeigen, dass Sponsoring Marke und Event in der Wahrnehmung näher zusammenrückt, vor allem wenn beide funktional zusammenpassen. Über viele Studien geht eine gute Passung mit besserem Markenimage und höherer Kaufabsicht einher. Die Belege stammen allerdings überwiegend aus Befragungen und Laborversuchen, Umsatzeffekte sind kaum gemessen.",
+   "verwechslung": "Imagetransfer ist nicht dasselbe wie Bekanntheit. Eine Marke kann durch Sponsoring bekannter werden, ohne dass sich ihr Image ändert.",
+   "studien": [
+    "liu-liu-meta-event-marken-fit-2025",
+    "gwinner-eaton-imagetransfer-sponsoring-1999",
+    "kwon-ratneshwar-kim-replikation-imagetransfer-2016"
+   ],
+   "folgen": [
+    64
+   ],
+   "verwandt": [
+    "ambush-marketing",
+    "emotionale-werbung",
+    "branding-werbung"
+   ],
+   "url": "https://marketing-facts.de/glossar/imagetransfer/"
+  },
+  {
    "id": "influencer-marketing",
    "begriff": "Influencer-Marketing",
    "en": "Influencer Marketing",
@@ -789,7 +902,8 @@
    ],
    "verwandt": [
     "engagement-rate",
-    "kennzeichnung-werbung"
+    "kennzeichnung-werbung",
+    "parasoziale-beziehung"
    ],
    "url": "https://marketing-facts.de/glossar/influencer-marketing/"
   },
@@ -890,6 +1004,31 @@
    "url": "https://marketing-facts.de/glossar/ki-werbung/"
   },
   {
+   "id": "ki-halluzination",
+   "begriff": "KI-Halluzination",
+   "en": "AI Hallucination",
+   "kurz": "Ein Sprachmodell gibt plausibel klingende, aber falsche oder nicht belegte Inhalte aus.",
+   "text": "Für Marken heißt das: KI-Assistenten können falsche Preise, Produktmerkmale oder Fakten über ein Unternehmen verbreiten. Wie oft das passiert, hängt stark vom Modell und von der Aufgabe ab. Auch neuere Reasoning-Modelle sind nicht automatisch zuverlässiger, und zitierte Quellen decken nicht immer die Aussage.",
+   "verwechslung": "Eine Halluzination ist nicht dasselbe wie eine veraltete Information. Manchmal stimmt die Quelle nicht mehr, das Modell hat aber korrekt wiedergegeben.",
+   "studien": [
+    "vectara-hallucination-leaderboard-2026",
+    "searchable-ai-brand-misinformation-2026",
+    "newsguard-ai-false-claim-monitor-2025",
+    "samieyan-sahneh-multimodale-suche-2026"
+   ],
+   "folgen": [
+    41,
+    55
+   ],
+   "verwandt": [
+    "ki-quellenwahl",
+    "share-of-model",
+    "geo",
+    "ai-overviews"
+   ],
+   "url": "https://marketing-facts.de/glossar/ki-halluzination/"
+  },
+  {
    "id": "ai-overviews",
    "begriff": "KI-Übersichten (AI Overviews)",
    "en": "AI Overviews, SGE",
@@ -983,7 +1122,8 @@
    ],
    "verwandt": [
     "nps",
-    "loyalitaet"
+    "loyalitaet",
+    "service-recovery-paradox"
    ],
    "url": "https://marketing-facts.de/glossar/kundenzufriedenheit/"
   },
@@ -1093,6 +1233,31 @@
     "ipa-databank"
    ],
    "url": "https://marketing-facts.de/glossar/brand-building-vs-activation/"
+  },
+  {
+   "id": "markenerweiterung",
+   "begriff": "Markenerweiterung",
+   "en": "Brand Extension",
+   "kurz": "Eine etablierte Marke wird auf ein neues Produkt oder eine neue Kategorie übertragen.",
+   "text": "Über drei Jahrzehnte Forschung zeigen: Erfolg hängt vor allem davon ab, wie gut die Erweiterung zur Marke passt und wie stark die Ursprungsmarke ist. Beide Effekte sind solide, aber bescheiden, und sie unterscheiden sich nach Marke und Kultur. Eine schlecht passende Erweiterung kann auf die Ursprungsmarke zurückwirken, das passiert aber nur unter bestimmten Bedingungen.",
+   "verwechslung": "Markenerweiterung (neue Kategorie) ist nicht dasselbe wie Linienerweiterung (neue Sorte oder Größe in derselben Kategorie).",
+   "studien": [
+    "peng-et-al-meta-markenerweiterung-2023",
+    "aaker-keller-markenerweiterung-1990",
+    "bottomley-holden-markenerweiterung-generalisierung-2001",
+    "voelckner-sattler-erfolgsfaktoren-markenerweiterung-2006",
+    "milberg-et-al-meta-negative-rueckwirkung-2023",
+    "loken-john-markenverwaesserung-1993"
+   ],
+   "folgen": [
+    62
+   ],
+   "verwandt": [
+    "branding-werbung",
+    "mental-availability",
+    "meta-analyse"
+   ],
+   "url": "https://marketing-facts.de/glossar/markenerweiterung/"
   },
   {
    "id": "brand-search",
@@ -1341,7 +1506,8 @@
    ],
    "verwandt": [
     "replikationskrise",
-    "dark-patterns"
+    "dark-patterns",
+    "default-effekt"
    ],
    "url": "https://marketing-facts.de/glossar/nudging/"
   },
@@ -1367,6 +1533,49 @@
     "social-proof"
    ],
    "url": "https://marketing-facts.de/glossar/online-bewertungen/"
+  },
+  {
+   "id": "p-hacking",
+   "begriff": "p-Hacking",
+   "en": "p-Hacking",
+   "kurz": "Daten oder Testlaufzeit werden so lange angepasst, bis ein signifikantes Ergebnis erscheint.",
+   "text": "Im Marketing passiert das vor allem bei A/B-Tests, die abgebrochen werden, sobald das Dashboard einen Gewinner anzeigt. Das erhöht den Anteil falscher Gewinner deutlich. Hinzu kommt der „Fluch des Gewinners“: Wer nur die erfolgreichen Tests aufaddiert, überschätzt den Gesamteffekt systematisch.",
+   "verwechslung": "Kein Betrug im engeren Sinn. Meist entsteht p-Hacking aus gut gemeinten, aber unsauberen Testgewohnheiten.",
+   "studien": [
+    "berman-pekelis-p-hacking-ab-tests-2018",
+    "lee-shen-winners-curse-airbnb-2018",
+    "georgiev-1001-ab-tests-2022"
+   ],
+   "folgen": [
+    56
+   ],
+   "verwandt": [
+    "publication-bias",
+    "replikationskrise",
+    "holdout",
+    "inkrementalitaet"
+   ],
+   "url": "https://marketing-facts.de/glossar/p-hacking/"
+  },
+  {
+   "id": "parasoziale-beziehung",
+   "begriff": "Parasoziale Beziehung",
+   "en": "Parasocial Relationship",
+   "kurz": "Eine einseitige, gefühlt persönliche Bindung des Publikums an Hosts oder Creator.",
+   "text": "Hörer und Follower erleben Hosts wie Bekannte, obwohl die Beziehung nur in eine Richtung läuft. Erste Studien zu Podcasts deuten an, dass Hörer mit enger Bindung Werbebotschaften des Hosts weniger kritisch prüfen. Die Befundlage ist noch dünn und beruht vor allem auf Befragungen und Textanalysen.",
+   "verwechslung": "Eine enge Bindung macht Werbung nicht automatisch wirksamer. Fühlen sich Hörer getäuscht, kann sie auch Vertrauen kosten.",
+   "studien": [
+    "brinson-lemon-bender-graham-podcast-psr-2023",
+    "vilceanu-parasocial-podcast-reviews-2025"
+   ],
+   "folgen": [
+    60
+   ],
+   "verwandt": [
+    "influencer-marketing",
+    "kennzeichnung-werbung"
+   ],
+   "url": "https://marketing-facts.de/glossar/parasoziale-beziehung/"
   },
   {
    "id": "penetration",
@@ -1456,6 +1665,29 @@
    "url": "https://marketing-facts.de/glossar/preiselastizitaet/"
   },
   {
+   "id": "preisfairness",
+   "begriff": "Preisfairness",
+   "en": "Price Fairness",
+   "kurz": "Ob Kunden einen Preis oder eine Preisänderung als gerecht empfinden.",
+   "text": "Kunden akzeptieren eher, wenn gestiegene Kosten weitergegeben werden, als wenn ein Anbieter eine Nachfragespitze ausnutzt. Sie überschätzen meist die Gewinne von Unternehmen und halten Preise deshalb oft für zu hoch. Als unfair erlebte Preise kosten Umsatz: Wer kurz nach dem Kauf denselben Artikel günstiger sieht, kauft danach messbar weniger.",
+   "verwechslung": "Fair heißt nicht billig. Es geht um die wahrgenommene Begründung, nicht um die absolute Höhe.",
+   "studien": [
+    "kahneman-knetsch-thaler-fairness-1986",
+    "anderson-simester-kundenverstimmung-2010",
+    "bolton-warlop-alba-preisfairness-2003",
+    "evangelidis-shrinkflation-aversion-2024"
+   ],
+   "folgen": [
+    54
+   ],
+   "verwandt": [
+    "shrinkflation",
+    "referenzpreis",
+    "preispsychologie"
+   ],
+   "url": "https://marketing-facts.de/glossar/preisfairness/"
+  },
+  {
    "id": "preispsychologie",
    "begriff": "Preispsychologie",
    "en": "Price Psychology, Behavioral Pricing",
@@ -1477,7 +1709,8 @@
    "verwandt": [
     "anchoring",
     "decoy-effekt",
-    "referenzpreis"
+    "referenzpreis",
+    "shrinkflation"
    ],
    "url": "https://marketing-facts.de/glossar/preispsychologie/"
   },
@@ -1519,7 +1752,8 @@
    ],
    "verwandt": [
     "replikationskrise",
-    "meta-analyse"
+    "meta-analyse",
+    "p-hacking"
    ],
    "url": "https://marketing-facts.de/glossar/publication-bias/"
   },
@@ -1545,7 +1779,8 @@
    ],
    "verwandt": [
     "geo",
-    "ai-overviews"
+    "ai-overviews",
+    "ki-halluzination"
    ],
    "url": "https://marketing-facts.de/glossar/ki-quellenwahl/"
   },
@@ -1590,7 +1825,8 @@
    ],
    "verwandt": [
     "anchoring",
-    "preispsychologie"
+    "preispsychologie",
+    "preisfairness"
    ],
    "url": "https://marketing-facts.de/glossar/referenzpreis/"
   },
@@ -1638,7 +1874,8 @@
    ],
    "verwandt": [
     "publication-bias",
-    "mfk-score"
+    "mfk-score",
+    "auswahlueberlastung"
    ],
    "url": "https://marketing-facts.de/glossar/replikationskrise/"
   },
@@ -1731,6 +1968,29 @@
    "url": "https://marketing-facts.de/glossar/selbstselektion/"
   },
   {
+   "id": "service-recovery-paradox",
+   "begriff": "Service-Recovery-Paradox",
+   "en": "Service Recovery Paradox",
+   "kurz": "Die Annahme, dass Kunden nach einer gut gelösten Panne zufriedener sind als ganz ohne Panne.",
+   "text": "Eine Meta-Analyse findet nach guter Wiedergutmachung zwar etwas höhere Zufriedenheit als ohne Panne, aber keinen Effekt auf Wiederkauf oder Weiterempfehlung. In großen Kundenbefragungen tritt das Paradox selten und nur schwach auf, und nach einer zweiten Panne verschwindet es. Gute Wiedergutmachung lohnt sich trotzdem, nur eben als Schadensbegrenzung, nicht als Loyalitätstreiber.",
+   "verwechslung": "Heißt nicht, dass Pannen gut fürs Geschäft sind. Besser als eine gut gelöste Panne ist meist gar keine.",
+   "studien": [
+    "de-matos-henrique-rossi-service-recovery-paradox-2007",
+    "michel-meuter-service-recovery-paradox-overrated-2008",
+    "maxham-netemeyer-multiple-service-failures-2002",
+    "magnini-et-al-service-recovery-paradox-myth-2007"
+   ],
+   "folgen": [
+    70
+   ],
+   "verwandt": [
+    "kundenzufriedenheit",
+    "loyalitaet",
+    "churn"
+   ],
+   "url": "https://marketing-facts.de/glossar/service-recovery-paradox/"
+  },
+  {
    "id": "share-of-model",
    "begriff": "Share of Model",
    "en": "Share of Model, AI Visibility",
@@ -1798,6 +2058,30 @@
     "share-of-market"
    ],
    "url": "https://marketing-facts.de/glossar/share-of-voice/"
+  },
+  {
+   "id": "shrinkflation",
+   "begriff": "Shrinkflation",
+   "en": "Shrinkflation",
+   "kurz": "Weniger Inhalt zum gleichen Preis: eine versteckte Preiserhöhung über die Packungsgröße.",
+   "text": "Kunden bemerken kleinere Packungen seltener als höhere Preise, weil sie Größenänderungen über mehrere Dimensionen schlecht einschätzen. Fällt es auf, gilt die Verkleinerung aber als unfairer als eine offene Preiserhöhung, weil sie als Täuschung empfunden wird. Ein klarer Hinweis auf der Packung gleicht diesen Unterschied in Experimenten weitgehend aus.",
+   "verwechslung": "Nicht zu verwechseln mit „Skimpflation“, bei der die Qualität statt der Menge sinkt.",
+   "studien": [
+    "evangelidis-shrinkflation-aversion-2024",
+    "zuehlsdorf-shrinkflation-vzbv-2024",
+    "cakir-balagtas-packungsverkleinerung-2014",
+    "ordabayeva-chandon-packungsgroesse-2013"
+   ],
+   "folgen": [
+    54
+   ],
+   "verwandt": [
+    "preisfairness",
+    "preispsychologie",
+    "referenzpreis",
+    "preiselastizitaet"
+   ],
+   "url": "https://marketing-facts.de/glossar/shrinkflation/"
   },
   {
    "id": "social-commerce",

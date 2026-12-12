@@ -741,9 +741,11 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [95:5-Regel](https://marketing-facts.de/glossar/95-5-regel/): Annahme aus dem B2B-Marketing, dass nur rund 5 % der potenziellen Kunden gerade kaufbereit sind.
 - [Adstock](https://marketing-facts.de/glossar/adstock/): Rechengröße im Marketing-Mix-Modell, die abbildet, wie Werbewirkung über die Zeit abklingt.
 - [Agentic Commerce](https://marketing-facts.de/glossar/agentic-commerce/): Einkaufen, bei dem KI-Agenten Produkte im Auftrag von Menschen suchen, vergleichen und bestellen.
+- [Ambush-Marketing](https://marketing-facts.de/glossar/ambush-marketing/): Eine Marke ohne offizielle Sponsorenrechte erweckt bei einem Großereignis den Eindruck, Sponsor zu sein.
 - [Ankereffekt](https://marketing-facts.de/glossar/anchoring/): Eine zuerst genannte Zahl beeinflusst nachfolgende Schätzungen und Zahlungsbereitschaft.
 - [Attribution](https://marketing-facts.de/glossar/attribution/): Zuordnung eines Kaufs oder Leads zu den Werbekontakten, die ihm vorausgingen.
 - [Aufmerksamkeit (Attention)](https://marketing-facts.de/glossar/aufmerksamkeit-werbung/): Wie lange und wie aktiv Menschen eine Anzeige tatsächlich anschauen.
+- [Auswahlüberlastung](https://marketing-facts.de/glossar/auswahlueberlastung/): Die These, dass zu viele Optionen Menschen vom Entscheiden oder Kaufen abhalten.
 - [Branding in der Werbung](https://marketing-facts.de/glossar/branding-werbung/): Wie klar erkennbar ist, von welcher Marke eine Werbung stammt.
 - [Buying Group (B2B-Einkaufsgremium)](https://marketing-facts.de/glossar/b2b-buying-group/): Die Gruppe von Personen, die in Unternehmen gemeinsam über einen Kauf entscheidet.
 - [Carryover-Effekt](https://marketing-facts.de/glossar/carryover/): Werbewirkung, die erst nach dem Werbezeitraum eintritt oder nachhallt.
@@ -753,6 +755,7 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [Closed-Loop-Messung](https://marketing-facts.de/glossar/closed-loop/): Messung, bei der Werbekontakt und Kauf in denselben Daten verbunden sind.
 - [Customer Lifetime Value (CLV)](https://marketing-facts.de/glossar/customer-lifetime-value/): Erwarteter Gesamtwert eines Kunden über die gesamte Kundenbeziehung.
 - [Dark Patterns](https://marketing-facts.de/glossar/dark-patterns/): Gestaltungstricks, die Nutzer zu Entscheidungen drängen, die sie sonst nicht treffen würden.
+- [Default-Effekt](https://marketing-facts.de/glossar/default-effekt/): Menschen bleiben überwiegend bei der voreingestellten Option.
 - [Digital Fairness Act](https://marketing-facts.de/glossar/digital-fairness-act/): Geplantes EU-Gesetz für faireren Verbraucherschutz im Onlinehandel.
 - [Distinctive Brand Assets](https://marketing-facts.de/glossar/distinctive-brand-assets/): Unverwechselbare Markenelemente wie Farbe, Form, Logo, Figur oder Klang, die ohne Markennamen auf die Marke verweisen.
 - [Double Jeopardy](https://marketing-facts.de/glossar/double-jeopardy/): Kleine Marken haben weniger Käufer – und diese Käufer sind ihnen auch noch etwas weniger treu.
@@ -763,17 +766,20 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [Emotionale Werbung](https://marketing-facts.de/glossar/emotionale-werbung/): Werbung, die über Gefühle statt über Argumente wirkt.
 - [Engagement-Rate](https://marketing-facts.de/glossar/engagement-rate/): Anteil der Interaktionen (Likes, Kommentare, Teilen) an Reichweite oder Followern.
 - [Excess Share of Voice (ESOV)](https://marketing-facts.de/glossar/esov/): Differenz zwischen Share of Voice und Marktanteil – positiv heißt: mehr Werbedruck als Marktanteil.
+- [Fresh-Start-Effekt](https://marketing-facts.de/glossar/fresh-start-effekt/): Nach markanten Zeitpunkten wie Neujahr, Monatsbeginn oder Geburtstag gehen Menschen eher neue Ziele an.
 - [Gelegenheitskäufer](https://marketing-facts.de/glossar/light-buyers/): Käufer, die eine Marke nur selten kaufen – sie machen bei den meisten Marken die Mehrheit aus.
 - [Generative Engine Advertising (GEA)](https://marketing-facts.de/glossar/gea/): Werbung in oder neben Antworten von KI-Assistenten.
 - [Generative Engine Optimization (GEO)](https://marketing-facts.de/glossar/geo/): Maßnahmen, damit Inhalte in Antworten von KI-Assistenten wie ChatGPT oder Perplexity auftauchen.
 - [Geo-Experiment](https://marketing-facts.de/glossar/geo-experiment/): Test, bei dem Werbung nur in ausgewählten Regionen läuft und mit Vergleichsregionen verglichen wird.
 - [GEO-Messung](https://marketing-facts.de/glossar/geo-messung/): Methoden, um die Sichtbarkeit einer Marke in KI-Antworten zu erfassen.
 - [Holdout-Gruppe](https://marketing-facts.de/glossar/holdout/): Zufällig ausgewählte Gruppe, die eine Maßnahme bewusst nicht bekommt – als Vergleich.
+- [Imagetransfer](https://marketing-facts.de/glossar/imagetransfer/): Beim Sponsoring gehen Eigenschaften des Events oder Teams auf die Marke über.
 - [Influencer-Marketing](https://marketing-facts.de/glossar/influencer-marketing/): Werbung über Personen mit eigener Reichweite in sozialen Medien.
 - [Inkrementalität](https://marketing-facts.de/glossar/inkrementalitaet/): Der zusätzliche Effekt, der ohne die Werbung nicht eingetreten wäre.
 - [IPA Databank](https://marketing-facts.de/glossar/ipa-databank/): Sammlung von Wirksamkeitsfallstudien aus den IPA Effectiveness Awards in Großbritannien.
 - [Kennzeichnung von Werbung](https://marketing-facts.de/glossar/kennzeichnung-werbung/): Pflicht, Werbung und bezahlte Inhalte als solche erkennbar zu machen.
 - [KI-generierte Werbung](https://marketing-facts.de/glossar/ki-werbung/): Werbemittel, die ganz oder teilweise mit generativer KI erstellt werden.
+- [KI-Halluzination](https://marketing-facts.de/glossar/ki-halluzination/): Ein Sprachmodell gibt plausibel klingende, aber falsche oder nicht belegte Inhalte aus.
 - [KI-Übersichten (AI Overviews)](https://marketing-facts.de/glossar/ai-overviews/): Von KI erzeugte Zusammenfassungen oberhalb der Suchergebnisse bei Google.
 - [Kontaktfrequenz](https://marketing-facts.de/glossar/frequenz/): Wie oft eine Person dieselbe Werbung in einem Zeitraum sieht.
 - [Kreation vs. Targeting](https://marketing-facts.de/glossar/kreation-vs-targeting/): Frage, ob der Werbeerfolg stärker von der Gestaltung oder von der Zielgruppenauswahl abhängt.
@@ -783,6 +789,7 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [llms.txt](https://marketing-facts.de/glossar/llms-txt/): Vorgeschlagene Textdatei, mit der Webseiten KI-Systemen ihre wichtigsten Inhalte strukturiert anbieten.
 - [Loyalitätsprogramme](https://marketing-facts.de/glossar/loyalitaetsprogramme/): Bonusprogramme, Punkte und Kundenkarten, die Wiederkauf belohnen sollen.
 - [Markenaufbau vs. Abverkauf](https://marketing-facts.de/glossar/brand-building-vs-activation/): Unterscheidung zwischen langfristiger Markenwirkung und kurzfristiger Aktivierung von Käufen.
+- [Markenerweiterung](https://marketing-facts.de/glossar/markenerweiterung/): Eine etablierte Marke wird auf ein neues Produkt oder eine neue Kategorie übertragen.
 - [Markensuche (Brand Search)](https://marketing-facts.de/glossar/brand-search/): Suchanzeigen auf den eigenen Markennamen.
 - [Markentreue (Loyalität)](https://marketing-facts.de/glossar/loyalitaet/): Neigung von Kunden, eine Marke wiederholt zu kaufen.
 - [Marketer-Blase](https://marketing-facts.de/glossar/marketer-bubble/): Abweichung zwischen dem, was Marketer über Kunden glauben, und dem, wie Kunden tatsächlich denken.
@@ -795,10 +802,13 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [Neukunden vs. Bestandskunden](https://marketing-facts.de/glossar/neukunden-vs-bestandskunden/): Die verbreitete Annahme, Neukundengewinnung sei fünf- bis siebenmal teurer als Kundenbindung.
 - [Nudging](https://marketing-facts.de/glossar/nudging/): Kleine Änderungen der Entscheidungsumgebung, die Verhalten ohne Zwang lenken sollen.
 - [Online-Bewertungen](https://marketing-facts.de/glossar/online-bewertungen/): Sternebewertungen und Rezensionen von Kunden auf Plattformen und Shops.
+- [p-Hacking](https://marketing-facts.de/glossar/p-hacking/): Daten oder Testlaufzeit werden so lange angepasst, bis ein signifikantes Ergebnis erscheint.
+- [Parasoziale Beziehung](https://marketing-facts.de/glossar/parasoziale-beziehung/): Eine einseitige, gefühlt persönliche Bindung des Publikums an Hosts oder Creator.
 - [Penetration (Käuferreichweite)](https://marketing-facts.de/glossar/penetration/): Anteil der Kategoriekäufer, die eine Marke in einem Zeitraum mindestens einmal kaufen.
 - [Personalisierung](https://marketing-facts.de/glossar/personalisierung/): Anpassung von Werbung, Angeboten oder Inhalten an einzelne Personen auf Basis von Daten.
 - [Physische Verfügbarkeit](https://marketing-facts.de/glossar/physische-verfuegbarkeit/): Wie leicht eine Marke dort zu finden und zu kaufen ist, wo Käufer suchen.
 - [Preiselastizität](https://marketing-facts.de/glossar/preiselastizitaet/): Wie stark die Nachfrage auf Preisänderungen reagiert.
+- [Preisfairness](https://marketing-facts.de/glossar/preisfairness/): Ob Kunden einen Preis oder eine Preisänderung als gerecht empfinden.
 - [Preispsychologie](https://marketing-facts.de/glossar/preispsychologie/): Wie die Darstellung eines Preises dessen Wahrnehmung beeinflusst.
 - [Programmatic Advertising](https://marketing-facts.de/glossar/programmatic/): Automatisierter Ein- und Verkauf von Werbeplätzen über Plattformen und Auktionen.
 - [Publication Bias](https://marketing-facts.de/glossar/publication-bias/): Studien mit spektakulären Ergebnissen werden eher veröffentlicht als solche ohne Effekt.
@@ -811,9 +821,11 @@ Hinweise zum Zitieren: Der MFK-Score bewertet die Belastbarkeit der Studie, nich
 - [Retargeting](https://marketing-facts.de/glossar/retargeting/): Erneutes Ansprechen von Personen, die schon Kontakt mit einer Marke oder Webseite hatten.
 - [ROI und ROAS](https://marketing-facts.de/glossar/roi-roas/): ROI misst Gewinn pro eingesetztem Euro, ROAS Umsatz pro Werbeeuro.
 - [Selbstselektion](https://marketing-facts.de/glossar/selbstselektion/): Verzerrung, weil Menschen sich selbst für eine Maßnahme entscheiden und sich dadurch von anderen unterscheiden.
+- [Service-Recovery-Paradox](https://marketing-facts.de/glossar/service-recovery-paradox/): Die Annahme, dass Kunden nach einer gut gelösten Panne zufriedener sind als ganz ohne Panne.
 - [Share of Model](https://marketing-facts.de/glossar/share-of-model/): Wie oft und wie positiv eine Marke in Antworten von KI-Sprachmodellen vorkommt.
 - [Share of Search](https://marketing-facts.de/glossar/share-of-search/): Anteil der Suchanfragen nach einer Marke an allen Markensuchen ihrer Kategorie.
 - [Share of Voice (SOV)](https://marketing-facts.de/glossar/share-of-voice/): Anteil einer Marke an den gesamten Werbeausgaben oder -kontakten ihrer Kategorie.
+- [Shrinkflation](https://marketing-facts.de/glossar/shrinkflation/): Weniger Inhalt zum gleichen Preis: eine versteckte Preiserhöhung über die Packungsgröße.
 - [Social Commerce](https://marketing-facts.de/glossar/social-commerce/): Kaufen direkt in sozialen Netzwerken, etwa über TikTok Shop oder Instagram.
 - [Social Proof](https://marketing-facts.de/glossar/social-proof/): Menschen orientieren sich am Verhalten und Urteil anderer.
 - [Sonic Branding](https://marketing-facts.de/glossar/sonic-branding/): Akustische Markenelemente wie Jingles, Sound-Logos oder Markenstimmen.
