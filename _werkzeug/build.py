@@ -77,61 +77,141 @@ for e in eps:
     e["slug"] = f"{e['n']:02d}"
 
 CSS = """
-:root{color-scheme:dark;--bg:#071012;--bg2:#0c1a1c;--card:#0f2124;--line:#1d3538;--ink:#eef5f2;--mute:#9fb6b0;--lime:#b8f040;--teal:#2fd3b2;--grad:linear-gradient(90deg,#b8f040,#2fd3b2)}
-:root[data-theme="light"]{color-scheme:light;--bg:#f6faf8;--bg2:#eaf3ef;--card:#fff;--line:#d5e4de;--ink:#0b1a1c;--mute:#4d6661;--lime:#4e8f00;--teal:#0f8f78;--grad:linear-gradient(90deg,#4e8f00,#0f8f78)}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+:root{color-scheme:dark;--bg:#071012;--bg2:#0c1a1c;--card:#0f2124;--card2:#13292c;--line:#1d3538;--ink:#eef5f2;--mute:#9fb6b0;--lime:#b8f040;--teal:#2fd3b2;--grad:linear-gradient(90deg,#b8f040,#2fd3b2);--glow1:rgba(184,240,64,.13);--glow2:rgba(47,211,178,.12);--shadow:0 18px 50px rgba(0,0,0,.35)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6faf8;--bg2:#eaf3ef;--card:#fff;--card2:#f1f7f4;--line:#d5e4de;--ink:#0b1a1c;--mute:#4d6661;--lime:#4e8f00;--teal:#0f8f78;--grad:linear-gradient(90deg,#4e8f00,#0f8f78);--glow1:rgba(78,143,0,.10);--glow2:rgba(15,143,120,.10);--shadow:0 14px 40px rgba(11,26,28,.10)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}img{height:auto;max-width:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:620px;z-index:-1;pointer-events:none;background:radial-gradient(600px 320px at 12% -40px,var(--glow1),transparent 70%),radial-gradient(640px 360px at 88% 0,var(--glow2),transparent 70%)}
 a{color:var(--teal)}a:hover{color:var(--lime)}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;gap:16px;height:60px}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:16px;height:62px}
 .brand{white-space:nowrap;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:.01em}
-.brand img{width:34px;height:34px;border-radius:7px}
+.brand img{width:34px;height:34px;border-radius:8px}
 .brand b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-nav.links{margin-left:auto;display:flex;gap:18px;font-size:15px}
-nav.links a{color:var(--mute);text-decoration:none}nav.links a:hover,nav.links a[aria-current]{color:var(--ink)}
-.hero{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center;padding:48px 0 40px}
-.hero img{width:100%;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:700;margin:0 0 6px}
-h1{font-size:44px;line-height:1.08;margin:0 0 14px;letter-spacing:-.01em}
-h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--mute);font-size:18px;margin:0 0 20px;max-width:56ch}
+nav.links{margin-left:auto;display:flex;gap:4px;font-size:15px}
+nav.links a{color:var(--mute);text-decoration:none;padding:6px 12px;border-radius:999px}
+nav.links a:hover{color:var(--ink);background:var(--card)}
+nav.links a[aria-current]{color:var(--ink);background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.theme{display:inline-flex;align-items:center;justify-content:center;flex:none;background:none;border:1px solid var(--line);color:var(--mute);border-radius:999px;width:36px;height:36px;cursor:pointer}
+.theme:hover{color:var(--ink);border-color:var(--teal)}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:700;margin:0 0 8px}
+.kicker a{color:inherit;text-decoration:none}
+h1{font-size:46px;line-height:1.06;margin:0 0 14px;letter-spacing:-.02em}
+h1 .g,.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);font-size:18.5px;margin:0 0 22px;max-width:58ch}
+h2{font-size:30px;margin:56px 0 18px;letter-spacing:-.015em;line-height:1.15}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:64px 0 20px}
+.sec-head h2{margin:0}.sec-head .kicker{margin-bottom:6px}.sec-head a{font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600;background:var(--card)}
-.btn:hover{border-color:var(--teal);color:var(--ink)}
-.btn.primary{background:var(--grad);color:#071012;border:0}
-h2{font-size:28px;margin:40px 0 18px;letter-spacing:-.01em}
-.ep{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
-.tile{width:120px;height:120px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;background:radial-gradient(circle at 25% 30%,#2a5a1c 0,transparent 55%),radial-gradient(circle at 80% 20%,#0f4a46 0,transparent 50%),#081214;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}.tile span{font-size:11px;letter-spacing:.2em;color:#b8f040;font-weight:700}.tile b{font-size:46px;line-height:1;background:linear-gradient(90deg,#b8f040,#2fd3b2);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}.tile i{font-style:normal;font-size:9px;letter-spacing:.12em;color:#cfe;opacity:.75;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:650;background:var(--card);cursor:pointer;font-family:inherit;transition:border-color .15s,transform .15s}
+.btn:hover{border-color:var(--teal);color:var(--ink);transform:translateY(-1px)}
+.btn.primary{background:var(--grad);color:#071012;border:0;box-shadow:0 8px 26px var(--glow1)}
+.btn.primary:hover{color:#071012}
+/* Startseite */
+.hero{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;padding:60px 0 24px}
+.hero .cover{position:relative}
+.hero .cover img{width:100%;display:block;border-radius:20px;box-shadow:var(--shadow);position:relative}
+.hero .cover::before{content:"";position:absolute;inset:-24px;border-radius:40px;background:radial-gradient(closest-side,var(--glow1),transparent);filter:blur(10px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 0;padding:0;list-style:none}
+.stats li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.stats a{text-decoration:none;color:inherit;display:block}
+.stats b{display:block;font-size:30px;line-height:1.1;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.02em}
+.stats span{font-size:14px;color:var(--mute)}
+.stats li:hover{border-color:var(--teal)}
+.feature{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.feature img{width:100%;display:block;border-radius:14px}
+.feature h3{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.feature h3 a{color:var(--ink);text-decoration:none}.feature h3 a:hover{color:var(--teal)}
+.feature h3 small{display:block;font-size:17px;font-weight:500;color:var(--mute);margin-top:4px}
+.feature p.t{color:var(--ink);opacity:.9;margin:8px 0 16px;font-size:16px}
+.badge{display:inline-block;color:#071012;background:var(--lime);border-radius:6px;padding:1px 8px;font-weight:800;font-size:12px;letter-spacing:.04em;margin-right:8px;vertical-align:1px}
 .meta{font-size:14px;color:var(--mute);margin:0 0 4px}
 .meta .new{color:#071012;background:var(--lime);border-radius:4px;padding:1px 6px;font-weight:700;margin-left:6px;font-size:12px}
-.ep h3{margin:0 0 6px;font-size:21px;line-height:1.25}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--teal);transform:translateY(-2px)}
+.card .ic{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--bg2);color:var(--lime);margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:19px}.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:18px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card .go{display:inline-block;margin-top:12px;font-size:14px;font-weight:650;color:var(--teal)}
+.eps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.ep{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;transition:border-color .15s}
+.ep:hover{border-color:var(--teal)}
+.tile{width:92px;height:92px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;background:radial-gradient(circle at 25% 30%,#2a5a1c 0,transparent 55%),radial-gradient(circle at 80% 20%,#0f4a46 0,transparent 50%),#081214;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.tile span{font-size:9px;letter-spacing:.2em;color:#b8f040;font-weight:700}
+.tile b{font-size:36px;line-height:1;background:linear-gradient(90deg,#b8f040,#2fd3b2);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.ep h3{margin:2px 0 4px;font-size:18px;line-height:1.28}
 .ep h3 a{color:var(--ink);text-decoration:none}.ep h3 a:hover{color:var(--teal)}
-.ep h3 small{display:block;font-weight:500;color:var(--mute);font-size:16px;margin-top:2px}
-.ep p.t{margin:0 0 10px;color:var(--ink);opacity:.9;font-size:16px}
-audio{width:100%;max-width:520px;height:40px;margin:4px 0 6px}
-.more{font-size:15px;font-weight:600;text-decoration:none}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.pill h3{margin:0 0 6px;font-size:18px}.pill p{margin:0;color:var(--mute);font-size:15px}
+.ep h3 small{display:block;font-weight:500;color:var(--mute);font-size:15px;margin-top:2px}
+.ep p.t{margin:0 0 10px;color:var(--mute);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ep .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.play{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:999px;padding:6px 14px 6px 8px;font:inherit;font-size:14px;font-weight:650;cursor:pointer}
+.play:hover{border-color:var(--teal)}
+.play i{width:24px;height:24px;border-radius:50%;background:var(--grad);display:inline-flex;align-items:center;justify-content:center;font-style:normal;color:#071012;font-size:10px}
+.play.on i::before{content:"❚❚";font-size:8px;letter-spacing:-1px}.play:not(.on) i::before{content:"▶";margin-left:2px}
+.more{font-size:14px;font-weight:650;text-decoration:none}
+.ep-more{margin-top:14px;text-align:center}
 .family{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.family .pill a{margin-right:12px;font-size:15px;font-weight:600}
-footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
-footer nav a{color:var(--mute);margin-right:14px}
-.article{max-width:720px}
-.article .head{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;padding:40px 0 10px}
-.article .head img{width:100%;border-radius:14px}
-.article h1{font-size:34px}
-.article h1 small{display:block;font-size:20px;font-weight:500;color:var(--mute);margin-top:8px;line-height:1.35}
+.family .pill a{margin-right:14px;font-size:15px;font-weight:650}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.pill h3{margin:0 0 6px;font-size:18px}.pill p{margin:0;color:var(--mute);font-size:15px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pillars .pill b{display:block;font-size:13px;letter-spacing:.14em;color:var(--lime);margin-bottom:6px}
+.ai{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:28px}
+.ai h2{margin:0 0 10px;font-size:26px}.ai p{color:var(--mute);margin:0 0 12px}
+.ai ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ai li{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.ai li b{display:block;color:var(--ink)}.ai li span{color:var(--mute);font-size:14px}
+.ai code{font-size:13.5px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:2px 8px;overflow-wrap:anywhere}
+/* Mini-Player */
+#mp{position:fixed;left:50%;bottom:14px;transform:translate(-50%,140%);width:min(720px,calc(100% - 24px));z-index:30;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:10px 14px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;transition:transform .25s,visibility .25s;visibility:hidden}
+#mp.on{transform:translate(-50%,0);visibility:visible}
+body.mp-on{padding-bottom:110px}
+#mp .tt{font-size:14px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mp .tt a{color:var(--ink);text-decoration:none}
+#mp audio{grid-column:1/-1;width:100%;height:36px;margin:0}
+#mp button{background:none;border:0;color:var(--mute);cursor:pointer;font-size:18px;line-height:1;padding:2px 4px}
+/* Folgenseite */
+.article{max-width:760px}
+.ep-head{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:center;padding:44px 0 20px}
+.ep-head img{width:100%;display:block;border-radius:16px;box-shadow:var(--shadow)}
+.ep-head h1{font-size:38px}
+.ep-head h1 small{display:block;font-size:20px;font-weight:500;color:var(--mute);margin-top:8px;line-height:1.35;letter-spacing:0}
+.player{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:6px 0 30px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.player audio{flex:1 1 320px;height:40px;margin:0}
 .article p{margin:0 0 16px}
+.article .intro p:first-child{font-size:19px;line-height:1.55}
+.article h2{font-size:22px;margin:34px 0 10px}
 .quellen{padding-left:20px;color:var(--mute);font-size:15px}.quellen li{margin-bottom:6px}
-.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;font-size:15px}
-.prose{max-width:720px;padding:36px 0}.prose h1{font-size:34px}.prose h2{font-size:21px;margin:28px 0 8px}
-.theme{display:inline-flex;align-items:center;justify-content:center;flex:none;background:none;border:1px solid var(--line);color:var(--mute);border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:15px}
-@media (max-width:720px){.hero{grid-template-columns:1fr;gap:22px;padding:28px 0}.hero img{max-width:220px}h1{font-size:34px}
-.ep{grid-template-columns:76px 1fr;gap:14px}.tile{width:76px;height:76px}.tile b{font-size:30px}.tile i{display:none}.tile span{font-size:9px}.pillars,.family{grid-template-columns:1fr}
-.article .head{grid-template-columns:1fr}.article .head img{max-width:220px}nav.links{gap:12px}.brand{font-size:15px}.brand img{width:28px;height:28px}nav.links .hide-s{display:none}}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:36px 0 0}
+.pager a,.pager span{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600}
+.pager a small{display:block;color:var(--mute);font-weight:500;font-size:13px;margin-bottom:2px}
+.pager a:hover{border-color:var(--teal)}.pager span{visibility:hidden}.pager a.nx{text-align:right}
+.prose{max-width:760px;padding:44px 0}.prose h1{font-size:38px}.prose h2{font-size:22px;margin:30px 0 8px}
+audio{width:100%;max-width:520px;height:40px}
+/* Fuß */
+footer{margin-top:80px;border-top:1px solid var(--line);padding:36px 0 44px;color:var(--mute);font-size:14px;background:linear-gradient(var(--bg),var(--bg2))}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;color:var(--ink);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--teal)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer .copy{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+@media (max-width:900px){.cards,.family,.pillars{grid-template-columns:1fr 1fr}.eps{grid-template-columns:1fr}.ai{grid-template-columns:1fr}}
+@media (max-width:720px){h1{font-size:34px}h2{font-size:25px}.hero{grid-template-columns:120px 1fr;gap:18px;padding:28px 0 8px;align-items:start}
+.hero .txt{display:contents}.hero .kicker{grid-column:2;align-self:center;margin:0}.hero h1,.hero .lead,.hero .btns{grid-column:1/-1}.hero h1{margin-top:6px}
+.stats{grid-template-columns:1fr 1fr}.stats b{font-size:26px}
+.feature{grid-template-columns:1fr;padding:16px}.feature img{max-width:180px}.feature h3{font-size:22px}
+.cards,.family,.pillars{grid-template-columns:1fr}.sec-head{margin-top:48px}
+.ep{grid-template-columns:64px 1fr;gap:12px;padding:14px}.tile{width:64px;height:64px;border-radius:12px}.tile b{font-size:26px}.tile span{font-size:7px}
+.ep-head{grid-template-columns:110px 1fr;gap:16px;padding:26px 0 14px}.ep-head h1{font-size:26px}.ep-head h1 small{font-size:16px}
+.pager{grid-template-columns:1fr}.pager span{display:none}.pager a.nx{text-align:left}
+footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}
+nav.links{gap:0}nav.links a{padding:6px 9px}.brand img{width:30px;height:30px}nav.links .hide-s{display:none}}
+@media (max-width:460px){.brand span{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 """
 
 THEME_JS = """<script>try{var t=localStorage.getItem('mfk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>"""
@@ -160,8 +240,12 @@ def page(title, desc, body, path="", og_img=None, cur="", depth=0):
 <nav class="links">{nav("./", "Folgen", "home")}{nav("studien/", "Studien", "studien")}{nav("glossar/", "Glossar", "glossar")}{nav("ueber/", "Über", "ueber", "hide-s")}{nav("./#weitere-podcasts", "Weitere Podcasts", "x", "hide-s")}</nav>
 <button class="theme" onclick="mfkTheme()" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap"><span>© 2026 Paul Höser · Marketing Facts Kompakt</span>
-<nav><a href="{RSS}">RSS</a><a href="{pre}studien/">Studien</a><a href="{pre}glossar/">Glossar</a><a href="{pre}ueber/">Über</a><a href="{pre}impressum/">Impressum</a><a href="{pre}datenschutz/">Datenschutz</a><a href="{pre}nutzungsbedingungen/">Nutzungsbedingungen</a></nav></div></footer>
+<footer><div class="wrap"><div class="cols">
+<div><a class="brand" href="{pre}./" style="margin-bottom:10px"><span>Marketing Facts <b>Kompakt</b></span></a><p style="margin:8px 0 0;max-width:38ch">Der Podcast, der Marketing-Weisheiten gegen die Studienlage prüft. Mit Studiendatenbank, Glossar und Belegen zu jeder Folge.</p></div>
+<div><h4>Entdecken</h4><ul><li><a href="{pre}./#folgen">Alle Folgen</a></li><li><a href="{pre}studien/">Studiendatenbank</a></li><li><a href="{pre}studien/methodik/">MFK-Score</a></li><li><a href="{pre}glossar/">Glossar</a></li><li><a href="{pre}ueber/">Über den Podcast</a></li></ul></div>
+<div><h4>Hören &amp; Rechtliches</h4><ul><li><a href="{SPOTIFY}" rel="noopener">Spotify</a></li><li><a href="{RSS}">RSS-Feed</a></li><li><a href="{pre}impressum/">Impressum</a></li><li><a href="{pre}datenschutz/">Datenschutz</a></li><li><a href="{pre}nutzungsbedingungen/">Nutzungsbedingungen</a></li></ul></div>
+</div><div class="copy">© 2026 Paul Höser · Marketing Facts Kompakt · Studiendatenbank und Glossar unter CC BY 4.0</div></div></footer>
+<div id="mp" aria-live="polite"><div class="tt"></div><button type="button" aria-label="Player schließen" onclick="mfkStop()">×</button><audio controls preload="none"></audio></div>
 {PLAYER_JS.format(pre=pre)}</body></html>"""
 
 
@@ -169,7 +253,7 @@ def plattformen():
     return f"""<div class="btns"><a class="btn primary" href="{SPOTIFY}" rel="noopener">▶ Auf Spotify hören</a><a class="btn" href="{RSS}">RSS-Feed</a></div>"""
 
 
-FAMILIE = """<section id="weitere-podcasts"><p class="kicker" style="margin-top:48px">Auch von Paul Höser</p><h2 style="margin-top:0">Weitere Podcasts</h2>
+FAMILIE = """<section id="weitere-podcasts"><div class="sec-head"><div><p class="kicker">Auch von Paul Höser</p><h2>Weitere Podcasts</h2></div></div>
 <div class="family">
 <div class="pill"><h3>KI News Kompakt</h3><p>Was in der KI-Welt wirklich passiert, montags bis freitags eingeordnet.</p><p style="margin-top:10px"><a href="https://open.spotify.com/show/2aoSg3uVbgoZe22oOwdLqp" rel="noopener">Spotify</a><a href="https://ki-news-kompakt.de" rel="noopener">Website</a></p></div>
 <div class="pill"><h3>Biohacking Kompakt</h3><p>Longevity und Biohacking, evidenzbasiert in zehn Minuten.</p><p style="margin-top:10px"><a href="https://open.spotify.com/show/033JO82L47Sg4YSmPYas0z" rel="noopener">Spotify</a><a href="https://biohackingkompakt.de" rel="noopener">Website</a></p></div>
@@ -184,29 +268,77 @@ def write(rel, content):
 
 
 # ---------- Startseite
-items = []
-for i, e in enumerate(eps):
-    teaser = e["text"][0] if e["text"] else ""
-    neu = '<span class="new">Neu</span>' if i == 0 else ""
+_hier0 = os.path.dirname(os.path.abspath(__file__))
+def _zaehle(name, fn):
+    try:
+        return fn(json.load(open(os.path.join(_hier0, name), encoding="utf-8")))
+    except Exception:
+        return None
+_veroeff_n = {e["n"] for e in eps}
+N_STUDIEN = _zaehle("studien.json", len)
+N_BEGRIFFE = _zaehle("glossar.json", len)
+N_BELEGE = _zaehle("belege.json", lambda b: sum(len(v.get("belege") or []) for k, v in b.items() if int(k) in _veroeff_n))
+
+ICON = {
+    "studien": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg>',
+    "glossar": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>',
+    "belege": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/></svg>',
+}
+
+def _ep_karte(e):
     unter = f"<small>{esc(e['unter'])}</small>" if e["unter"] else ""
-    items.append(f"""<article class="ep"><a class="tile" href="folge/{e['slug']}/" aria-label="Folge {e['n']}"><span>FOLGE</span><b>{e['n']}</b><i>MFK</i></a><div>
-<p class="meta">Folge {e['n']} · {e['datum']} · {e['min']} Min.{neu}</p>
+    teaser = e["text"][0] if e["text"] else ""
+    return f"""<article class="ep"><a class="tile" href="folge/{e['slug']}/" aria-label="Folge {e['n']}"><span>FOLGE</span><b>{e['n']}</b></a><div>
+<p class="meta">{e['datum']} · {e['min']} Min.</p>
 <h3><a href="folge/{e['slug']}/">{esc(e['kopf'])}{unter}</a></h3>
 <p class="t">{esc(teaser)}</p>
-<audio controls preload="none" src="{esc(e['mp3'])}"></audio><br><a class="more" href="folge/{e['slug']}/">Shownotes &amp; Quellen →</a></div></article>""")
+<div class="row"><button class="play" type="button" data-src="{esc(e['mp3'])}" data-title="Folge {e['n']}: {esc(e['kopf'])}" data-href="folge/{e['slug']}/"><i></i>Anhören</button><a class="more" href="folge/{e['slug']}/">Shownotes &amp; Belege →</a></div></div></article>"""
 
-home = f"""<section class="hero"><img src="{d['show_img']}" alt="Marketing Facts Kompakt – Podcast-Cover" width="260" height="260">
-<div><p class="kicker">Podcast · Neue Folgen montags und donnerstags</p><h1>Marketing Facts <span class="g">Kompakt</span></h1>
+neu = eps[0]
+neu_unter = f"<small>{esc(neu['unter'])}</small>" if neu["unter"] else ""
+neu_text = esc(neu["text"][0]) if neu["text"] else ""
+stats = [(len(eps), "Folgen", "#folgen")]
+if N_STUDIEN: stats.append((N_STUDIEN, "geprüfte Studien", "studien/"))
+if N_BELEGE: stats.append((N_BELEGE, "Belege zu den Folgen", f"folge/{neu['slug']}/#belege"))
+if N_BEGRIFFE: stats.append((N_BEGRIFFE, "Begriffe im Glossar", "glossar/"))
+stats_html = '<ul class="stats">' + "".join(f'<li><a href="{h}"><b>{n}</b><span>{t}</span></a></li>' for n, t, h in stats) + "</ul>"
+
+home = f"""<section class="hero"><div class="cover"><img src="{d['show_img']}" alt="Marketing Facts Kompakt – Podcast-Cover" width="300" height="300"></div>
+<div class="txt"><p class="kicker">Podcast · montags und donnerstags</p><h1>Marketing-Weisheiten im <span class="g">Faktencheck</span></h1>
 <p class="lead">Paul und Paula nehmen pro Folge eine verbreitete Marketing-Weisheit vor und schauen nach, was die Evidenz hergibt: welche Studie dahintersteckt, wie stark sie ist und wem die Zahl nützt. Ein Thema, ein Kernfakt, eine ehrliche Bilanz – in rund zehn Minuten.</p>
 {plattformen()}</div></section>
-<h2 id="folgen">Alle Folgen</h2>
-{''.join(items)}
-<h2>Worum es geht</h2>
-<div class="pillars">
-<div class="pill"><h3>Die Zahl</h3><p>Jede Folge startet mit einer Marketing-Weisheit, die auf Konferenzfolien steht – 95:5, 60/40, Double Jeopardy, Share of Search.</p></div>
-<div class="pill"><h3>Die Quelle</h3><p>Woher stammt sie, wer hat sie bezahlt, wie belastbar ist das Studiendesign? Herstellerzahlen nennen wir als solche.</p></div>
-<div class="pill"><h3>Die Bilanz</h3><p>Was bleibt übrig, was kannst du am Montag damit tun – und wo hören die Daten auf. Alle Quellen stehen in den Shownotes.</p></div>
+{stats_html}
+
+<div class="sec-head"><div><p class="kicker">Neueste Folge</p><h2>Gerade erschienen</h2></div></div>
+<article class="feature"><a href="folge/{neu['slug']}/"><img src="{neu['img']}" alt="Cover Folge {neu['n']}" width="220" height="220" loading="lazy"></a><div>
+<p class="meta"><span class="badge">NEU</span>Folge {neu['n']} · {neu['datum']} · {neu['min']} Min.</p>
+<h3><a href="folge/{neu['slug']}/">{esc(neu['kopf'])}{neu_unter}</a></h3>
+<p class="t">{neu_text}</p>
+<div class="btns"><button class="btn primary play-big" type="button" data-src="{esc(neu['mp3'])}" data-title="Folge {neu['n']}: {esc(neu['kopf'])}" data-href="folge/{neu['slug']}/">▶ Jetzt anhören</button><a class="btn" href="folge/{neu['slug']}/">Shownotes &amp; Belege</a></div></div></article>
+
+<div class="sec-head"><div><p class="kicker">Mehr als ein Podcast</p><h2>Alles zum Nachprüfen</h2></div></div>
+<div class="cards">
+<div class="card"><div class="ic">{ICON['studien']}</div><h3><a href="studien/">Studiendatenbank</a></h3><p>{N_STUDIEN or 'Hunderte'} Marketing-Studien mit Kernaussage, geprüften Zahlen, Einschränkungen und MFK-Score für die Belastbarkeit.</p><span class="go">Studien durchsuchen →</span></div>
+<div class="card"><div class="ic">{ICON['belege']}</div><h3><a href="folge/{neu['slug']}/#belege">Belege zu jeder Aussage</a></h3><p>Jede Zahl aus einer Folge mit Quelle, Link und Evidenzstufe – vom Feldexperiment bis zur Anbieterzahl.</p><span class="go">Beispiel ansehen →</span></div>
+<div class="card"><div class="ic">{ICON['glossar']}</div><h3><a href="glossar/">Marketing-Glossar</a></h3><p>{N_BEGRIFFE or 'Viele'} Fachbegriffe von Attribution bis Share of Search, kurz erklärt und mit Studien verknüpft.</p><span class="go">Zum Glossar →</span></div>
 </div>
+
+<div class="sec-head" id="folgen"><div><p class="kicker">Archiv</p><h2>Alle Folgen</h2></div><a href="{RSS}">RSS-Feed →</a></div>
+<div class="eps">{''.join(_ep_karte(e) for e in eps[1:])}</div>
+
+<div class="sec-head"><div><p class="kicker">So arbeiten wir</p><h2>Worum es geht</h2></div></div>
+<div class="pillars">
+<div class="pill"><b>01 · DIE ZAHL</b><h3>Eine Weisheit</h3><p>Jede Folge startet mit einer Marketing-Weisheit, die auf Konferenzfolien steht – 95:5, 60/40, Double Jeopardy, Share of Search.</p></div>
+<div class="pill"><b>02 · DIE QUELLE</b><h3>Die Studie dahinter</h3><p>Woher stammt sie, wer hat sie bezahlt, wie belastbar ist das Studiendesign? Herstellerzahlen nennen wir als solche.</p></div>
+<div class="pill"><b>03 · DIE BILANZ</b><h3>Was übrig bleibt</h3><p>Was bleibt übrig, was kannst du am Montag damit tun – und wo hören die Daten auf. Jede Aussage hat einen Beleg.</p></div>
+</div>
+
+<section class="ai" style="margin-top:64px"><div><p class="kicker">Für KI-Assistenten</p><h2>Auch in ChatGPT, Claude und Gemini</h2>
+<p>Studiendatenbank, Belege und Glossar lassen sich direkt aus dem KI-Assistenten abfragen – rein lesend, ohne Anmeldung, mit Score und Quelle in jeder Antwort.</p>
+<p>Endpunkt: <code>https://mcp.marketing-facts.de/mcp</code></p></div>
+<ul><li><b>ChatGPT</b><span>App „Marketing Facts Kompakt“ im App-Verzeichnis</span></li>
+<li><b>Claude</b><span>Als eigener Konnektor mit der Adresse oben oder als <a href="https://github.com/phoeser/marketing-facts-kompakt-plugin" rel="noopener">Plugin</a></span></li>
+<li><b>Gemini CLI</b><span>Als <a href="https://github.com/phoeser/marketing-facts-kompakt-plugin" rel="noopener">Erweiterung</a></span></li></ul></section>
 {FAMILIE}"""
 write("index.html", page("Marketing Facts Kompakt – der Podcast mit Paul & Paula",
                          "Relevante Marketing-Themen in zehn Minuten kompakt erklärt: Paul und Paula prüfen Marketing-Weisheiten gegen die Evidenz.",
@@ -223,20 +355,19 @@ for e in eps:
     paras = "".join(f"<p>{esc(t)}</p>" for t in e["text"])
     quellen = ("<h2>Quellen</h2><ul class=quellen>" + "".join(f"<li>{esc(q)}</li>" for q in e["quellen"]) + "</ul>") if e["quellen"] else ""
     pager = '<div class="pager">' + \
-        (f'<a href="../{prev_e["slug"]}/">← Folge {prev_e["n"]}: {esc(prev_e["kopf"])}</a>' if prev_e else "<span></span>") + \
-        (f'<a href="../{next_e["slug"]}/">Folge {next_e["n"]}: {esc(next_e["kopf"])} →</a>' if next_e else "<span></span>") + "</div>"
+        (f'<a href="../{prev_e["slug"]}/"><small>← Vorherige Folge</small>Folge {prev_e["n"]}: {esc(prev_e["kopf"])}</a>' if prev_e else "<span></span>") + \
+        (f'<a class="nx" href="../{next_e["slug"]}/"><small>Nächste Folge →</small>Folge {next_e["n"]}: {esc(next_e["kopf"])}</a>' if next_e else "<span></span>") + "</div>"
     ld = json.dumps({"@context": "https://schema.org", "@type": "PodcastEpisode", "episodeNumber": e["n"],
                      "name": e["title"], "datePublished": e["iso"], "url": f"{BASE}/folge/{e['slug']}/",
                      "description": e["text"][0] if e["text"] else "", "timeRequired": f"PT{e['min']}M",
                      "associatedMedia": {"@type": "MediaObject", "contentUrl": e["mp3"]},
                      "partOfSeries": {"@type": "PodcastSeries", "name": "Marketing Facts Kompakt", "url": BASE + "/"}},
                     ensure_ascii=False)
-    body = f"""<div class="article"><div class="head"><img src="{e['img']}" alt="Cover Folge {e['n']}" width="200" height="200">
-<div><p class="kicker">Folge {e['n']}</p><h1>{esc(e['kopf'])}{unter}</h1><p class="meta">{e['datum']} · {e['min']} Min. · mit Paul und Paula</p></div></div>
-<audio controls preload="none" src="{esc(e['mp3'])}" style="max-width:none"></audio>
-<p class="btns" style="margin:6px 0 26px"><a class="btn" href="{SPOTIFY}" rel="noopener">Auf Spotify hören</a></p>
-{paras}{quellen}{pager}
-<p style="margin-top:28px"><a href="../../">← Alle Folgen</a></p></div>
+    body = f"""<div class="article"><div class="ep-head"><img src="{e['img']}" alt="Cover Folge {e['n']}" width="220" height="220">
+<div><p class="kicker"><a href="../../#folgen">Folge {e['n']}</a></p><h1>{esc(e['kopf'])}{unter}</h1><p class="meta">{e['datum']} · {e['min']} Min. · mit Paul und Paula</p></div></div>
+<div class="player"><audio controls preload="none" src="{esc(e['mp3'])}"></audio><a class="btn" href="{SPOTIFY}" rel="noopener">Auf Spotify</a></div>
+<div class="intro">{paras}</div>{quellen}{pager}
+<p style="margin-top:28px"><a href="../../#folgen">← Alle Folgen</a></p></div>
 <script type="application/ld+json">{ld}</script>"""
     write(f"folge/{e['slug']}/index.html",
           page(f"Folge {e['n']}: {e['kopf']} – Marketing Facts Kompakt", e["text"][0] if e["text"] else e["title"], body,
@@ -297,7 +428,16 @@ write("nutzungsbedingungen/index.html", page("Nutzungsbedingungen – Marketing 
 write("404.html", page("Seite nicht gefunden – Marketing Facts Kompakt", "Diese Seite gibt es nicht.",
                        '<div class="prose"><h1>Diese Seite gibt es nicht.</h1><p><a href="/">Zu allen Folgen →</a></p></div>'))
 write("style.css", CSS.strip() + "\n")
-write("site.js", "function mfkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('mfk-theme',n)}catch(e){}}\ndocument.addEventListener('play',function(e){document.querySelectorAll('audio').forEach(function(a){if(a!==e.target)a.pause()})},true);\n")
+write("site.js", r"""function mfkTheme(){var r=document.documentElement,n=(r.getAttribute('data-theme')||'dark')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('mfk-theme',n)}catch(e){}}
+document.addEventListener('play',function(e){document.querySelectorAll('audio').forEach(function(a){if(a!==e.target)a.pause()})},true);
+(function(){var mp=document.getElementById('mp');if(!mp)return;var au=mp.querySelector('audio'),tt=mp.querySelector('.tt'),cur=null;
+function sync(){document.querySelectorAll('[data-src]').forEach(function(b){var on=b.dataset.src===cur&&!au.paused;b.classList.toggle('on',on);if(b.classList.contains('play-big'))b.textContent=on?'❚❚ Pause':'▶ Jetzt anhören'})}
+document.addEventListener('click',function(ev){var b=ev.target.closest('[data-src]');if(!b)return;ev.preventDefault();
+if(cur===b.dataset.src){au.paused?au.play():au.pause();return}
+cur=b.dataset.src;au.src=cur;tt.innerHTML='';var a=document.createElement('a');a.href=b.dataset.href;a.textContent=b.dataset.title;tt.appendChild(a);mp.classList.add('on');document.body.classList.add('mp-on');au.play()});
+['play','pause','ended'].forEach(function(t){au.addEventListener(t,sync)});
+window.mfkStop=function(){au.pause();mp.classList.remove('on');document.body.classList.remove('mp-on');cur=null;sync()};})();
+""")
 write(".nojekyll", "")
 urls = ["", "ueber/", "impressum/", "datenschutz/", "nutzungsbedingungen/"] + [f"folge/{e['slug']}/" for e in eps]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
