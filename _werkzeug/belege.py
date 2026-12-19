@@ -26,8 +26,12 @@ def _beleg_html(b):
     for l in b.get("links") or []:
         t = esc(l["text"])
         a = f'<a href="{esc(l["url"])}" rel="noopener">{t}</a>'
-        if t and t in beleg and a not in beleg:
-            beleg = beleg.replace(t, a, 1)
+        teile = _bre.split(r'(<a [^>]*>.*?</a>)', beleg)
+        for i, teil in enumerate(teile):
+            if t and not teil.startswith("<a ") and t in teil:
+                teile[i] = teil.replace(t, a, 1)
+                beleg = "".join(teile)
+                break
         else:
             rest.append(a)
     if rest:
