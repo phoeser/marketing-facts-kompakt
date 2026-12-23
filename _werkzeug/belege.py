@@ -13,14 +13,25 @@ try:
     if not _bos.path.isdir(_BDIR):
         _bos.makedirs(_BDIR, exist_ok=True)
         _r = urllib.request.Request("https://api.github.com/repos/phoeser/marketing-facts-kompakt/contents/_werkzeug/belege", headers={"User-Agent": "mfk-site-builder"})
-        for _e in _bjson.load(urllib.request.urlopen(_r, timeout=60)):
-            if _e.get("name", "").endswith(".json") and _e.get("download_url"):
-                _r2 = urllib.request.Request(_e["download_url"], headers={"User-Agent": "mfk-site-builder"})
-                open(_bos.path.join(_BDIR, _e["name"]), "wb").write(urllib.request.urlopen(_r2, timeout=60).read())
+        try:
+            _namen = [_e["name"] for _e in _bjson.load(urllib.request.urlopen(_r, timeout=60)) if _e.get("name", "").endswith(".json")]
+        except Exception:
+            _namen = [f"f{_e['n']}.json" for _e in eps]  # API gesperrt: je veröffentlichter Folge direkt probieren
+        for _name in _namen:
+            try:
+                _r2 = urllib.request.Request("https://raw.githubusercontent.com/phoeser/marketing-facts-kompakt/main/_werkzeug/belege/" + _name, headers={"User-Agent": "mfk-site-builder"})
+                _inhalt = urllib.request.urlopen(_r2, timeout=60).read()
+                if isinstance(_bjson.loads(_inhalt.decode("utf-8")), dict):
+                    open(_bos.path.join(_BDIR, _name), "wb").write(_inhalt)
+            except Exception:
+                pass
     for _n in sorted(_bos.listdir(_BDIR)):
         if _n.endswith(".json"):
-            _d = _bjson.load(open(_bos.path.join(_BDIR, _n), encoding="utf-8"))
-            _BELEGE[str(_d["nummer"])] = _d
+            try:
+                _d = _bjson.load(open(_bos.path.join(_BDIR, _n), encoding="utf-8"))
+                _BELEGE[str(_d["nummer"])] = _d
+            except Exception as _err:
+                print("Hinweis: Zusatzbeleg übersprungen:", _n, _err)
 except Exception as _err:
     print("Hinweis: Zusatzbelege nicht geladen:", _err)
 
