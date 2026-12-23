@@ -1,0 +1,261 @@
+{
+ "nummer": 28,
+ "thema": "Digital Fairness Act: Was die EU gegen Dark Patterns, Abo-Fallen und Influencer-Tricks vorschlägt",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "[VORSCHLAG] Status: Die Kommission hat am 11.11.2026 den Digital Fairness Act vorgelegt: COM(2026) 1100 final, Verfahren 2026/0356 (COD). Es ist eine Verordnung (direkt anwendbar), die die UGP-Richtlinie 2005/29/EG ersetzt und deren Inhalt samt „schwarzer Liste“ übernimmt. Mandat laut Begründung: „dark patterns, marketing by social media influencers, the addictive design of digital products and online profiling“.",
+   "beleg": "Kommission, Proposal for a Digital Fairness Act (PDF), S. 1–3 und Art. 38",
+   "links": [
+    {
+     "text": "Proposal for a Digital Fairness Act (PDF)",
+     "url": "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act_0.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft (pdftotext). Parallel vorgelegt: Richtlinie zur Vereinfachung des Verbraucherrechts (COM(2026) 1110) und Neufassung der CPC-Verordnung (COM(2026) 1120). Nur ein Vorschlag – Parlament und Rat können alles ändern."
+  },
+  {
+   "nr": "2",
+   "aussage": "[VORSCHLAG] Zeitplan: Inkrafttreten 20 Tage nach Veröffentlichung im Amtsblatt, Anwendung 12 Monate danach (Art. 40: „It shall apply from [12 months after the entry into force]“). Rat hat den Vorschlag am 12.11.2026 erhalten. Parlament: „preparatory phase“, kein Berichterstatter und kein Abstimmungstermin genannt.",
+   "beleg": "Vorschlag Art. 40 · Rat, ST 15798/26 ADD 1 (Anhänge) · EP Legislative Train „Digital Fairness Act“",
+   "links": [
+    {
+     "text": "Rat, ST 15798/26 ADD 1 (Anhänge)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15798-2026-ADD-1/en/pdf"
+    },
+    {
+     "text": "EP Legislative Train „Digital Fairness Act“",
+     "url": "https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Art. 40 und Ratsdokument am Original geprüft; Legislative Train über Abruf (Datum der Seite nicht ausgewiesen). Frühestes Inkrafttreten: offen. Eigene Einschätzung (nicht belegt): Bei üblicher Dauer des ordentlichen Gesetzgebungsverfahrens von eher 1,5 bis 2 Jahren wäre eine Anwendung nicht vor 2029 realistisch. Im Skript als „frühestens in einigen Jahren, wir schätzen nicht vor zweitausendneunundzwanzig“ formulieren, ausdrücklich als Schätzung."
+  },
+  {
+   "nr": "3",
+   "aussage": "[VORSCHLAG] Dark Patterns: Generalverbot (Art. 10 Abs. 1): Händler dürfen Online-Oberflächen nicht so gestalten, dass sie Verbraucher „likely to deceive or manipulate“. Dazu eine Liste von zehn Dark Patterns, die immer unlauter sind (Anhang I Teil III, Nr. 53–62): falsche Knappheits-/Beliebtheitsangaben, Dauer-Knappheitshinweise im Bestellprozess, vorausgewählte kostenpflichtige Extras, Ablehnen als „falsche Wahl“ darstellen (Confirmshaming), Scheinalternativlosigkeit, wiederholtes Nachfragen (Nagging), doppelte Verneinungen, Preis/Laufzeit/Verlängerung weniger prominent als anderes, Fake-Benachrichtigungen, Ablehnen/Widerrufen aufwendiger als nötig. Die Kommission darf die Liste per delegiertem Rechtsakt erweitern (Art. 10 Abs. 3).",
+   "beleg": "Vorschlag Art. 10, ErwG 51–52 · Anhang I Teil III in Ratsdokument ST 15798/26 ADD 1, S. 4–5",
+   "links": [
+    {
+     "text": "Ratsdokument ST 15798/26 ADD 1",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15798-2026-ADD-1/en/pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Neu gegenüber heute: Das DSA-Verbot (Art. 25 DSA) gilt nur für Plattformen; der DFA erfasst jeden Händler (ErwG 51). Für Listen-Praktiken muss keine Verhaltensverzerrung im Einzelfall nachgewiesen werden (so auch [Cooley, 15.12.2026](https://www.cooley.com/news/insight/2026/2026-12-15-eu-digital-fairness-act-how-businesses-can-address-dark-patterns), Kanzlei – Interesse: Mandantenakquise)."
+  },
+  {
+   "nr": "4",
+   "aussage": "[VORSCHLAG/BESCHLOSSEN] Preise und Zeitdruck: Fake-Befristung bleibt verboten (Anhang I Nr. 13, bisher UGP Anhang I Nr. 7, seit 2005). Neu: „nur für sehr kurze Zeit“ ohne Angabe der Dauer (Nr. 14); Preise ohne alle unvermeidbaren Gebühren bei der ersten Preisangabe („Drip Pricing“, Nr. 12); Preisvergleich mit einem Referenzpreis, der kein aktueller Preis eines klar benannten Wettbewerbers ist (Nr. 11). Eventtickets mit dynamischen Preisen: Zahl der Tickets zum beworbenen Preis und Höchstpreis angeben (Art. 18); virtuelle Warteschlange: Echtzeitpreis und Höchstpreis (Art. 19).",
+   "beleg": "Anhang I Nr. 11–14 (Ratsdokument ADD 1, S. 1–2) · Vorschlag Art. 18–19",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Nr. 11 vorsichtig auslegen: Wortlaut zielt auf Vergleiche mit Fremd-Referenzpreisen (z. B. „UVP“); das Verhältnis zur Preisangabenregel für eigene frühere Preise (30-Tage-Tiefstpreis) haben wir nicht geprüft. Im Skript nur „strengere Regeln für Vergleichspreise“, keine Detailauslegung. Verweis F25/F24."
+  },
+  {
+   "nr": "5",
+   "aussage": "[VORSCHLAG] Influencer-Marketing (Art. 11): Werbeabsicht bei jeder Kommunikation klar kennzeichnen, ausdrücklich mit „advertisement“ oder „commercial collaboration“; auf DSA-Plattformen über deren Kennzeichnungsfunktion. Verboten: direkte Kaufaufforderungen an Minderjährige, Werbung für Produkte mit Werbeverbot oder gefährliche Produkte. Neu für Marken: Wer Influencer beauftragt, muss vertraglich (oder anders, etwa bei Geschenken) sicherstellen, dass die Regeln eingehalten werden (Art. 11 Abs. 6, ErwG 56).",
+   "beleg": "Vorschlag Art. 11, ErwG 53–56",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Die deutschen Begriffe der Sprachfassung haben wir nicht gesehen – im Skript „Werbung“ bzw. „sinngemäß kommerzielle Zusammenarbeit“. Haftung der Marke bleibt, auch wenn Pflichten im Vertrag weitergereicht werden (ErwG 56). Verweis F19."
+  },
+  {
+   "nr": "6",
+   "aussage": "[VORSCHLAG] Personalisierte Werbung und Preise (Art. 12–13): Verbot gezielter Werbung auf Basis von Profiling bei (mit „reasonable certainty“ bekannten) Minderjährigen und mit sensiblen Daten (Art. 9 DSGVO). Personalisierte Preise sind nicht generell verboten, nur wenn sie Minderjährigen oder erkennbar verletzlichen Verbrauchern „reasonably likely“ schaden. ErwG 60: Studenten- und Seniorenrabatte bleiben erlaubt, ebenso Differenzierung nach „lawful, relevant, objective and transparent factors, such as evidence-based insurance risk“.",
+   "beleg": "Vorschlag Art. 12–13, ErwG 58–60",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Wichtig gegen Übertreibung: Kein allgemeines Verbot personalisierter Preise. Den Versicherungs-Halbsatz im Skript nicht bringen (Rechtscheck). Verweis F8 (Personalisierung), F25."
+  },
+  {
+   "nr": "7",
+   "aussage": "[VORSCHLAG] Süchtig machendes Design (Art. 17) und Ausgabentreiber (Art. 14–16): Händler, deren Produkte zu zwanghafter Nutzung verleiten können, müssen Abschaltknöpfe anbieten für: Autoplay/Endlos-Konsum, Benachrichtigungen ohne Bezug zur eigenen Aktivität, Belohnungen für regelmäßige Nutzung („Streaks“, Strafen bei Pause), Chatbot-Verhalten, das Beziehungen simuliert. Virtuelle Währungen: Euro-Gegenwert anzeigen; Lootboxen: Gewinnwahrscheinlichkeiten offenlegen, abschaltbar, für Minderjährige verboten; Pay-to-win für Minderjährige verboten.",
+   "beleg": "Vorschlag Art. 14–17, ErwG 61–66",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Für Erwachsene: abschaltbar, nicht standardmäßig aus (im Parlament fordern laut Legislative Train einige Abgeordnete „off by default“). Verhältnis zum parallel geplanten „EU KIDS Act“ (Minderjährige) beachten. Verweis F14 nur für den Chatbot-Aspekt."
+  },
+  {
+   "nr": "8",
+   "aussage": "[VORSCHLAG] Gratis-Test (Art. 20): Vor Ende eines Gratis-Tests muss der Händler auf einem dauerhaften Datenträger erinnern (Enddatum, Preis, Laufzeit, Kündigung). Ohne Erinnerung oder ohne ausdrückliche Zustimmung zum Bezahl-Abo ist der Verbraucher nicht gebunden („the consumer shall not be bound by the contract“, Art. 20 Abs. 2).",
+   "beleg": "Vorschlag Art. 20, ErwG 69",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Kernänderung: Aus „läuft automatisch weiter, wenn du nicht kündigst“ wird „läuft nur weiter, wenn du zustimmst“ (Opt-in). Bezug zu Zeile 18 (29 % erlebten ungewollten Übergang in Bezahl-Abo)."
+  },
+  {
+   "nr": "9",
+   "aussage": "[VORSCHLAG] Verlängerungs-Erinnerung (Art. 21–22): Verträge ab 6 Monaten: Erinnerung frühestens 1 Monat, spätestens 14 Tage vor automatischer Verlängerung; fehlt sie, kann der Kunde bis zur Erinnerung jederzeit kostenfrei kündigen. Nach Verlängerung auf unbestimmte Zeit: Kündigung jederzeit mit höchstens einem Monat Frist. Kurzverträge unter 6 Monaten: Erinnerung spätestens eine Woche vor der Verlängerung, mit der die Gesamtlaufzeit 6 Monate erreicht, oder vor der zehnten Verlängerung – je nachdem, was früher eintritt.",
+   "beleg": "Vorschlag Art. 21–22, ErwG 70–71",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Ausnahme in Art. 22 Abs. 4 für Wertpapier-Anlageverträge. In DE gilt für Verlängerung bereits § 309 Nr. 9 BGB (monatliche Kündbarkeit nach Verlängerung) – Vergleich nicht vertieft, im Skript weglassen."
+  },
+  {
+   "nr": "10",
+   "aussage": "[VORSCHLAG] Kündigungs- und Widerrufsfunktion, Mensch im Service (Art. 23–25): EU-weite Online-Kündigungsfunktion, beschriftet „terminate the contract here“, Bestätigung „confirm the contract termination“, Eingangsbestätigung binnen einer Woche – unabhängig davon, wie der Vertrag geschlossen wurde. Widerrufsfunktion (Art. 24) bündelt die seit 19.06.2026 geltende Pflicht. Art. 25: Auf Wunsch Kontakt zu einem Menschen im Kundenservice, „when other means are not effective“.",
+   "beleg": "Vorschlag Art. 23–25, ErwG 72–75",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Inhaltlich nah am deutschen § 312k BGB (Zeile 17). Für deutsche Händler ist der Button also wenig neu – neu ist die EU-weite Geltung und die Pflicht zum Menschen im Service. Keine Verweise auf F68."
+  },
+  {
+   "nr": "11",
+   "aussage": "[VORSCHLAG] KI-Agenten (Art. 26): Wer Verbrauchern automatisierte Systeme zum Vertragsschluss anbietet, muss beim ersten Einsatz eine Wahl erzwingen: alle Verträge bestätigen, nur bestimmte (z. B. mit Preisobergrenze) oder keine. Bezahlte Platzierungen oder Interessenkonflikte des Agenten müssen offengelegt werden und lösen immer eine Bestätigung aus. Händler dürfen Kunden nicht zwingen, Agenten zu nutzen.",
+   "beleg": "Vorschlag Art. 26",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Gilt nicht für Finanzdienstleistungen (Abs. 10). Nur kurz, Verweis F9."
+  },
+  {
+   "nr": "12",
+   "aussage": "[VORSCHLAG] Beweislast (Art. 34): Keine volle Beweislastumkehr, sondern Offenlegungspflicht: Hat ein Kläger die Wahrscheinlichkeit einer unlauteren Online-Praxis dargelegt oder hat die Behörde begründeten Verdacht, können Gerichte/Behörden vom Händler Belege zu „design, operation and impact on the behaviour of consumers“ verlangen. Verweigerung kann als Indiz für Unlauterkeit gewertet werden (Abs. 5).",
+   "beleg": "Vorschlag Art. 33–34, ErwG 84–85; Begründung S. 9: „The burden of proof is eased in technologically complex cases.“",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Praktisch heißt das: A/B-Test-Daten zu Gestaltungsvarianten können vorgelegt werden müssen. Geschäftsgeheimnisse werden geschützt (Abs. 3). Im Skript „erleichterte Beweisführung“, nicht „Beweislastumkehr“."
+  },
+  {
+   "nr": "13",
+   "aussage": "[VORSCHLAG] Bußgelder (Art. 35): Bei weitverbreiteten grenzüberschreitenden Verstößen müssen Mitgliedstaaten Höchstbußgelder von mindestens 4 % des Jahresumsatzes in den betroffenen Ländern vorsehen (mind. 2 Mio. € Höchstbetrag, wenn der Umsatz unbekannt ist). Die Kommission selbst soll in EU-weiten Fällen bis 6 % des weltweiten Jahresumsatzes verhängen können.",
+   "beleg": "Vorschlag Art. 30 Abs. 4, Art. 35, ErwG 93–96 · Factsheet Kommission, Nov. 2026 (PDF)",
+   "links": [
+    {
+     "text": "Factsheet Kommission, Nov. 2026 (PDF)",
+     "url": "https://www.dirittobancario.it/wp-content/uploads/2026/11/Consumer-Package-Factsheet-European-Commission-11-November-2026.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Die 4 % gibt es dem Grundsatz nach schon seit der Omnibus-Richtlinie 2019/2161; neu sind die direkten Kommissionsbefugnisse (setzen die neue CPC-Verordnung voraus). Factsheet über Drittseite gehostet."
+  },
+  {
+   "nr": "14",
+   "aussage": "[BEFUND, Kommissionsschätzung] Nutzen und Kosten: Entlastung der Verbraucher 13,7 Mrd. € pro Jahr (finanzieller Schaden plus Zeitverlust); 88,4 Mrd. € über 2025–2035. Wiederkehrende Kosten der Unternehmen 678 Mio. € pro Jahr (bereinigt um Überschneidungen; unbereinigt 1,2 Mrd. €). Der Regulatory Scrutiny Board gab eine positive Stellungnahme „with reservations“ und bemängelte u. a. „methodological shortcomings of quantifications, in particular of revenue effects for businesses“.",
+   "beleg": "Vorschlag, Begründung S. 8–10",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Interessenlage: Die Kommission begründet mit diesen Zahlen ihr eigenes Gesetz; ihr eigenes Prüfgremium hat die Methodik kritisiert. Die Folgenabschätzung SWD(2026) 1101 haben wir nicht gelesen. Im Skript als Modellschätzung kennzeichnen."
+  },
+  {
+   "nr": "15",
+   "aussage": "[BEFUND, nicht repräsentativ] Konsultation: 3.341 Antworten (17.07.–24.10.2025); eine Kampagne mit 1.594 Antworten separat ausgewertet. Von den übrigen 1.733: 72 % für neue verbindliche Regeln zu Dark Patterns, je 70 % zu süchtig machendem Design und unfairer Personalisierung, 68 % zu Influencer-Marketing. Großunternehmen stimmten je nach Praktik nur zu 14–22 % zu; KMU höher als Großunternehmen.",
+   "beleg": "Vorschlag, Begründung S. 7–8 und Fn. 24 · Kommission, Factual Summary Report, Ares(2025)11434262, 19.12.2025, PDF bei Table.Media",
+   "links": [
+    {
+     "text": "PDF bei Table.Media",
+     "url": "https://table.media/assets/europe/public_consultation_on_the_digital_fairness_act_factual_summary_report.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Prozentwerte am Vorschlag geprüft; die 14–22 % aus dem Factual Summary Report (am Stand 09/2026 geprüft). Bericht selbst: „cannot be considered as a representative sample“; 38 % der Verbraucherantworten aus NL, 13 % aus DE."
+  },
+  {
+   "nr": "16",
+   "aussage": "[INTERESSE] Erste Reaktionen: BEUC (EU-Verbraucherverband, 10.11.2026): „The Digital Fairness Act is a much-needed tool to give consumers back control of how much time and money they spend online.“ vzbv (10.11.2026, Ramona Pop): „ein wichtiger erster Schritt“, aber Zweifel, ob der Vorschlag „sein eigenes Ziel erreicht“; fordert u. a. verbraucherfreundliche Voreinstellungen als Standard. Bitkom (11.11.2026, Bernhard Rohleder): „verfolgt die richtigen Ziele, überzeugt in seiner jetzigen Form aber nicht“; fordert konsequentere Durchsetzung bestehender Regeln, auch gegenüber Drittstaaten-Anbietern. CCIA Europe, European Tech Alliance, ITI (11.11.2026): zusätzliche Komplexität, Überschneidungen, Rechtsunsicherheit.",
+   "beleg": "BEUC-PM 10.11.2026 · vzbv-Meldung · Bitkom-PI · MLex, 11.11.2026",
+   "links": [
+    {
+     "text": "BEUC-PM 10.11.2026",
+     "url": "https://www.beuc.eu/press-releases/eus-plan-tackle-manipulative-digital-practices-will-benefit-consumers"
+    },
+    {
+     "text": "vzbv-Meldung",
+     "url": "https://www.vzbv.de/meldungen/digital-fairness-act-faire-voreinstellungen-muessen-standard-sein"
+    },
+    {
+     "text": "Bitkom-PI",
+     "url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zum-Digital-Fairness-Act"
+    },
+    {
+     "text": "MLex, 11.11.2026",
+     "url": "https://www.mlex.com/mlex/articles/2549025"
+    }
+   ],
+   "stufe": "– (Interessen)",
+   "anmerkung": "BEUC, vzbv, Bitkom über Abruf der Originalseiten geprüft (Zitate wörtlich laut Abruf). Tech-Verbände nur aus zweiter Hand (MLex-Zusammenfassung, keine Originalzitate). Alle als Interessenvertreter kennzeichnen: Verbraucherverbände wollen mehr, Digitalwirtschaft weniger Regulierung. Muster wie in der Konsultation (Zeile 15)."
+  },
+  {
+   "nr": "17",
+   "aussage": "[BESCHLOSSEN] Was heute schon gilt: Fake-Befristung verboten seit 2005 (UGP-RL Anhang I Nr. 7; DE: UWG-Anhang). DSA Art. 25 verbietet Plattformen manipulative Gestaltung seit 17.02.2024. Kündigungsbutton DE seit 01.07.2022 (§ 312k BGB); BGH 22.05.2025, I ZR 161/24: auch bei automatisch endenden Abos mit Einmalzahlung. EU-Widerrufsbutton seit 19.06.2026 (Art. 11a VRRL). vzbv-Prüfung: konformer Kündigungsbutton bei 28 % (11/2022) bzw. 42 % (06/2023, 1.233 von 2.946) der Anbieterseiten.",
+   "beleg": "UGP-RL (EUR-Lex) · DSA (EUR-Lex) · RL 2023/2673 (EUR-Lex) · vzbv, 03.07.2023 (PDF) · BGH über Noerr, 15.07.2025",
+   "links": [
+    {
+     "text": "UGP-RL (EUR-Lex)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528"
+    },
+    {
+     "text": "DSA (EUR-Lex)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065"
+    },
+    {
+     "text": "RL 2023/2673 (EUR-Lex)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2673"
+    },
+    {
+     "text": "vzbv, 03.07.2023 (PDF)",
+     "url": "https://www.vzbv.de/sites/default/files/2023-07/23-07-03_Kurzpapier_1_Jahr_Kuendigungsbutton_freigegeben.pdf"
+    },
+    {
+     "text": "Noerr, 15.07.2025",
+     "url": "https://www.noerr.com/de/insights/kuendigungsbutton-im-onlinevertrieb-neue-rechtsprechung-des-bgh"
+    }
+   ],
+   "stufe": "– (Recht) / 3 (vzbv)",
+   "anmerkung": "Rechtstexte und vzbv am Original geprüft (Stand 09/2026); BGH-Urteil aus zweiter Hand. vzbv = Verbraucherverband (Interesse an Durchsetzung); neuere Vollerhebung nicht gefunden. Kernbotschaft: Vieles, was der DFA regelt, ist heute schon Pflicht."
+  },
+  {
+   "nr": "18",
+   "aussage": "[BEFUND] Fitness Check und Befragung: Verbraucherschaden „at least EUR 7.9 billion per year“. Befragung von 10.000 Verbrauchern in 10 Ländern inkl. DE: 61–66 % erlebten Knappheits-/Zeitdruck-Botschaften, 40 % fanden eine Abo-Kündigung wegen der Gestaltung „very difficult“, 29 % erlebten, dass ein Gratis-Test automatisch in ein Bezahl-Abo überging, 45 % sahen nicht klar gekennzeichnete Werbung.",
+   "beleg": "DG JUST, Präsentation IMCO 18.11.2024 (PDF), Folien 4–5 · Vorschlag, Begründung S. 1",
+   "links": [
+    {
+     "text": "Präsentation IMCO 18.11.2024 (PDF)",
+     "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/IMCO/DV/2024/11-18/Fitnesscheckresults_EN.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft (Stand 09/2026). Selbstauskunft, Modellschätzung; Auftraggeber Kommission."
+  },
+  {
+   "nr": "19",
+   "aussage": "[BEFUND] Verbreitung (Behörden und Forschung): EU-Sweep Online-Shops (veröffentlicht 30.01.2023): 148 von 399 Shops mit mindestens einem Dark Pattern, 42 mit Fake-Countdown-Timern. Influencer-Sweep (14.02.2024): 97 % von 576 Influencern posteten Werbung, nur 20 % kennzeichneten systematisch. Mathur et al. (2019), Crawl von ~11.000 Shopping-Seiten: 157 von 393 Countdown-Timern täuschend (rund 4 von 10).",
+   "beleg": "Kommission IP/23/418 · Kommission IP/24/708 · Mathur et al., „Dark Patterns at Scale“ (arXiv)",
+   "links": [
+    {
+     "text": "Kommission IP/23/418",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_23_418"
+    },
+    {
+     "text": "Kommission IP/24/708",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_708"
+    },
+    {
+     "text": "Mathur et al., „Dark Patterns at Scale“ (arXiv)",
+     "url": "https://arxiv.org/abs/1907.07032"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft (Stand 09/2026). Sweeps: keine Zufallsstichprobe, nur Verdachtsfälle. Mathur: US-lastig, nur Produktseiten."
+  },
+  {
+   "nr": "20",
+   "aussage": "[BEFUND] Wirkung: Luguri & Strahilevitz (2021), Studie 1 (n = 1.963, US): Zusage zu einem Zusatzprodukt 11,3 % ohne Tricks → 25,8 % mit milden → 41,9 % mit aggressiven Dark Patterns. Studie 2 (n = 3.777): Countdown-Timer ohne messbaren Effekt („did not have any significant impact on acceptance rates“, p = 0,78); versteckte Informationen dagegen 14,8 % → 30,1 %.",
+   "beleg": "Luguri, J. & Strahilevitz, L. J. (2021): Shining a Light on Dark Patterns. Journal of Legal Analysis 13(1), 43–109. OUP · Preprint-PDF",
+   "links": [
+    {
+     "text": "OUP",
+     "url": "https://academic.oup.com/jla/article/13/1/43/6180579"
+    },
+    {
+     "text": "Preprint-PDF",
+     "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/privacy/shining-a-light-on-dark-patterns.pdf"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Volltext geprüft (Stand 09/2026). Präregistrierte Online-Experimente, repräsentativ gewichtet, hypothetisches Produkt (Datenschutzdienst). Unabhängige Replikation nicht bekannt. Im Text der Autoren steht ein „228 %“-Anstieg – rechnerisch +128 % (Faktor 2,28). Nullbefund beim Timer ≠ Beweis der Wirkungslosigkeit."
+  }
+ ]
+}

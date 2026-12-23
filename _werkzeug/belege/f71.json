@@ -1,0 +1,238 @@
+{
+ "nummer": 71,
+ "thema": "Digital PR als GEO-Hebel: Wer in den Medien steht, steht in der KI",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Muck Rack, erste Ausgabe (Juli 2025): „More than 95% of links cited by AI are non-paid coverage“, „More than 89% of links cited by AI are earned media“, „over 27% of links are journalistic content“. Basis: über 1 Mio. Links aus ChatGPT (4o, 4o-mini), Gemini (Flash, Pro) und Claude (Sonnet, Haiku).",
+   "beleg": "Muck Rack: Generative Pulse / What is AI reading?, Juli 2025. PDF",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://cdn.muckrack.com/static/reports/MuckRack-GenerativePulse2025.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Anbieterzahl: Muck Rack verkauft PR-Software, das Ergebnis „Earned Media zählt“ ist sein Geschäftsmodell. Zahl der Prompts nicht angegeben, Prompts selbst nicht veröffentlicht."
+  },
+  {
+   "nr": "2",
+   "aussage": "Muck Rack, Dezember 2025: „82% of links cited come from earned media“, „Just under 25% of all links cited come from journalistic sources“. Pressemitteilungen „now account for 1% of citations, up from 0.2% in July“.",
+   "beleg": "Muck Rack: What is AI reading?, Dez. 2025. PDF",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://a.storyblok.com/f/285956001491051/f0e79f943b/muckrack-generativepulse2025-1.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Widerspruch im selben Bericht: An anderer Stelle stehen „about 94%“ nicht bezahlt und ein Anstieg der Pressemitteilungen von 1,2 % auf rund 6 %. Die Mai-Ausgabe (#3) nennt 1,2 % für Juli 2025 und 6 % für Dezember. Die 0,2 % deshalb nicht verwenden. Zeitraum Juli bis Dezember 2025, Modelle Gemini, Perplexity, Claude, ChatGPT."
+  },
+  {
+   "nr": "3",
+   "aussage": "Muck Rack, Mai 2026: 84 % der Zitate Earned Media (Spanne über drei Ausgaben 82–89 %), Journalismus 27 %, bezahlte und Advertorial-Inhalte „just 0.3% of citations“, Pressemitteilungen 1,1 %. Über 25 Mio. Links, 17 Branchen, ChatGPT, Claude, Gemini.",
+   "beleg": "Pressemitteilung GlobeNewswire, 07.05.2026 · Bericht Mai 2026 (PDF)",
+   "links": [
+    {
+     "text": "Pressemitteilung GlobeNewswire, 07.05.2026",
+     "url": "https://www.globenewswire.com/news-release/2026/05/07/3290268/0/en/generativ"
+    },
+    {
+     "text": "Bericht Mai 2026 (PDF)",
+     "url": "https://media.muckrack.com/documents/What_Is_AI_Reading__May_2026.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Laut Bericht fiel der Pressemitteilungsanteil vor allem, weil ChatGPT sie seltener zitiert. Zahl der Prompts und Erhebungszeitraum stehen nicht im Bericht."
+  },
+  {
+   "nr": "4",
+   "aussage": "Die Definition macht die Zahl: „Earned“ heißt bei Muck Rack alles, was nicht der Firma gehört, nach der gefragt wird, ausdrücklich auch Blogs und Inhalte anderer Firmen, dazu Wissenschaft, Behörden, Enzyklopädien und soziale Plattformen. „Owned“ ist nur der Inhalt der im Prompt genannten Marke. Owned plus Paid zusammen rund 16 %.",
+   "beleg": "wie #3, Bericht Mai 2026, Definitionsteil",
+   "links": [
+    {
+     "text": "Bericht Mai 2026",
+     "url": "https://media.muckrack.com/documents/What_Is_AI_Reading__May_2026.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft (zusammengefasste Fassung). Wichtigster Punkt fürs Skript: „84 % Earned“ heißt nicht „84 % Presse“. Presse/Journalismus ist rund ein Viertel. In der Branche Industrie/Manufacturing lagen Firmenblogs und -inhalte bei 36,6 % (Schnitt 24,0 %)."
+  },
+  {
+   "nr": "5",
+   "aussage": "Muck Rack, Oktober 2026: Journalismusanteil gesunken „from about 27% in May to 22%“, Owned von 13,7 % auf 15,2 % gestiegen, Earned/Drittquellen weiter rund 84 %, Paid 0,3 %. Basis laut Bericht über 40 Mio. Antworten, 207 Mio. Zitate, 1.020 Prompts je Anbieter (September-Erhebung). Den Rückgang treibe vor allem ChatGPT.",
+   "beleg": "Muck Rack, What is AI reading?, Okt. 2026, wiedergegeben bei Unite.AI",
+   "links": [
+    {
+     "text": "Unite.AI",
+     "url": "https://www.unite.ai/muck-rack-what-is-ai-reading-report-journalism-ai-citations-22-percent/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Aus zweiter Hand, Originalbericht nicht abgerufen. Trend fürs Skript: Presseanteil sinkt, Markenseiten legen leicht zu. Vor der Sendung (Mai 2027) prüfen, ob eine neuere Ausgabe vorliegt."
+  },
+  {
+   "nr": "6",
+   "aussage": "Aktualität: „56% of journalism citations by OpenAI were published in the last 12 months, compared to only 36% for Anthropic's models“ (Juli 2025). Im Dezember 2025: „The first 50% of citations are for articles published in the last 11 months.“ Bei Claude und ChatGPT rund 4 % aus der letzten Woche, rund 8 % aus dem letzten Monat.",
+   "beleg": "wie #1 und #2",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Fürs Skript: Pressearbeit hat ein Verfallsdatum, aber kein schnelles. Ältere Artikel bleiben zitierfähig."
+  },
+  {
+   "nr": "7",
+   "aussage": "Je Modell anders: ChatGPT zitiert in 96 % der Antworten (im Schnitt 5 Quellen, häufigste Domain Wikipedia), Gemini in 82 % (8 Quellen, Reddit), Claude in 55 % (13 Quellen, PubMed Central). Axios steht bei ChatGPT in 13 von 17 Branchen in den Top 3, NYT und Reuters in keiner.",
+   "beleg": "wie #3, GlobeNewswire 07.05.2026",
+   "links": [
+    {
+     "text": "GlobeNewswire 07.05.2026",
+     "url": "https://www.globenewswire.com/news-release/2026/05/07/3290268/0/en/generativ"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Axios hat einen Lizenzvertrag mit OpenAI (→ F35 #8 zum Muster Lizenz und Zitat). Ursache nicht belegt, nur nebeneinanderstellen."
+  },
+  {
+   "nr": "8",
+   "aussage": "Gegenbefund, größter Datensatz: In 11,84 Mrd. Zitaten (8 KI-Produkte, 29 Branchen, 16.04.–16.07.2026) sind Firmenwebsites mit rund 57 % die größte Quelle: „the biggest source of AI citations isn't the press or Reddit or YouTube; rather, it is a long tail of company websites.“ ChatGPT: Brand 47 %, Earned 30 % (höchster Earned-Wert aller Modelle). Gemini: Brand 69 %. AI Overviews: Earned 17,0 %.",
+   "beleg": "Profound: Where do AI citations come from?, 30.07.2026 · WARC-Bericht 01.09.2026",
+   "links": [
+    {
+     "text": "Where do AI citations come from?, 30.07.2026",
+     "url": "https://tryprofound.com/blog/where-do-ai-citations-come-from"
+    },
+    {
+     "text": "WARC-Bericht 01.09.2026",
+     "url": "https://www.warc.com/en/article/ai-cites-brand-websites-more-than-press-reddit-or-you-tube-029c7e9c6e4e4657b3a2a387ffa3c926"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Andere Definition: „Brand“ = „company-operated web properties of any company, not only the category owner's“. Was Muck Rack als Earned zählt (Seiten anderer Firmen), zählt Profound als Brand. Beide Studien widersprechen sich also nur scheinbar. Profound verkauft GEO-Monitoring. Beobachtungsdaten, ohne Region und Sprache."
+  },
+  {
+   "nr": "9",
+   "aussage": "Branche entscheidet: Pharma Earned 59 % (Median), Brand 33 %. Software/SaaS Earned nur 11,4 %. Marketing Brand 72 %, Cybersecurity Brand 74 %.",
+   "beleg": "wie #8",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Finanzen/Versicherungen nicht einzeln geprüft. Fürs Skript: Wo es um Gesundheit und Risiko geht, zählen Dritte mehr. Ob das für Versicherungen gilt, ist unbelegt."
+  },
+  {
+   "nr": "10",
+   "aussage": "Entdeckung von Marken: Bei über 500 Kaufabsichts-Fragen (GPT-5, Claude Sonnet 4.5, Perplexity Sonar) kamen 85 % der Markennennungen über fremde Domains, „only 13.2% of mentions came directly from the brands domain“. Knapp 90 % dieser Drittnennungen stammen aus Listen, Vergleichen oder Tests.",
+   "beleg": "AirOps: The influence of offsite signals in AI search, 17.10.2025",
+   "links": [
+    {
+     "text": "The influence of offsite signals in AI search, 17.10.2025",
+     "url": "https://www.airops.com/research/the-influence-of-offsite-signals-in-ai-search"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. 21.311 Markennennungen, B2B-Software-Kategorien (MarTech, Sales, HR, Produktivität). Titel sagt „85% of Brand Discovery“, gemessen sind Nennungen. Wichtig: Listicles und Vergleichsseiten sind meist kein Journalismus, sondern Content anderer Firmen."
+  },
+  {
+   "nr": "11",
+   "aussage": "Akademischer Gegencheck (Verweis): In einem Laborexperiment der Uni Toronto stammten bei US-Kauf-Prompts 81,9 % der Zitate aus Earned Media, 18,1 % von Markenseiten. Google lag bei 45,1 % Earned.",
+   "beleg": "Chen, M., Wang, X., Chen, K. & Koudas, N. (2025): Generative Engine Optimization: How to Dominate AI Search. arXiv 2509.08919 · MFK-Studiendatenbank chen-geo-dominate-ai-search-2025",
+   "links": [
+    {
+     "text": "arXiv 2509.08919",
+     "url": "https://arxiv.org/html/2509.08919v1"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Bereits in F15 und F35 verwendet, hier nur als „die Wissenschaft sieht die Richtung auch“ nennen. Kleines Prompt-Set (100 Prompts, 10 Kategorien), Preprint."
+  },
+  {
+   "nr": "12",
+   "aussage": "DACH, unabhängig: Bei Nachrichtenfragen auf Deutsch und Französisch waren 73,2 % der Quellen von ChatGPT und 66,5 % von Perplexity journalistisch. Bei Schweiz-spezifischen Fragen kamen 36,7 % (ChatGPT) bzw. 47,1 % (Perplexity) der Zitate von Schweizer Medien, sonst unter 5 %. Firmenquellen bei Perplexity: 6,4 %.",
+   "beleg": "Vogler, D., Udris, L., Reveilhac, M. & Eisenegger, M. (2025): Quellen von KI-Chatbots. fög – Universität Zürich, Jahrbuch Qualität der Medien, Studie 4/2025. PDF",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://www.foeg.uzh.ch/dam/jcr:d0d4ecdb-0226-4f5f-be78-a5658c07c5e4/JB_2025_Studie_IV_Quellen%20von%20KI-Chatbots_final.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. 5.313 Zitate, Abfragen am 15.07.2025 von Schweizer IP-Adressen, ChatGPT in der Gratisversion. Nur Nachrichtenfragen, keine Kauf- oder Markenfragen, deshalb liegt der Medienanteil viel höher als bei #3. NZZ und Le Temps fast abwesend, teils wegen Zugangssperren (→ F43)."
+  },
+  {
+   "nr": "13",
+   "aussage": "Deutschland, Domainebene (Nov. 2026): In deutschen ChatGPT-Antworten mit Websuche steht faz.net auf Platz 6 (3,99 %), ndr.de auf Platz 14 (2,25 %). In deutschen AI Overviews ist ndr.de Platz 10 (1,35 %), tagesschau.de nur Platz 45. ChatGPTs Top 50 enthalten Händler wie dm.de, obi.de, rewe.de, mediamarkt.de.",
+   "beleg": "Ahrefs: Google AI Overviews vs. ChatGPT: Welche Quellen zitieren KI-Systeme in Deutschland?, Stand 04.12.2026",
+   "links": [
+    {
+     "text": "Google AI Overviews vs. ChatGPT: Welche Quellen zitieren KI-Systeme in Deutschland?",
+     "url": "https://ahrefs.com/de/blog/ai-overviews-vs-chatgpt-quellen/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Basis: 16,2 Mio. AIO-Zitate, 386.095 ChatGPT-Zitate (Brand Radar, Deutschland). Keine Anteile nach Domaintyp ausgewiesen. Fürs Skript: Deutsche Leitmedien tauchen auf, aber einzeln im niedrigen einstelligen Prozentbereich."
+  },
+  {
+   "nr": "14",
+   "aussage": "Was Verbreitung bringt (Anbieterstudie): Acht Artikel, einmal nur auf der Markenseite, einmal über Hunderte Partnerseiten verbreitet. Der Anteil der Prompts mit Zitat stieg von 8 % auf 34 %: „brands increased their visibility by roughly 325% compared to brand-only results.“",
+   "beleg": "Stacker / Scrunch: How earned media distribution expands AI visibility, 09.12.2025",
+   "links": [
+    {
+     "text": "How earned media distribution expands AI visibility, 09.12.2025",
+     "url": "https://stacker.com/blog/how-earned-media-distribution-expands-ai-visibility-first-look-at-citation-lift"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Die einzige gefundene Studie, die „mehr Drittveröffentlichung → mehr Zitate“ direkt vergleicht. Aber: Stacker verkauft genau diese Verbreitung, 8 Artikel, 944 Prompt-Plattform-Kombinationen, keine Randomisierung, Autoren selbst: „an early, directional exploration“. Im Text widersprechen sich einzelne Werte leicht (7,6 vs. 7,7 %)."
+  },
+  {
+   "nr": "15",
+   "aussage": "Pressemitteilungen sind kein Hebel für Kauffragen: Sie erscheinen „almost exclusively in industry trend responses“, dort 3,5-mal häufiger als bei „Best-of“-Fragen. Journalismus wird bei Branchentrend-Fragen mehr als doppelt so oft zitiert wie bei How-to-Fragen.",
+   "beleg": "wie #3",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Fürs Skript: Presse zählt eher bei „Was passiert in der Branche?“ als bei „Welches Produkt soll ich kaufen?“. Dort gewinnen Vergleichsseiten (#10)."
+  },
+  {
+   "nr": "16",
+   "aussage": "KI-Anbieter zahlen Medien, Perplexity: Comet Plus (5 $/Monat), Verlage bekommen 80 % der Abo-Einnahmen, Startpool 42,5 Mio. $. Verteilt wird nach dem Traffic, den die Inhalte bringen.",
+   "beleg": "Axios, 26.08.2025",
+   "links": [
+    {
+     "text": "Axios, 26.08.2025",
+     "url": "https://www.axios.com/2025/08/26/perplexity-comet-plus-subscription"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Bericht geprüft (Anbieterangaben). Ob und wie viel bisher ausgezahlt wurde, nicht geprüft. OpenAI-Deals → F35."
+  },
+  {
+   "nr": "17",
+   "aussage": "KI-Anbieter zahlen Medien, Google: „more than 400 publications worldwide are now participating“ in Googles bezahltem KI-Pilot für Google News (Artikelüberblicke, Audio-Briefings).",
+   "beleg": "Google: News AI pilot update, 15.10.2026",
+   "links": [
+    {
+     "text": "News AI pilot update, 15.10.2026",
+     "url": "https://blog.google/products-and-platforms/products/news/news-ai-pilot-update-publishers/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Keine Beträge, kein deutscher Verlag genannt. Bezieht sich auf Google News, nicht auf AI Overviews. Nicht behaupten, Lizenzpartner würden bevorzugt zitiert."
+  },
+  {
+   "nr": "18",
+   "aussage": "Nutzung in Deutschland ist noch klein: 5 % der erwachsenen Onliner nutzten in der Vorwoche einen KI-Chatbot für Nachrichten (weltweit 10 %, Vorjahr 7 %). Über 27 Märkte klicken nur 4 % „always or often“ auf die Quellen in KI-Antworten (Suche 19 %, Social 17 %).",
+   "beleg": "Reuters Institute: Digital News Report 2026, Kapitel KI-Chatbots · Hans-Bredow-Institut: DNR 2026 Deutschland (PDF), S. 5, 7",
+   "links": [
+    {
+     "text": "Digital News Report 2026, Kapitel KI-Chatbots",
+     "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/emerging-uses-ai-chatbots-news-and-what-it-means-journalism"
+    },
+    {
+     "text": "DNR 2026 Deutschland (PDF)",
+     "url": "https://leibniz-hbi.de/wp-content/uploads/2026/06/AP83_DNR26_Deutschland.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. Deutschland: n = 2.001, YouGov, 9.–22.01.2026. Chatbot-Teilstichprobe nur n = 99, daraus keine Prozentwerte ins Skript. Fürs Skript: Der Artikel wirkt in der KI vor allem als Quelle im Hintergrund, kaum als Klick."
+  }
+ ]
+}

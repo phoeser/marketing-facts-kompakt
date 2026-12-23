@@ -1,0 +1,197 @@
+{
+ "nummer": 72,
+ "thema": "Der Goldfisch-Mythos: Haben wir wirklich nur acht Sekunden Aufmerksamkeit?",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Die Quelle des Mythos: Im Mai 2015 berichteten weltweit Medien über einen Bericht von Microsoft Canada: Die Aufmerksamkeitsspanne sei von 12 Sekunden (2000) auf 8 Sekunden gesunken, Goldfische kämen auf 9. Wörtlich in der Berichterstattung: „In 2000 the average attention span was 12 seconds, but this has now fallen to just eight.“",
+   "beleg": "Medienberichte vom 12.–15.05.2015 (u. a. Time, The Independent, Global News), gesammelt in Unterrichtsmaterial University of Wisconsin (PDF) · Time, 14.05.2015",
+   "links": [
+    {
+     "text": "Unterrichtsmaterial University of Wisconsin (PDF)",
+     "url": "https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Attention_Goldfish_Abbreviated.pdf"
+    },
+    {
+     "text": "Time, 14.05.2015",
+     "url": "https://time.com/3858309/attention-spans-goldfish/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Den Microsoft-Bericht selbst haben wir nicht gefunden, der alte Link leitet auf Microsofts Werbe-Startseite um. Laut Presse: Umfrage unter rund 2.000 Kanadiern plus EEG-Messung bei 112 Personen, 52 bzw. 54 Seiten. Herausgeber war die Werbevermarktung (Consumer Insights), keine Forschungsabteilung."
+  },
+  {
+   "nr": "2",
+   "aussage": "Microsoft hat die Zahl nicht gemessen: Die 8 und 12 Sekunden „did not actually come from Microsoft's research“. Der Bericht nennt als Quelle die Website Statistic Brain.",
+   "beleg": "Maybin, S.: Busting the attention span myth. BBC World Service, 10.03.2017 · McGinty, J. C.: Wall Street Journal, 17.02.2017. Beide gesammelt in Unterrichtsmaterial Wisconsin (PDF)",
+   "links": [
+    {
+     "text": "Unterrichtsmaterial Wisconsin (PDF)",
+     "url": "https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Goldfish_MythBusting.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Nachdruck beider Artikel geprüft. Der wichtigste Satz für die Folge: Die bekannteste Aufmerksamkeitszahl des Marketings ist ein Zitat eines Zitats."
+  },
+  {
+   "nr": "3",
+   "aussage": "Statistic Brain liefert keine Belege: Die Seite antwortete weder dem WSJ (E-Mails, Anruf) noch der BBC. Die als Quellen genannten Stellen (US National Library of Medicine, Associated Press) fanden keine passenden Daten.",
+   "beleg": "wie #2",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Nachdruck geprüft. Statistic Brain ist eine Sammelseite für Statistiken ohne erkennbare eigene Forschung. Nicht behaupten, die Zahl sei „erfunden“, nur: Herkunft nicht nachweisbar."
+  },
+  {
+   "nr": "4",
+   "aussage": "Die Zahl ist älter als Microsoft: Schon im Januar 2014 nannte die Harvard-Historikerin Nancy Koehn im US-Radio (Marketplace) dieselben Werte, 12 Sekunden (2000), 8 Sekunden (2013), Goldfisch 9, ohne Quelle.",
+   "beleg": "Wiedergabe in Unterrichtsmaterial Wisconsin (PDF)",
+   "links": [
+    {
+     "text": "Unterrichtsmaterial Wisconsin (PDF)",
+     "url": "https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Attention_Goldfish_Abbreviated.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Aus zweiter Hand, Marketplace-Sendung nicht selbst gehört. Zeigt: Die Zahl kursierte vor 2015 und Microsoft hat sie nur verstärkt."
+  },
+  {
+   "nr": "5",
+   "aussage": "Der Goldfisch-Teil ist auch falsch: „Goldfish can perform all the kinds of learning that have been described for mammals and birds“ (Felicity Huntingford, Fischbiologin). Goldfische sind ein Modellsystem der Gedächtnisforschung, eine Studie zum Fischgedächtnis gibt es schon von 1908.",
+   "beleg": "wie #2 (BBC)",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Nachdruck geprüft. Die Goldfisch-„9 Sekunden“ haben laut Wisconsin-Sammlung keine Quelle, der Telegraph verlinkte dafür einen Artikel über Goldfisch-Gedächtnis, nicht Aufmerksamkeit. Gedächtnis und Aufmerksamkeit sind zwei verschiedene Dinge."
+  },
+  {
+   "nr": "6",
+   "aussage": "Was Forscher sagen: „There is no real evidence that it's changed since it was first reported in the late 1800s“ (Michael Posner). „It's been remarkably stable across decades“ (Edward Vogel, University of Chicago). Gemma Briggs (Open University): „It's very much task-dependent.“",
+   "beleg": "wie #2 (BBC, WSJ)",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Nachdruck geprüft. Expertenaussagen, keine Studie. Kernpunkt fürs Skript: Es gibt keine einzelne „Aufmerksamkeitsspanne“ als feste Sekundenzahl. Sie hängt an Aufgabe, Interesse und Umgebung."
+  },
+  {
+   "nr": "7",
+   "aussage": "Auch die „10 Minuten im Hörsaal“ sind ein Mythos: Eine Durchsicht der Primärstudien fand: „the available primary data do not support the concept of a 10- to 15-min attention limit.“ Die Aufmerksamkeit schwankt vor allem zwischen Dozenten, nicht zwischen Formaten.",
+   "beleg": "Bradbury, N. A. (2016): Attention span during lectures: 8 seconds, 10 minutes, or more? Advances in Physiology Education 40(4), 509–513. PubMed · PDF (EPALE)",
+   "links": [
+    {
+     "text": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28145268/"
+    },
+    {
+     "text": "PDF (EPALE)",
+     "url": "https://epale.ec.europa.eu/sites/default/files/advan.00109.2016.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Abstract geprüft, Autorenname nicht auf der PubMed-Seite angezeigt (aus Titelzitat übernommen). Übersichtsartikel, keine eigene Messung. Die meistzitierte Quelle für „10 Minuten“ misst laut Autor kaum Aufmerksamkeit. Brücke zum Marketing: Ob jemand dranbleibt, entscheidet der Inhalt, nicht die Uhr."
+  },
+  {
+   "nr": "8",
+   "aussage": "Was wirklich gemessen kürzer wird, Bildschirm: Am Computer bleiben Menschen im Schnitt immer kürzer auf einem Bildschirm, bevor sie wechseln: rund 2,5 Minuten (2003/2004), rund 75 Sekunden (2012), rund 47 Sekunden in den letzten Jahren (Median 40 Sekunden).",
+   "beleg": "Gloria Mark (UC Irvine), zusammengefasst in University of California News, 11.05.2023 · Buch Attention Span, 2023",
+   "links": [
+    {
+     "text": "University of California News, 11.05.2023",
+     "url": "https://www.universityofcalifornia.edu/news/cant-pay-attention-youre-not-alone"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Wiedergabe geprüft, Originalstudien nicht. Messung im Arbeitsalltag mit Protokollsoftware und Sensoren, Fallzahlen im Artikel nicht genannt, kleine Stichproben von Wissensarbeitern. Wichtig: Das misst Wechselverhalten am Arbeitsplatz, nicht die Fähigkeit, sich zu konzentrieren. Auch das ist nicht acht Sekunden."
+  },
+  {
+   "nr": "9",
+   "aussage": "Was wirklich kürzer wird, Themen: Ein Hashtag blieb 2013 im Schnitt rund 17,5 Stunden in den Top 50 auf Twitter, 2016 nur noch rund 11,9 Stunden (rund 43 Mrd. Tweets). Ähnliche Beschleunigung bei Büchern, Kinokassen, Google-Suchen und Reddit, kaum bei Wikipedia und Zitationen.",
+   "beleg": "Lorenz-Spreen, P., Mønsted, B. M., Hövel, P. & Lehmann, S. (2019): Accelerating dynamics of collective attention. Nature Communications 10, 1759. Volltext (PMC)",
+   "links": [
+    {
+     "text": "Volltext (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Volltext geprüft. Die Autoren betonen selbst, ihre „Aufmerksamkeit“ sei „distinct from the definition of attention used in cognitive psychology“. Gemessen wird, wie schnell Themen wechseln, nicht wie lange Menschen konzentriert sind. Ursache laut Modell: mehr Inhalt, der um dieselbe Aufmerksamkeit konkurriert. Erstautor am Max-Planck-Institut für Bildungsforschung Berlin."
+  },
+  {
+   "nr": "10",
+   "aussage": "Macht Medien-Multitasking zerstreut? Eher nein: Zwei Replikationen der bekannten Stanford-Studie (Ophir et al. 2009) mit 14 Tests: nur 5 signifikant in Richtung „mehr Ablenkbarkeit“, nach strengerer Analyse 2. Meta-Analyse über 39 Effektgrößen: schwacher Zusammenhang, der nach Korrektur für kleine Studien verschwindet. Wörtlich: „these findings lead us to question the existence of an association between media multitasking and distractibility“.",
+   "beleg": "Wiradhany, W. & Nieuwenstein, M. R. (2017): Cognitive control in media multitaskers: Two replication studies and a meta-analysis. Attention, Perception & Psychophysics 79(8), 2620–2641. Volltext (PMC)",
+   "links": [
+    {
+     "text": "Volltext (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5662702"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Abstract und Replikationsteil geprüft, gepoolte Effektgröße (d) nicht am Text abgelesen, deshalb keine Zahl. Passt zu F21 (Replikationskrise)."
+  },
+  {
+   "nr": "11",
+   "aussage": "Gegenbefund, Kurzvideos: Über 71 Studien mit 98.299 Teilnehmenden hängt mehr Kurzvideo-Nutzung (TikTok, Reels, Shorts) mit schlechterer Kognition zusammen (r = −0,34), bei Aufmerksamkeit r = −0,38, bei Impulskontrolle r = −0,41.",
+   "beleg": "Psychological Bulletin 151(9), Sept. 2025, 1125–1146, DOI 10.1037/bul0000498. Abstract (NYU) · Ergänzungsmaterial APA",
+   "links": [
+    {
+     "text": "Abstract (NYU)",
+     "url": "https://ifp.nyu.edu/2025/journal-article-abstracts/bul0000498/"
+    },
+    {
+     "text": "Ergänzungsmaterial APA",
+     "url": "https://supp.apa.org/psycarticles/supplemental/bul0000498/bul0000498_supp.html"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Nur das Abstract geprüft. Autorenliste nicht am Original geprüft. Meta-Analyse überwiegend korrelativer Studien mit Selbstauskunft: Wer sich schlecht konzentriert, schaut womöglich mehr Kurzvideos, nicht umgekehrt. Kritik u. a. bei [Reason, 31.12.2025](https://reason.com/2025/12/31/study-short-form-video-isnt-rotting-your-brain). Fürs Skript: ernstzunehmender Zusammenhang, aber kein Beleg für acht Sekunden und keine Kausalität."
+  },
+  {
+   "nr": "12",
+   "aussage": "Spotlänge, unabhängiges Experiment: 7-Sekunden-Spots waren bei der ungestützten Markenerinnerung „almost as effective“ wie 15-Sekunden-Spots und „60% as effective as 30-second“ Spots. Die Autoren sehen das als abnehmenden Grenzertrag: Längere Spots bringen mehr, aber nicht proportional mehr.",
+   "beleg": "Varan, D., Nenycz-Thiel, M., Kennedy, R. & Bellman, S. (2020): The Effects of Commercial Length on Advertising Impact: What Short Advertisements Can and Cannot Deliver. Journal of Advertising Research 60(1). Zusammenfassung ARF",
+   "links": [
+    {
+     "text": "Zusammenfassung ARF",
+     "url": "https://thearf.org/access-knowledge-2/publications/journal-of-advertising-research/jar-mar-2020-the-effects-of-commercial-length-on-advertising-impact-what-short-advertisements-can-and-cannot-deliver/"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Nur die Zusammenfassung geprüft, Fallzahlen nicht genannt. Laborexperimente (MediaScience) mit Ehrenberg-Bass-Institut. Getestet wurden 7 statt 6 Sekunden. Varan leitet MediaScience (Testanbieter), aber kein Interesse an einer bestimmten Spotlänge erkennbar. Längere Spots punkteten bei Geschichte und Gefallen."
+  },
+  {
+   "nr": "13",
+   "aussage": "Rechnung pro Sekunde: Aus #12 folgt: 7 Sekunden liefern rund 60 % der Erinnerung von 30 Sekunden bei rund 23 % der Länge. Pro Sekunde ist der kurze Spot effizienter, insgesamt bringt der lange mehr.",
+   "beleg": "eigene Rechnung aus #12",
+   "links": [],
+   "stufe": "–",
+   "anmerkung": "Nur als Rechenbeispiel. Preis je Sekunde ist bei TV und Online nicht linear, deshalb keine Aussage zur Kosteneffizienz."
+  },
+  {
+   "nr": "14",
+   "aussage": "Spotlänge, deutsche Vermarkterdaten: Bei bekannten Marken war die Erinnerung bei 5, 10 und 15 Sekunden ähnlich, bei neuen Marken gab es eine relevante Verbesserung erst ab 15 Sekunden (ARF-Studie Neto & Manatt 2016, n je Zelle rund 1.300 bzw. 320). Kaufbereitschaft und Markenpräferenz stiegen „erst ab 15 Sekunden“. Eine Annalect-Analyse von rund 50 FMCG-Marken (2013): Spots ab 20 Sekunden hatten einen höheren ROI als kürzere.",
+   "beleg": "Engel, D. (2019): Spotlänge: Jede Sekunde zählt. Ad Alliance / IP Deutschland. PDF",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://ad-alliance.de/download/3173660"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Dokument geprüft, die zitierten Originalstudien nicht. Anbieterzahl: Ad Alliance (RTL-Vermarkter) verkauft TV-Sekunden, längere Spots sind sein Umsatz. Annalect-Effektgrößen stehen nicht im Text."
+  },
+  {
+   "nr": "15",
+   "aussage": "Deutschland, Spotlängen-Trend: Laut Nielsen-Daten (2009 bis 11/2018) ist die durchschnittliche TV-Spotlänge in Deutschland in den Jahren davor „kaum gesunken“.",
+   "beleg": "wie #14",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Am Dokument geprüft, die Durchschnittswerte selbst stehen nur in einer Grafik, die wir nicht lesen konnten. Aktuelle Werte (Statista/Nielsen) nicht abrufbar. Im Skript ohne Sekundenzahl: „Die Branche hat ihre Spots in Deutschland trotz Goldfisch-Debatte kaum gekürzt.“"
+  },
+  {
+   "nr": "16",
+   "aussage": "Was eine Sekunde Aufmerksamkeit leisten kann (Verweis): 1,5 Sekunden echte Aufmerksamkeit genügen fürs Erinnern, wenn eindeutige Markenmerkmale im Bild sind.",
+   "beleg": "VCCP / Amplified, 2025 → F5 #B15–B17",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Nur verweisen, nicht neu belegen. Passt als Brücke: Kurz geht, wenn die Marke sofort erkennbar ist (→ F13)."
+  }
+ ]
+}
