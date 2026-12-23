@@ -1,0 +1,196 @@
+{
+ "nummer": 75,
+ "thema": "Visuelle Suche: Google Lens, Circle to Search und Bilder in KI-Antworten",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Lens, Stand Herbst 2024: „nearly 20 billion visual searches every month“. Lens-Anfragen seien „one of the fastest growing query types on Search“, am stärksten genutzt von 18- bis 24-Jährigen. Circle to Search lief auf „more than 150 million Android devices“.",
+   "beleg": "Google: Ask questions in new ways with AI in Search, Elizabeth Reid, 03.10.2024",
+   "links": [
+    {
+     "text": "Ask questions in new ways with AI in Search, Elizabeth Reid, 03.10.2024",
+     "url": "https://blog.google/products-and-platforms/products/search/google-search-lens-october-2024-updates/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Anbieterzahl, nicht unabhängig überprüfbar. Kein Wachstumswert für Junge genannt, nur „engaging most“."
+  },
+  {
+   "nr": "2",
+   "aussage": "Ein Viertel mit Kaufabsicht: Laut Google Deutschland werden mit Lens rund 20 Mrd. visuelle Suchen im Monat durchgeführt, rund ein Viertel davon mit Kaufabsicht. Circle to Search sei bei 18- bis 24-Jährigen besonders beliebt und nach einem Lens-Update inzwischen auch auf dem iPhone nutzbar.",
+   "beleg": "Google Blog Deutschland: Visuelle Suche: 5 Tricks, die im Alltag Zeit sparen, 21.03.2025",
+   "links": [
+    {
+     "text": "Visuelle Suche: 5 Tricks, die im Alltag Zeit sparen, 21.03.2025",
+     "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/5-tipps-visuelle-suche/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft (sinngemäß, nicht wörtlich zitiert). Weltweite Zahl, keine Deutschland-Zahl. Wie „Kaufabsicht“ gemessen wird, sagt Google nicht."
+  },
+  {
+   "nr": "3",
+   "aussage": "Wachstum laut Quartalsbericht (Q1 2025): Lens-Suchen seien seit Oktober 2024 um 5 Mrd. gestiegen, die Zahl der Menschen, die mit Lens einkaufen, im Quartal um über 10 %. Circle to Search auf „more than 250 million devices“, Nutzung „rose close to 40% quarter-over-quarter“.",
+   "beleg": "Alphabet, Q1-2025-Earnings-Call, wiedergegeben bei TechCrunch, 25.04.2025",
+   "links": [
+    {
+     "text": "TechCrunch, 25.04.2025",
+     "url": "https://techcrunch.com/2025/04/25/googles-ai-search-numbers-are-growing-and-thats-by-design/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Aus zweiter Hand, Transkript des Calls nicht selbst geprüft. Anbieterzahlen gegenüber Investoren, aber ohne Basiswerte (Wachstum wovon?)."
+  },
+  {
+   "nr": "4",
+   "aussage": "Lens, Stand Mitte 2025: Über 1,5 Mrd. Menschen nutzen Lens jeden Monat. Wachstum 65 % gegenüber Vorjahr (April 2024 bis April 2025), über 100 Mrd. visuelle Suchen von Januar bis Mai 2025. Wörtlich: „In Europe and Africa, shopping is definitely the hero use case.“",
+   "beleg": "Think with Google: Google Lens: AI visual search, Juni 2025",
+   "links": [
+    {
+     "text": "Google Lens: AI visual search, Juni 2025",
+     "url": "https://business.google.com/us/think/search-and-video/google-lens-ai-visual-search/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Google-interne Daten. 100 Mrd. in fünf Monaten passen zu rund 20 Mrd. pro Monat (#1, eigene Rechnung). Das Shopping-Zitat ist eine Interviewaussage eines Google-Managers, keine Zahl."
+  },
+  {
+   "nr": "5",
+   "aussage": "Circle to Search, Stand Juli 2026: „available on more than 580 million Android devices around the world“.",
+   "beleg": "Google: Celebrating 25 years of visual search innovation, 14.07.2026",
+   "links": [
+    {
+     "text": "Celebrating 25 years of visual search innovation, 14.07.2026",
+     "url": "https://blog.google/products-and-platforms/products/search/google-images-25th-anniversary/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Geräte, nicht Nutzer. Wie viele die Funktion tatsächlich nutzen, nennt Google nicht. Verlauf: 150 Mio. (10/2024) → 250 Mio. (4/2025) → 580 Mio. (7/2026), eigene Zusammenstellung aus #1, #3, #5."
+  },
+  {
+   "nr": "6",
+   "aussage": "Deutschland, Circle to Search (Februar 2026): Neu: mehrere Dinge in einem Bild gleichzeitig suchen, etwa alle Teile eines Outfits. Technik: Gemini 3 mit „Query-Fan-Out“, das Bild wird zerlegt und mehrfach gesucht. Zunächst nur auf Galaxy S26 und Pixel 10. Virtuelles Anprobieren gibt es laut Text in den USA, UK, Australien, Kanada, Indien und Japan, nicht in Deutschland. Seit Start „Milliarden von Suchanfragen“ pro Monat.",
+   "beleg": "Google Blog Deutschland: Mit „Circle to Search“ jetzt mehrere Dinge gleichzeitig suchen, 25.02.2026",
+   "links": [
+    {
+     "text": "Mit „Circle to Search“ jetzt mehrere Dinge gleichzeitig suchen, 25.02.2026",
+     "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/circle-to-search-februar-2026/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Fürs Skript: Ein Foto wird zu vielen Suchanfragen. Wer nur auf ein Suchwort optimiert, verpasst die anderen."
+  },
+  {
+   "nr": "7",
+   "aussage": "Deutschland, KI-Modus mit Kamera: Seit 08.10.2025 gibt es den KI-Modus (AI Mode) in Deutschland, Österreich und der Schweiz. Er ist multimodal: Fragen per Text, Sprache oder Kamera, Foto aufnehmen oder hochladen.",
+   "beleg": "Google Blog Deutschland: Der KI-Modus startet in Deutschland, Österreich und der Schweiz, 08.10.2025",
+   "links": [
+    {
+     "text": "Der KI-Modus startet in Deutschland, Österreich und der Schweiz, 08.10.2025",
+     "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/ki-modus-startet-in-dach/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft (sinngemäß). Lens wird im Text nicht namentlich genannt. AI Overviews in Deutschland seit März 2025 (→ F12/F61)."
+  },
+  {
+   "nr": "8",
+   "aussage": "Bilder in der KI-Antwort (USA): Seit 30.09.2025 liefert der AI Mode auf Englisch in den USA visuelle Ergebnisse im Gespräch („more options with dark tones and bold prints“). Jedes Bild verlinkt auf seine Quelle. Wörtlich: „our new \"visual search fan-out\" technique allows us to have a deeper understanding of precisely what's in an image.“ Grundlage beim Shopping: der Shopping Graph (→ F59 #6).",
+   "beleg": "Google: AI Mode can now help you search and explore visually, 30.09.2025",
+   "links": [
+    {
+     "text": "AI Mode can now help you search and explore visually, 30.09.2025",
+     "url": "https://blog.google/products/search/search-ai-updates-september-2025/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. „rolling out in English in the U.S.“, ob diese visuellen Antworten inzwischen in Deutschland laufen, haben wir nicht geprüft. Vor der Sendung klären."
+  },
+  {
+   "nr": "9",
+   "aussage": "Das einzige Feldexperiment: Eine große chinesische Shopping-Plattform führte 2021 Suchvorschläge mit Bild und Text ein (z. B. „Bluetooth-Kopfhörer“ statt „Kopfhörer“), rund 500.000 Nutzer zufällig geteilt. Kurzfristig kein Effekt auf Käufe. Nach rund sechs Monaten: 1,6 % mehr Bestellungen, 3,2 % mehr Ausgaben, bei Produkten außerhalb der Top 1.000 bis zu 6 % mehr. Weniger Retouren, bessere Bewertungen.",
+   "beleg": "Fang, L., Chen, Y., Farronato, C., Yuan, Z. & Wang, Y. (2024): Platform Information Provision and Consumer Search: A Field Experiment. NBER Working Paper 32099 · Zusammenfassung HBS Working Knowledge, 13.05.2024",
+   "links": [
+    {
+     "text": "NBER Working Paper 32099",
+     "url": "https://www.nber.org/papers/w32099"
+    },
+    {
+     "text": "HBS Working Knowledge, 13.05.2024",
+     "url": "https://www.library.hbs.edu/working-knowledge/picture-this-why-online-image-searches-drive-purchases"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Abstract und HBS-Zusammenfassung geprüft, Effektgrößen aus der Zusammenfassung. Wichtig: Getestet wurden Suchvorschläge mit Bildern, keine reine Bildsuche. Ein Mitautor ist Angestellter der Plattform. Fürs Skript: Bessere visuelle Orientierung hilft, aber langsam, und vor allem kleineren Anbietern."
+  },
+  {
+   "nr": "10",
+   "aussage": "Produktkarten entscheiden (Anbieterstudie): US-Käufer, die in ChatGPT und Googles AI Mode einkauften und dabei laut dachten, trafen 83,7 % ihrer Endauswahl über eine Produktkarte (Bild, Name, Preis), nicht über Text. 75,3 % der Aufgaben begannen mit einer Karte, 43,4 % nahmen die erste Karte.",
+   "beleg": "ReFiBuy / Clickstream Solutions, wiedergegeben bei eMarketer, 14.10.2026",
+   "links": [
+    {
+     "text": "eMarketer, 14.10.2026",
+     "url": "https://www.emarketer.com/content/consumers-gravitate-ai-shopping-recommendations-that-show-product-cards"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Aus zweiter Hand, Fallzahl und Feldzeit nicht genannt. ReFiBuy verkauft Produktdaten-Optimierung. Beobachtung in einer Testsituation, keine Kontrollgruppe. Passt zu F51 #9 (Position im Regal entscheidet beim Agenten)."
+  },
+  {
+   "nr": "11",
+   "aussage": "Was Google für Bilder empfiehlt, Technik: Bilder als <img>-Element einbinden, denn „Google doesn't index CSS images“. „The most important attribute when it comes to providing more metadata for an image is the alt text.“ Sprechende Dateinamen („my-new-black-kitten.jpg“ statt „IMG00023.JPG“), Bilder nahe am passenden Text.",
+   "beleg": "Google Search Central: Google image SEO best practices, Stand 02.03.2026",
+   "links": [
+    {
+     "text": "Google image SEO best practices",
+     "url": "https://developers.google.com/search/docs/appearance/google-images"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Offizielle Anbieterdokumentation, Pflicht- und Empfehlungsregeln. Lens und KI-Funktionen werden dort nicht erwähnt. Ob dieselben Signale für Lens gelten, ist nicht dokumentiert."
+  },
+  {
+   "nr": "12",
+   "aussage": "Strukturierte Daten: Für ein Badge oder Rich Result in der Google-Bildersuche ist „the image attribute“ ein Pflichtfeld, nach den Regeln des jeweiligen Typs (z. B. Product). Das Vorschaubild einer Seite über og:image oder primaryImageOfPage festlegen, kein generisches Logo.",
+   "beleg": "wie #11",
+   "links": [],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Schema allgemein → F39. Hier nur der Bildbezug."
+  },
+  {
+   "nr": "13",
+   "aussage": "Was Google für Produktbilder verlangt (Merchant Center): mindestens 500 × 500 Pixel, besser „1500 x 1500 pixels or larger“, ohne Text, Wasserzeichen, Rahmen oder Logos, mehrere Zusatzbilder (bis 10). KI-erzeugte oder -bearbeitete Bilder brauchen IPTC-Metadaten. Bilder seien „often the first point of connection with potential customers across AI Experiences, Shopping ads, Free Listings, and Search“.",
+   "beleg": "Google Merchant Center: Image best practices",
+   "links": [
+    {
+     "text": "Image best practices",
+     "url": "https://support.google.com/merchants/answer/18353357"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Widerspruch im Dokument: Einmal werden „5+“ Zusatzbilder empfohlen, in der Checkliste „at least 3“. Fürs Skript ohne Zahl: „mehrere Ansichten“. Ob gute Bilder in KI-Antworten häufiger gezeigt werden, belegt Google nicht."
+  },
+  {
+   "nr": "14",
+   "aussage": "Was niemand weiß: In einem Leitfaden zu Bildern in KI-Suchen heißt es, „no vendor has confirmed“, dass Textsignale bei der Bildauswahl stärker wiegen als der Bildinhalt. Ob ein bestimmtes Bild ein Zitat in einer KI-Antwort ausgelöst hat, könne derzeit niemand messen.",
+   "beleg": "Advanced Web Ranking: Images in AI Search, 27.08.2026",
+   "links": [
+    {
+     "text": "Images in AI Search, 27.08.2026",
+     "url": "https://www.advancedwebranking.com/seo/images-in-ai-search"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Leitfaden eines SEO-Tool-Anbieters, keine Studie. Gerade die Einschränkung ist glaubwürdig, weil sie gegen das Geschäftsinteresse geht."
+  },
+  {
+   "nr": "15",
+   "aussage": "Shopping Graph als Rohstoff (Verweis): über 50 Mrd. Produktlistings, stündlich über 2 Mrd. aktualisiert.",
+   "beleg": "→ F59 #6 · bestätigt in #8",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Nur verweisen. Für die Folge reicht: Die Bilder im Shopping-Teil der KI-Antwort kommen überwiegend aus Händlerfeeds, nicht aus der Website."
+  }
+ ]
+}

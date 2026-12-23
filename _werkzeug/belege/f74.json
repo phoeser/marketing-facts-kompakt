@@ -1,0 +1,228 @@
+{
+ "nummer": 74,
+ "thema": "Direct Mail: Wirkt Papier im Briefkasten besser als die Mail?",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Das bekannteste Werbebrief-Experiment: Ein Konsumkreditgeber in Südafrika verschickte 53.194 Briefe an frühere Kunden und variierte zufällig Gestaltung, Zinssatz und Frist. 8,5 % beantragten vor Fristende einen Kredit. Weniger Beispielkredite, kein vorgeschlagener Verwendungszweck oder das Foto einer attraktiven Frau steigerten die Nachfrage jeweils „by about as much as a 25% reduction in the interest rate“.",
+   "beleg": "Bertrand, M., Karlan, D., Mullainathan, S., Shafir, E. & Zinman, J. (2010): What's Advertising Content Worth? Evidence from a Consumer Credit Marketing Field Experiment. QJE 125(1), 263–306. Abstract (RePEc) · DOI · MFK-Studiendatenbank bertrand-karlan-werbeinhalt-kreditmailing-2010",
+   "links": [
+    {
+     "text": "Abstract (RePEc)",
+     "url": "https://ideas.repec.org/a/oup/qjecon/v125y2010i1p263-306..html"
+    },
+    {
+     "text": "DOI",
+     "url": "https://doi.org/10.1162/qjec.2010.125.1.263"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Abstract geprüft, Fallzahl und 8,5 % aus der Studiendatenbank (dort am Text erfasst). Wichtig: Das Experiment vergleicht Briefinhalte, nicht Brief gegen Mail. Es zeigt, wie viel die Gestaltung eines Briefs ausmacht. Schwellenland, kurzfristige Kredite."
+  },
+  {
+   "nr": "2",
+   "aussage": "Gleiches Experiment, Frist: Längere Antwortfristen erhöhten die Nachfrage deutlich, entgegen der Vorhersage, dass knappe Fristen gegen Aufschieben helfen.",
+   "beleg": "wie #1",
+   "links": [],
+   "stufe": "1",
+   "anmerkung": "Abstract geprüft. Nebenbefund, nur bei Bedarf. Gegen das Klischee „Nur heute!“ im Mailing."
+  },
+  {
+   "nr": "3",
+   "aussage": "Brief gegen Mail im Feld, Handel: Ein Beauty-Händler teilte 122.394 Kunden zufällig in vier Gruppen: nichts, nur E-Mail, nur Werbebrief, beides. Ergebnis: Der Werbebrief wirkte nur bei Interessenten (noch keine oder kaum Käufe), Elastizität 0,132 (p < 0,05). E-Mail wirkte im Experiment in keinem Segment. Beides zusammen half nur bei mittleren Kunden, und klein. Laut Abstract: „direct mail drives customer acquisition in the offline channel“, E-Mail treibt den Umsatz bei Bestandskunden.",
+   "beleg": "Valenti, A. et al. (2023): Direct mail to prospects and email to current customers? Modeling and field-testing multichannel marketing. Journal of the Academy of Marketing Science. Verlagsseite (Springer) · Open Access (BI Oslo) · Imperial College",
+   "links": [
+    {
+     "text": "Verlagsseite (Springer)",
+     "url": "https://link.springer.com/10.1007/s11747-023-00962-2"
+    },
+    {
+     "text": "Open Access (BI Oslo)",
+     "url": "https://biopen.bi.no/bi-xmlui/handle/11250/3130576"
+    },
+    {
+     "text": "Imperial College",
+     "url": "https://spiral.imperial.ac.uk/entities/publication/a43af785-3b5f-437b-b592-ab892a83baab"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Am Text geprüft (Experimentteil). Händler L'Occitane, Italien, Juli bis November 2017, max. 33.000 Briefe (Budget). Mitautoren außer Valenti nicht am Original geprüft. Die Fallzahl schwankt im Text (rund 120.000 vs. 122.394). Die Umschichtung nach dem Modell brachte im Feld +6,5 % Umsatz, das Modell hatte +13,5 % versprochen. Gemessen wurden Umsatzelastizitäten, keine Responsequoten."
+  },
+  {
+   "nr": "4",
+   "aussage": "Brief gegen Mail, Steuerschulden: In Kolumbien wurden 20.818 säumige Steuerzahler zufällig per Brief, E-Mail, Hausbesuch oder gar nicht angesprochen. Gemessen an allen Zugeteilten zahlten nach Brief rund 4 Prozentpunkte mehr als die Kontrollgruppe, nach E-Mail rund 15, nach Besuch rund 14. Der Hauptgrund: Nur 38 % der Briefe kamen an, aber 88 % der Mails. Bei tatsächlich Erreichten: Brief rund +8,5, E-Mail rund +17, Besuch rund +88 Prozentpunkte.",
+   "beleg": "Ortega, D. & Scartascini, C. (2015): Don't Blame the Messenger: A Field Experiment on Delivery Methods for Increasing Tax Compliance. IDB Working Paper 627. PDF (IDB) · später Journal of Economic Behavior & Organization 170 (2020), 286–300 (RePEc)",
+   "links": [
+    {
+     "text": "PDF (IDB)",
+     "url": "https://publications.iadb.org/publications/english/document/Dont-Blame-the-Messenger-A-Field-Experiment-on-Delivery-Methods-for-Increasing-Tax-Compliance.pdf"
+    },
+    {
+     "text": "RePEc",
+     "url": "https://econpapers.repec.org/RePEc:eee:jeborg:v:170:y:2020:i:c:p:286-300"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Am Working Paper geprüft. Kosten je Kontakt: E-Mail rund 0 $, Brief rund 0,50 $, Besuch rund 8 $. Brief und E-Mail etwa gleicher Nettonutzen. Kein Marketing, sondern Behördenschreiben in Kolumbien. Übertragbar ist der Punkt: Die beste Adresse schlägt das beste Medium. Zahlen im Paper teils leicht inkonsistent (87 vs. 88)."
+  },
+  {
+   "nr": "5",
+   "aussage": "Brief gegen Mail, Befragung: Bei 18.247 australischen Ärzten, zufällig per E-Mail oder Brief zu einer Studie eingeladen, antworteten nach Brief 37,59 %, nach E-Mail 35,92 % (Differenz −1,66 Prozentpunkte, 95-%-KI −3,06 bis −0,26). Die Autoren: „Lower response rates need to be traded off with the lower costs of using email“.",
+   "beleg": "Harrap, B., Taylor, T., Russell, G. & Scott, A. (2023): A randomised controlled trial of email versus mailed invitation letter in a national longitudinal survey of physicians. PLOS ONE. Volltext (PMC)",
+   "links": [
+    {
+     "text": "Volltext (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443851/"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Am Volltext geprüft. Kein Werbekontext, aber sauberer Vergleich des Kanals bei gleichem Inhalt. Der Brief gewinnt, aber knapp. Kosten je Antwort nicht berichtet."
+  },
+  {
+   "nr": "6",
+   "aussage": "Wahlbeteiligung: In einem großen Feldexperiment (New Haven 1998, rund 29.400 Wähler) erhöhte ein persönlicher Hausbesuch die Wahlbeteiligung um 8,7 Prozentpunkte. Werbebriefe: „The effect of the direct mailings was small (0.5 percentage points increase in voter turnout per mailing)“. Telefonanrufe wirkten nicht.",
+   "beleg": "Gerber, A. S. & Green, D. P. (2000): The Effects of Canvassing, Telephone Calls, and Direct Mail on Voter Turnout: A Field Experiment. American Political Science Review 94(3), 653–663. Zusammenfassung J-PAL · Cambridge",
+   "links": [
+    {
+     "text": "Zusammenfassung J-PAL",
+     "url": "https://www.povertyactionlab.org/evaluation/effects-canvassing-phone-calls-and-direct-mail-voter-turnout-united-states"
+    },
+    {
+     "text": "Cambridge",
+     "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/effects-of-canvassing-telephone-calls-and-direct-mail-on-voter-turnout-a-field-experiment/E7C645533F3B750E599BAFE710B477BF"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "An der J-PAL-Zusammenfassung geprüft. Kein Konsum-Marketing, aber klassischer Beleg: Briefe wirken messbar, aber klein. Persönlicher Kontakt schlägt Papier deutlich. Die 8,7 Punkte beziehen sich auf tatsächlich Erreichte."
+  },
+  {
+   "nr": "7",
+   "aussage": "Neuromarketing, Postdienst USA (2015): Physische Werbung (Postkarten) wurde länger betrachtet und löste mehr körperliche Erregung aus als digitale (E-Mails). Beim Wiedererkennen waren beide sehr gut („accuracy > 95%“), an die Quelle erinnerten sich Teilnehmer bei Papier besser. Die selbst angegebene Zahlungsbereitschaft unterschied sich nicht, im fMRT reagierte ein Belohnungsareal stärker auf Produkte aus Papierwerbung.",
+   "beleg": "USPS Office of Inspector General mit Temple University: Enhancing the Value of the Mail: The Human Response, RARC-WP-15-012, 15.06.2015 (PDF)",
+   "links": [
+    {
+     "text": "Enhancing the Value of the Mail: The Human Response, RARC-WP-15-012, 15.06.2015 (PDF)",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/rarc-wp-15-012.pdf"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Bericht geprüft. Phase 1: 56 ausgewertete Personen, Phase 2 (fMRT): 39. Einige Hirnbefunde nur unkorrigiert signifikant, die Autoren fordern selbst unabhängige Prüfung. Interesse: Prüfbehörde des US-Postdienstes, der vom Brief lebt. Digitale Werbung bekam übrigens fokussiertere Aufmerksamkeit."
+  },
+  {
+   "nr": "8",
+   "aussage": "Neuromarketing, Postdienst USA (2018): Mit 30 Teilnehmenden: Markenerinnerung nach Papier 0,48 gegen 0,43 nach Tablet (p = 0,040), Wiedererkennen eine Woche später 0,73 gegen 0,61. Betrachtungszeit 17,8 gegen 11,6 Sekunden. Bei der Einstellung zur Marke gab es keinen Unterschied.",
+   "beleg": "USPS OIG mit Temple University: Using Mail to Build Brands, RARC-WP-18-013, 05.09.2018 (PDF)",
+   "links": [
+    {
+     "text": "Using Mail to Build Brands, RARC-WP-18-013, 05.09.2018 (PDF)",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/RARC-WP-18-013.pdf"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Bericht geprüft. Kleine, junge Stichprobe (Durchschnittsalter 27), Labor. Wenn man die Betrachtungszeit herausrechnet, kehrte sich der Vorteil bei der Markennamen-Erkennung laut Bericht um. Papier wirkt hier also vor allem, weil man länger hinschaut."
+  },
+  {
+   "nr": "9",
+   "aussage": "Neuromarketing, Royal Mail: In einer fMRT-Studie mit 20 Personen (Werbung auf Karten vs. Bildschirm) hinterließ Papier „a deeper footprint“ im Gehirn. Wörtlich: „greater emotional processing is facilitated by the physical material than the virtual.“",
+   "beleg": "Millward Brown mit Bangor University, im Auftrag von Royal Mail. British Print, 21.08.2014 · Neuromarketing-Blog, 04.10.2010",
+   "links": [
+    {
+     "text": "British Print, 21.08.2014",
+     "url": "https://www.britishprint.com/industry-news/more/24822/page/1/neuroscience-demonstrates-the-unique-impact-of-direct-mail/"
+    },
+    {
+     "text": "Neuromarketing-Blog, 04.10.2010",
+     "url": "https://www.neurosciencemarketing.com/blog/articles/paper-vs-digital.htm"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Aus zweiter Hand, Originalbericht nicht gefunden. Erhebungsjahr unklar (Berichte 2009/2010, Nachdruck 2014). Keine Effektgrößen, keine Wirkung auf Kauf. Auftraggeber ist die britische Post. Nur als „die Post hat das messen lassen“ verwenden."
+  },
+  {
+   "nr": "10",
+   "aussage": "Deutschland, Markt: Der Netto-Werbemarkt wuchs 2025 auf 45,3 Mrd. €. „Werbesendungen (Print-Mailings) stabilisieren sich auf 5,8 Milliarden Euro“. Online-Marketing: 19,9 Mrd. €. Dialogmedien insgesamt 26,6 Mrd. € (59 % der Budgets).",
+   "beleg": "Deutsche Post: Dialogmarketing-Monitor 2026, Pressemitteilung 02.07.2026 (PDF)",
+   "links": [
+    {
+     "text": "Dialogmarketing-Monitor 2026, Pressemitteilung 02.07.2026 (PDF)",
+     "url": "https://group.dhl.com/content/dam/deutschepostdhl/de/media-relations/press-releases/2026/pm-dmm-2026-20260702.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Befragung von 1.500 Marketingentscheidern durch Statista+, hochgerechnet auf rund 3,1 Mio. Unternehmen. Anbieterzahl: Die Deutsche Post verkauft die Briefe. Der Wert ist hochgerechnet, keine Abrechnung. „Dialogmedien“ ist bei der Post weit gefasst (inkl. Online)."
+  },
+  {
+   "nr": "11",
+   "aussage": "Deutschland, Nutzung: 71 % der Unternehmen sprechen Bestandskunden per E-Mail an, 22 % per adressiertem Werbebrief. 69 % der Verbraucher seien offen für Postwerbung, 72 % bewahrten Mailings sichtbar auf, teils tage- oder wochenlang.",
+   "beleg": "Dialogmarketing-Monitor 2026, wiedergegeben bei Horizont, 13.07.2026",
+   "links": [
+    {
+     "text": "Horizont, 13.07.2026",
+     "url": "https://www.horizont.net/marketing/nachrichten/dialogmarketing-monitor-2026-wenn-die-e-mail-verpufft-wie-es-print-gelingt-bestandskunden-zurueckzuholen-234975"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Aus zweiter Hand (Horizont gibt Post-Zahlen wieder). Verbraucherwerte sind Selbstauskunft aus einer Befragung (1.500 Personen) des Anbieters. „Offen für Postwerbung“ ist keine Wirkung."
+  },
+  {
+   "nr": "12",
+   "aussage": "Deutschland, Onlinehändler: 35 Onlineshops schickten 858.490 Werbebriefe an Kunden der letzten 12 Monate (Sept. 2025 bis Febr. 2026). Durchschnittliche Conversion 4 %, ROAS 961 %, Warenkorb „knapp 25 Prozent mehr“ als bei früheren Bestellungen. „46 Prozent der durch sie ausgelösten Bestellungen gehen erst ab der fünften Woche nach Versand ein.“",
+   "beleg": "CMC Print-Mailing-Studie 2026 (Collaborative Marketing Club mit Deutsche Post): Pressemitteilung 06.05.2026 (PDF)",
+   "links": [
+    {
+     "text": "Pressemitteilung 06.05.2026 (PDF)",
+     "url": "https://group.dhl.com/content/dam/deutschepostdhl/de/media-relations/press-releases/2026/pm-cmc-print-mailing-studie-20260506.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Keine Kontrollgruppe beschrieben. Gemessen wurde, wer den Gutscheincode einlöste. Ein Teil dieser Kunden hätte auch ohne Brief gekauft (→ F10, F36 #8). Die 961 % sind deshalb zugeschriebener, nicht zusätzlicher Umsatz. Der lange Nachlauf (5. Woche) passt zu F36 #11 (Katalog wirkt länger als Mail)."
+  },
+  {
+   "nr": "13",
+   "aussage": "Fallbeispiel Reaktivierung: Ein Fotoprodukte-Händler schrieb treue Kunden an, die auf E-Mails nicht mehr reagierten oder sich abgemeldet hatten: Conversion 7,5 %, „fast fünf Euro Umsatz“ je eingesetztem Euro.",
+   "beleg": "MYPOSTER-Fall, wiedergegeben bei Horizont, 13.07.2026",
+   "links": [
+    {
+     "text": "Horizont, 13.07.2026",
+     "url": "https://www.horizont.net/marketing/nachrichten/dialogmarketing-monitor-2026-wenn-die-e-mail-verpufft-wie-es-print-gelingt-bestandskunden-zurueckzuholen-234975"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Aus zweiter Hand, Fallbeispiel ohne Fallzahl und ohne Kontrollgruppe. Gutes Beispiel für die sinnvollste Rolle des Briefs: Kunden erreichen, die per Mail nicht mehr erreichbar sind. Den Firmennamen im Skript nur nennen, wenn nötig."
+  },
+  {
+   "nr": "14",
+   "aussage": "Was ein Brief kostet (ab 01.01.2027): Dialogpost Standard bis 20 g 0,39 € netto je Sendung, 21–50 g 0,44 €, Postkarte 0,38 €. Bei 500 bis 4.999 Sendungen kommen 0,18 € Kleinmengenzuschlag dazu. Zum Vergleich: Der normale Standardbrief kostet ab Januar 2027 1,15 € (bisher 0,95 €).",
+   "beleg": "Deutsche Post: Preisliste Dialogpost, Stand 01.01.2027 (PDF) · Bundesnetzagentur: Pressemitteilung 18.12.2026",
+   "links": [
+    {
+     "text": "Preisliste Dialogpost, Stand 01.01.2027 (PDF)",
+     "url": "https://www.deutschepost.de/dam/dpag/images/P_p/printmailing/downloads/dokumente-2027/dp-preise-dialogpost-2027.pdf"
+    },
+    {
+     "text": "Pressemitteilung 18.12.2026",
+     "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Nur Porto, ohne Druck, Papier, Adressen und Lettershop. Eine E-Mail kostet im Versand nahezu nichts (#4: rund 0 $). Fürs Skript: Ein Werbebrief muss je Stück ein Vielfaches mehr bewirken als eine Mail, um sich zu rechnen."
+  },
+  {
+   "nr": "15",
+   "aussage": "Kombination mit Digital, die einzige saubere Zahl: Im Feldexperiment #3 brachte Brief plus E-Mail nur im mittleren Kundensegment einen zusätzlichen Effekt (0,011, p < 0,05), von den Autoren selbst „small“ genannt.",
+   "beleg": "wie #3",
+   "links": [],
+   "stufe": "1",
+   "anmerkung": "Am Text geprüft. Die oft behauptete starke „Verstärkung“ von Print und Online haben wir in keinem Experiment gefunden. Anbieterstudien behaupten sie, ohne Kontrollgruppe."
+  },
+  {
+   "nr": "16",
+   "aussage": "Langer Atem (Verweis): Die Wirkung einer E-Mail war nach rund einer Woche verpufft, die eines Katalogs hielt 21 Tage.",
+   "beleg": "→ F36 #11 (Zantedeschi, Feit & Bradlow 2017, Management Science)",
+   "links": [],
+   "stufe": "1",
+   "anmerkung": "Nur verweisen. Passt zu #12 (46 % der Bestellungen ab Woche fünf)."
+  }
+ ]
+}
