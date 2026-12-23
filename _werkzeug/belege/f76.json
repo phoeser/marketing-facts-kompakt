@@ -1,0 +1,272 @@
+{
+ "nummer": 76,
+ "thema": "Greenwashing-Verbot: Was seit Herbst 2026 bei Umweltwerbung gilt",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Die EU-Grundlage: Richtlinie (EU) 2024/825 („Empowering Consumers for the Green Transition“, kurz EmpCo) ändert die UGP-Richtlinie 2005/29/EG und die Verbraucherrechte-Richtlinie. Die Mitgliedstaaten mussten sie bis 27.03.2026 umsetzen, anzuwenden ist sie ab 27.09.2026.",
+   "beleg": "Richtlinie (EU) 2024/825 vom 28.02.2024, ABl. L, 6.3.2024. Geltungsdatum bestätigt bei IHK Cottbus und IHK Schwerin",
+   "links": [
+    {
+     "text": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/service-und-beratung/recht/wettbewerbsrecht/strengere-regeln-fuer-umwelt-und-nachhaltigkeitsaussagen-7035050"
+    },
+    {
+     "text": "IHK Schwerin",
+     "url": "https://www.ihk.de/schwerin/recht/wirtschaftsrecht/wettbewerbsrecht/greenwashing-6984696"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "EUR-Lex war in dieser Recherche nicht abrufbar (Zugriff blockiert). Das Geltungsdatum 27.09.2026 ist über das deutsche Gesetz (#2) und die IHK geprüft. Richtliniendatum (28.02.2024) und Umsetzungsfrist (27.03.2026) sind nicht am Original geprüft. Vor dem Skript einmal im Amtsblatt gegenlesen."
+  },
+  {
+   "nr": "2",
+   "aussage": "Die deutsche Umsetzung: „Drittes Gesetz zur Änderung des Gesetzes gegen den unlauteren Wettbewerb“ vom 12.02.2026, BGBl. 2026 I Nr. 43. Es gilt ab 27.09.2026. Nur § 5 Abs. 6 UWG (Informationspflichten bei Fernabsatz-Finanzdienstleistungen) gilt schon seit 19.06.2026.",
+   "beleg": "buzer.de: 3. UWGÄndG · Verkündung recht.bund.de, BGBl. 2026 I Nr. 43 (über IHK Cottbus verlinkt)",
+   "links": [
+    {
+     "text": "buzer.de: 3. UWGÄndG",
+     "url": "https://www.buzer.de/gesetz/17410/index.htm"
+    },
+    {
+     "text": "recht.bund.de, BGBl. 2026 I Nr. 43",
+     "url": "https://www.recht.bund.de/bgbl/1/2026/43"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Gesetzestext (buzer-Fassung) geprüft. Die IHK Cottbus nennt die Umsetzung „nahezu 1:1“. Die im Briefing vermutete Geltung ab 27.09.2026 stimmt. Neue Begriffe in § 2 Abs. 2 UWG: allgemeine Umweltaussage, anerkannte hervorragende Umweltleistung, Nachhaltigkeitssiegel, Umweltaussage, Zertifizierungssystem. Eine eigene Abverkaufs- oder Übergangsfrist für bereits gedruckte Verpackungen nennt die IHK nicht."
+  },
+  {
+   "nr": "3",
+   "aussage": "Kernverbot 1, pauschale Umweltwörter: Neue Nr. 4a der „Schwarzen Liste“ (Anhang zu § 3 Abs. 3 UWG): Eine allgemeine Umweltaussage ist stets unzulässig, wenn der Unternehmer keine ihr zugrunde liegende anerkannte hervorragende Umweltleistung nachweisen kann. Beispiele laut IHK: „umweltfreundlich“, „ökologisch“, „grün“, „klimafreundlich“, „biologisch abbaubar“.",
+   "beleg": "wie #2 (Anhang Nr. 4a) · IHK Cottbus",
+   "links": [
+    {
+     "text": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/service-und-beratung/recht/wettbewerbsrecht/strengere-regeln-fuer-umwelt-und-nachhaltigkeitsaussagen-7035050"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Gesetzestext und an der IHK-Erläuterung geprüft. „Schwarze Liste“ heißt: Es kommt nicht darauf an, ob im Einzelfall jemand getäuscht wird. Die Wortbeispiele stammen aus der IHK-Erläuterung, nicht aus dem Gesetz selbst. Ein Wort ist nur dann „allgemein“, wenn es nicht im selben Medium klar und auffällig konkretisiert wird (so die Richtlinienlogik, hier nicht am Original geprüft)."
+  },
+  {
+   "nr": "4",
+   "aussage": "Was als „hervorragende Umweltleistung“ zählt: im Wesentlichen das EU-Ecolabel, offiziell anerkannte Typ-I-Umweltzeichen nach EN ISO 14024 oder gleichwertige anerkannte Regelungen.",
+   "beleg": "IHK Gera, „Schwarze Liste im UWG“ mit Verweis auf FAQ der EU-Kommission, Frage 7",
+   "links": [
+    {
+     "text": "IHK Gera, „Schwarze Liste im UWG“",
+     "url": "https://www.ihk.de/gera/recht-und-steuern/fokus-empco/kt2-schwarze-liste-7015110"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Aus zweiter Hand (IHK), die Kommissions-FAQ selbst nicht geprüft. Folge fürs Skript: Ein selbst gemessener „30 % weniger CO₂“-Wert ist keine allgemeine Umweltaussage mehr, sondern eine konkrete. Er bleibt erlaubt, muss aber stimmen und belegbar sein (§ 5 UWG). Ob EMAS (Managementsystem) für Produktaussagen reicht, bleibt offen."
+  },
+  {
+   "nr": "5",
+   "aussage": "Kernverbot 2, Kompensation: Neue Nr. 4c: verboten ist die Behauptung, ein Produkt habe aufgrund der Kompensation von Treibhausgasemissionen „neutrale, verringerte oder positive Auswirkungen auf die Umwelt“. Produktbezogenes „klimaneutral“ oder „CO₂-neutral“ allein über Zertifikate ist damit vorbei.",
+   "beleg": "wie #2 (Anhang Nr. 4c) · IHK Gera · IHK Cottbus",
+   "links": [
+    {
+     "text": "IHK Gera",
+     "url": "https://www.ihk.de/gera/recht-und-steuern/fokus-empco/kt2-schwarze-liste-7015110"
+    },
+    {
+     "text": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/service-und-beratung/recht/wettbewerbsrecht/strengere-regeln-fuer-umwelt-und-nachhaltigkeitsaussagen-7035050"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Gesetzestext geprüft. Laut IHK bleibt zulässig: echte Reduktion über den Lebenszyklus nachweisen und unternehmensbezogene Kommunikation über die Finanzierung von Klimaprojekten. Wichtig für die Moderation: Kompensation selbst ist nicht verboten, nur die Produktaussage „neutral durch Ausgleich“."
+  },
+  {
+   "nr": "6",
+   "aussage": "Kernverbot 3, Siegel: Neue Nr. 2a: verboten ist ein Nachhaltigkeitssiegel, das weder auf einem Zertifizierungssystem beruht noch staatlich festgesetzt ist. Laut IHK betrifft das auch soziale Siegel („Top-Arbeitgeber“) und Bildelemente auf Verpackungen. NGO-Logos und Warentests bleiben erlaubt.",
+   "beleg": "wie #2 (Anhang Nr. 2a) · IHK Cottbus",
+   "links": [
+    {
+     "text": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/service-und-beratung/recht/wettbewerbsrecht/strengere-regeln-fuer-umwelt-und-nachhaltigkeitsaussagen-7035050"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Gesetzestext geprüft, Auslegung (soziale Siegel, NGO-Logos, Warentests) nur nach IHK. Ein Zertifizierungssystem muss u. a. von einem unabhängigen Dritten überwacht werden (Richtliniendefinition, hier nicht am Original geprüft)."
+  },
+  {
+   "nr": "7",
+   "aussage": "Weitere neue Verbote: Nr. 4b: Aussage über das ganze Produkt oder Unternehmen, wenn nur ein Teil betroffen ist (Beispiel: „aus Recyclingmaterial“, wenn nur die Verpackung recycelt ist). Nr. 10a: gesetzlich vorgeschriebene Eigenschaften als Besonderheit bewerben. Nr. 23d: irreführende Angaben zu Haltbarkeit, Reparierbarkeit und Software-Updates.",
+   "beleg": "IHK Gera · wie #2",
+   "links": [
+    {
+     "text": "IHK Gera",
+     "url": "https://www.ihk.de/gera/recht-und-steuern/fokus-empco/kt2-schwarze-liste-7015110"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Beispiele von der IHK. Nr. 23d gehört eher zu „geplanter Obsoleszenz“, im Skript höchstens in einem Satz."
+  },
+  {
+   "nr": "8",
+   "aussage": "Zukunftsversprechen: Aussagen wie „bis 2030 klimaneutral“ gelten künftig als irreführend, wenn es keinen öffentlich einsehbaren Umsetzungsplan mit messbaren, zeitgebundenen Zielen gibt.",
+   "beleg": "IHK Cottbus",
+   "links": [
+    {
+     "text": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/service-und-beratung/recht/wettbewerbsrecht/strengere-regeln-fuer-umwelt-und-nachhaltigkeitsaussagen-7035050"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Aus zweiter Hand (IHK). Die genaue Stelle im neuen § 5 UWG und die Richtlinienvorgabe zur Prüfung durch einen unabhängigen Sachverständigen sind nicht am Original geprüft. Im Skript ohne Paragrafen formulieren."
+  },
+  {
+   "nr": "9",
+   "aussage": "Der BGH war schon vorher streng: Urteil vom 27.06.2024, I ZR 98/23 (Fruchtgummi, „klimaneutral“ in einer Fachzeitschriftenanzeige mit Logo eines Klimadienstleisters). Wer mit einem mehrdeutigen Umweltbegriff wirbt, muss in der Werbung selbst erklären, was gemeint ist. Reduktion und Kompensation sind nicht gleichwertig, „im Klimaschutz hat die Reduktion Vorrang“. Ein Verweis auf eine Website reicht nicht. Kläger: Wettbewerbszentrale, Vorinstanzen hatten abgewiesen.",
+   "beleg": "LTO-Bericht zu BGH I ZR 98/23 · weitere Berichte z. B. beck-aktuell",
+   "links": [
+    {
+     "text": "LTO-Bericht zu BGH I ZR 98/23",
+     "url": "https://www.lto.de/recht/hintergruende/h/bgh-izr9823-werbung-klimaneutral-katjes-irrefuehrung"
+    },
+    {
+     "text": "beck-aktuell",
+     "url": "https://www.beck-aktuell.de/daily/meldung/detail/bgh-irrefuehrung--werbung-klimaneutral"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Nur aus zweiter Hand (LTO, auf Basis der BGH-Pressemitteilung). Urteilsgründe nicht geprüft. Rechtsgrundlage war § 5 Abs. 1 UWG (Irreführung), also das alte Recht. Seit 27.09.2026 ist „klimaneutral durch Kompensation“ auf Produktebene ohnehin verboten (#5). Das Urteil zeigt: Die Richtung galt schon vor dem Gesetz."
+  },
+  {
+   "nr": "10",
+   "aussage": "Green-Claims-Richtlinie: gescheitert. Vorschlag COM(2023) 166 vom 22.03.2023 sollte Umweltaussagen vorab von Dritten prüfen lassen. Parlament 12.03.2024, Rat allgemeine Ausrichtung 17.06.2024, Trilog ab 28.01.2025. Am 20.06.2025 kündigte die Kommission die Rücknahme an, der dritte Trilog am 23.06.2025 fiel aus. Im Arbeitsprogramm 2027 (04.11.2026) steht der Vorschlag auf der Liste der 18 zurückzuziehenden Vorschläge, Rücknahme „innerhalb von sechs Monaten“.",
+   "beleg": "Europäisches Parlament, Legislative Train · Kommission, Arbeitsprogramm 2027, Liste der Rücknahmen (Wiedergabe der Pressemitteilung) · ESG Today, 04.11.2026",
+   "links": [
+    {
+     "text": "Europäisches Parlament, Legislative Train",
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-substantiating-green-claims"
+    },
+    {
+     "text": "Kommission, Arbeitsprogramm 2027, Liste der Rücknahmen (Wiedergabe der Pressemitteilung)",
+     "url": "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-11-04-commission-work-programme-2027-18-pending-eu-proposals-to-be-withdrawn"
+    },
+    {
+     "text": "ESG Today, 04.11.2026",
+     "url": "https://www.esgtoday.com/eu-commission-scraps-green-claims-directive/"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Zeitleiste am Parlamentsdokument geprüft, Rücknahme über Wiedergaben der Kommissionsmitteilung. Widerspruch: Die Kommission begründet laut Wiedergabe, der Rat habe sich im Juni 2024 nicht auf ein Mandat geeinigt. Das Parlament verzeichnet für 17.06.2024 aber eine allgemeine Ausrichtung des Rats. Nicht zitieren. Prüfpunkt vor Sendung (Mai/Juni 2027): Ist die Rücknahme im Amtsblatt veröffentlicht? Dann „zurückgezogen“, sonst „Rücknahme angekündigt“."
+  },
+  {
+   "nr": "11",
+   "aussage": "EU-Sweep (Behördenprüfung): Prüfung 2020, veröffentlicht 28.01.2021. Von 344 näher geprüften Umweltaussagen auf Websites waren nach Einschätzung der Behörden 42 % übertrieben, falsch oder irreführend und möglicherweise unlauter. 37 % nutzten vage Begriffe wie „conscious“, „eco-friendly“, „sustainable“. In 59 % fehlten leicht zugängliche Belege.",
+   "beleg": "EU-Kommission, Pressemitteilung IP/21/269 (PDF)",
+   "links": [
+    {
+     "text": "EU-Kommission, Pressemitteilung IP/21/269 (PDF)",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_21_269/IP_21_269_EN.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Korrektur zum Briefing: Die „53 %“ stammen nicht aus diesem Sweep (siehe #12). Die 344 Aussagen sind vorab als verdächtig ausgewählt, also keine repräsentative Stichprobe aller Umweltwerbung."
+  },
+  {
+   "nr": "12",
+   "aussage": "Kommissionsstudie 2020: 53,3 % der untersuchten Umweltaussagen in der EU waren vage, irreführend oder unbegründet, 40 % ohne jeden Beleg. Es gab mindestens 230 Nachhaltigkeitssiegel.",
+   "beleg": "EU-Kommission, Pressemitteilung IP/23/1692 vom 22.03.2023 (PDF)",
+   "links": [
+    {
+     "text": "EU-Kommission, Pressemitteilung IP/23/1692 vom 22.03.2023 (PDF)",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_1692/IP_23_1692_EN.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Die Pressemitteilung ist geprüft, die zugrunde liegende Studie von 2020 nicht (Stichprobe und Methode unbekannt). Im Skript als „laut EU-Kommission“ zitieren."
+  },
+  {
+   "nr": "13",
+   "aussage": "Deutsches Experiment, Lebensmittel: 2.109 Befragte bewerteten 16 häufige Umweltclaims. Ohne Claim erkannten 70 % das vegane Patty als klimafreundlichstes Produkt, mit Claims auf den Konkurrenzprodukten nur 58 %. 72 % halten regionale Produkte fälschlich immer für klimafreundlicher. Kernsatz: „Grüne Werbeclaims auf Lebensmitteln haben erhebliches Greenwashing-Potenzial.“",
+   "beleg": "vzbv (Projekt Lebensmittelklarheit), durchgeführt von Zühlsdorf + Partner und Universität Göttingen: Pressemitteilung 09.03.2023 · Studie (PDF) · Chartbook (PDF)",
+   "links": [
+    {
+     "text": "Pressemitteilung 09.03.2023",
+     "url": "https://www.vzbv.de/pressemitteilungen/greenwashing-nachhaltigkeitswerbung-schadet-mehr-als-sie-nutzt"
+    },
+    {
+     "text": "Studie (PDF)",
+     "url": "https://www.vzbv.de/sites/default/files/2023-02/23-02_24_Gruene-Marketingclaims-auf-Lebensmitteln.pdf"
+    },
+    {
+     "text": "Chartbook (PDF)",
+     "url": "https://www.vzbv.de/sites/default/files/2023-03/23-03-03_Chartbook_Grüne%20Marketingclaims.pdf"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "An der Pressemitteilung geprüft, Studien-PDF nicht vollständig gelesen (Erhebungsart, Zellgrößen offen). Befragungsexperiment, gemessen werden Einschätzungen, kein Kauf. Auftraggeber ist eine Verbraucherorganisation mit klarer Position. Deutschland-Bezug."
+  },
+  {
+   "nr": "14",
+   "aussage": "Wie wenig „klimaneutral“ verstanden wird: Nur 10 % ordnen „Klimaneutralität“ und Kompensation korrekt ein. Ein „plastikfrei“-Claim auf einem Schokoriegel hob die positive Gesamt-Umwelteinschätzung auf 56 %, 30 Prozentpunkte mehr als ohne Claim.",
+   "beleg": "wie #13",
+   "links": [],
+   "stufe": "2",
+   "anmerkung": "An der Pressemitteilung geprüft. Der „plastikfrei“-Befund ist ein Halo-Effekt: Ein Teilmerkmal färbt das Gesamturteil. Genau das adressiert Nr. 4b (#7)."
+  },
+  {
+   "nr": "15",
+   "aussage": "Gefühlte Heuchelei: Im Experiment verbesserte grüne Werbung bei schlechter tatsächlicher Umweltleistung die Markeneinstellung nicht, laut Abstract verschlechterte sie sie gegenüber allgemeiner oder keiner Werbung. Bei guter Leistung schnitten sowohl grüne als auch allgemeine Unternehmenswerbung schlechter ab als gar keine Werbung.",
+   "beleg": "Nyilasy, G., Gangadharbatla, H. & Paladino, A. (2014): Perceived Greenwashing: The Interactive Effects of Green Advertising and Corporate Environmental Performance on Consumer Reactions. Journal of Business Ethics 125(4), 693–707. Abstract (IDEAS/RePEc) · MFK-Studiendatenbank",
+   "links": [
+    {
+     "text": "Abstract (IDEAS/RePEc)",
+     "url": "https://ideas.repec.org/a/kap/jbuset/v125y2014i4p693-707.html"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Nur das Abstract geprüft. 3×3-Design, 302 US-Studierende, fiktive Chemiefirma. Laut MFK-Studiendatenbank ist der Interaktionseffekt klein und der Einzelvergleich „grün schlechter als allgemein“ bei schlechter Leistung nicht signifikant. Deshalb vorsichtig: „hilft nicht“, nicht „schadet deutlich“."
+  },
+  {
+   "nr": "16",
+   "aussage": "Die Nachhaltigkeits-Falle: Nachhaltige Produkte werden mit „sanft“ verbunden. Wo Stärke zählt (Reinigungsmittel, Reifen), sinkt die Präferenz für die grüne Variante. Feldbeobachtung bei der Schweinegrippe-Warnung 2009: Mit sichtbarer Person in der Nähe nahmen 72 % das „Eco Friendly“-Desinfektionsmittel, unbeobachtet nur 27 % (51 Personen, p < 0,01).",
+   "beleg": "Luchs, M. G., Naylor, R. W., Irwin, J. R. & Raghunathan, R. (2010): The Sustainability Liability. Journal of Marketing 74(5). Volltext (William & Mary)",
+   "links": [
+    {
+     "text": "Volltext (William & Mary)",
+     "url": "https://scholarworks.wm.edu/server/api/core/bitstreams/bfce0c59-7931-4cd5-8f75-4ef61e2b1756/content"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Volltext geprüft. Fünf Studien, 39 bis 281 Teilnehmende (Studierende, USA). Die Desinfektions-Beobachtung hat nur 51 Fälle, ohne Randomisierung der Personen. Zeigt nicht, dass Nachhaltigkeit generell schadet. Gut als Gegengewicht zu „grün verkauft immer“."
+  },
+  {
+   "nr": "17",
+   "aussage": "Meta-Analyse grüne Werbung: Über veröffentlichte Experimente hinweg hatten grüne Botschaften laut Abstract signifikante Effekte auf Einstellung zur Anzeige, zur Marke und auf Kaufabsicht, die je nach Bedingungen schwankten.",
+   "beleg": "Effects of green messages in advertisements: a meta-analysis. International Journal of Advertising 43(1), 2024, 36–52. Abstract (Penn State) · Verlag",
+   "links": [
+    {
+     "text": "Abstract (Penn State)",
+     "url": "https://pure.psu.edu/en/publications/effects-of-green-messages-in-advertisements-a-meta-analysis/"
+    },
+    {
+     "text": "Verlag",
+     "url": "https://informahealthcare.com/doi/abs/10.1080/02650487.2023.2252675"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Nur Abstract. Autoren (laut Katalog Shen, F. u. a.), Effektgrößen, Studienzahl und Moderatoren nicht geprüft. Gemessen werden Absichten in Laborexperimenten. Im Skript höchstens: „Im Labor wirken grüne Botschaften, wie stark, hängt von den Umständen ab.“"
+  },
+  {
+   "nr": "18",
+   "aussage": "Konkrete Labels statt vager Wörter: In einem randomisierten Experiment in einem Online-Testsupermarkt (UK, N = 1.051) senkten standardisierte Umwelt-Labels (A–E oder „Petal“) den Umwelt-Score des Warenkorbs um rund 3,9 Perzentilpunkte (Kontrolle 61,9), die geschätzten Treibhausgas-Emissionen um etwa 14–15 %.",
+   "beleg": "Potter, C. et al. (2024), PLOS ONE 19(9): e0309386 (Neuveröffentlichung nach Rücknahme der Fassung von 2022). Volltext (Oxford ORA)",
+   "links": [
+    {
+     "text": "Volltext (Oxford ORA)",
+     "url": "https://ora.ox.ac.uk/objects/uuid:13dddb08-6fe5-481f-b213-24de08f3db3f/files/rjs956h35k"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Volltext geprüft. Hypothetische Käufe, Vegetarier ausgeschlossen, Daten von Anfang 2020. Die Autoren nennen es selbst einen „proof-of-principle“. Die erste Fassung wurde wegen falscher Labels zurückgezogen, das offen sagen. Passt zur Logik des Gesetzes: belegte, vergleichbare Angaben statt „grün“."
+  }
+ ]
+}

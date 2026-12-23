@@ -1,0 +1,204 @@
+{
+ "nummer": 77,
+ "thema": "Deutsch gefragt, englisch geantwortet? Aus welchen Sprachen KI-Antworten stammen",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Das Ausgangsmaterial ist englisch: Laut W3Techs sind 49,4 % der Websites englischsprachig, 5,9 % deutschsprachig (Spanisch 6,1 %, Japanisch 4,8 %, Französisch 4,6 %).",
+   "beleg": "W3Techs, Content Languages, historischer Überblick, Stand 22.12.2026",
+   "links": [
+    {
+     "text": "W3Techs, Content Languages, historischer Überblick",
+     "url": "https://w3techs.com/technologies/history_overview/content_language"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Welche Websites gezählt werden, sagt die Seite nicht (W3Techs misst üblicherweise die meistbesuchten Websites, hier nicht geprüft). Zählt Websites, nicht Seiten oder Textmenge. Als Größenordnung brauchbar."
+  },
+  {
+   "nr": "2",
+   "aussage": "Trainingsdaten noch extremer (Beispiel Llama 2): 89,70 % Englisch, 0,17 % Deutsch, 8,38 % „unbekannt“ (großteils Code). Wörtlich: „Most data is in English, meaning that Llama 2 will perform best for English-language use cases.“",
+   "beleg": "Touvron, H. et al. (2023): Llama 2: Open Foundation and Fine-Tuned Chat Models. arXiv 2307.09288, Tabelle 10. ar5iv-Fassung",
+   "links": [
+    {
+     "text": "ar5iv-Fassung",
+     "url": "https://ar5iv.labs.arxiv.org/html/2307.09288"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Volltext geprüft. Herstellerangabe (Meta) zu einem Modell von 2023. Für heutige Modelle von OpenAI, Google oder Anthropic gibt es keine veröffentlichte Sprachverteilung. Nur als Illustration, nicht als „so ist es bei ChatGPT“."
+  },
+  {
+   "nr": "3",
+   "aussage": "Modelle „denken“ näher am Englischen: Bei Llama-2-Modellen lassen sich in den mittleren Schichten schon die richtigen Antwortwörter auslesen, aber mit höherer Wahrscheinlichkeit in ihrer englischen Form als in der Eingabesprache. Die Autoren folgern, der abstrakte „Konzeptraum“ liege näher am Englischen.",
+   "beleg": "Wendler, C., Veselovsky, V., Monea, G. & West, R. (2024): Do Llamas Work in English? On the Latent Language of Multilingual Transformers. ACL 2024. ACL Anthology",
+   "links": [
+    {
+     "text": "ACL Anthology",
+     "url": "https://aclanthology.org/2024.acl-long.820"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Abstract geprüft. Getestet an offenen Llama-2-Modellen, nicht an ChatGPT oder Gemini. Erklärt eine mögliche Ursache für englische Prägung, sagt aber nichts über die Quellen einer Websuche. Im Skript als Hintergrund, nicht als Beleg für Zitate."
+  },
+  {
+   "nr": "4",
+   "aussage": "Gleiche Sprache bevorzugt: In Retrieval und Antwortgenerierung zeigten LLMs eine „systemic bias towards information in the same language as the query language“. Gibt es nichts in der Fragesprache, bevorzugen sie Dokumente in großen Sprachen. Die Autoren warnen vor sprachspezifischen „filter bubbles“.",
+   "beleg": "Sharma, N., Murray, K. & Xiao, Z. (2025): Faux Polyglot: A Study on Information Disparity in Multilingual Large Language Models. NAACL 2025, 8090–8107. ACL Anthology",
+   "links": [
+    {
+     "text": "ACL Anthology",
+     "url": "https://aclanthology.org/2025.naacl-long.411"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Abstract geprüft. Kontrolliertes Setup mit vorgegebenen Dokumenten (RAG), keine Live-Suche. Für Marken heißt das: Wer auf Deutsch fragt, bekommt eher deutsche Inhalte, wenn es sie gibt."
+  },
+  {
+   "nr": "5",
+   "aussage": "Retriever und Generator ziehen unterschiedlich: Retriever bevorzugen „high-resource and query languages“, Generatoren die Fragesprache oder lateinische Schrift. Das führe zu „inconsistent outputs“.",
+   "beleg": "Park, J. & Lee, H. (2025): Investigating Language Preference of Multilingual RAG Systems. Findings of ACL 2025. arXiv · ACL Anthology",
+   "links": [
+    {
+     "text": "arXiv",
+     "url": "https://arxiv.org/abs/2502.11175v2"
+    },
+    {
+     "text": "ACL Anthology",
+     "url": "https://aclanthology.org/2025.findings-acl.295"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Abstract geprüft. Wie #4 ein kontrolliertes RAG-Experiment. Zusammen mit #4: Zwei Kräfte wirken gegeneinander, „Fragesprache“ und „große Sprache“. Welche gewinnt, hängt vom System ab."
+  },
+  {
+   "nr": "6",
+   "aussage": "Live-Systeme lokalisieren unterschiedlich stark: 100 englische Konsumfragen aus 10 Branchen, übersetzt in Deutsch, Französisch, Spanisch, Japanisch und Chinesisch. Google-Zitate überlappen zwischen Englisch und anderer Sprache meist nur zu 0–0,1 (Jaccard). Gemini erreicht für Englisch–Deutsch rund 0,32. Deutsch ist laut Autoren „stark lokalisiert“, behält aber einen größeren englischen Anteil als etwa Japanisch. Claude zitiert englischlastiger, ChatGPT und Perplexity stärker in der Zielsprache.",
+   "beleg": "Chen, M., Wang, X., Chen, K. & Koudas, N. (2025): Generative Engine Optimization: How to Dominate AI Search. arXiv 2509.08919, Abschnitt 4.2.3. HTML-Fassung",
+   "links": [
+    {
+     "text": "HTML-Fassung",
+     "url": "https://arxiv.org/html/2509.08919v1"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Volltext (Abschnitt 4.2.3) geprüft. Bereits in F35 #16 verwendet, hier nur die Deutschland-Details ergänzen. Universität Toronto, 2025, Einmalmessung. Prozentwerte je Engine stehen nur in Diagrammen."
+  },
+  {
+   "nr": "7",
+   "aussage": "Widerspruch, für Deutschland gemessen: Laut SISTRIX sind bei deutschen Prompts 68 % der stabilen ChatGPT-Kernquellen englischsprachig, bei Googles AI Mode stammen 80 % der Kernquellen von deutschen Domains.",
+   "beleg": "SISTRIX, J. Beus: „AI Citation drift“ (2026), über MFK-Studiendatenbank und F35 #15",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "In dieser Recherche nicht erneut abrufbar (Zugriff blockiert), Werte aus der Studiendatenbank (dort am Original geprüft). Messgegenstand sind „Kernquellen“, die über Wochen stabil bleiben, nicht alle Zitate. Das erklärt teilweise den Widerspruch zu #6. Nur verweisen."
+  },
+  {
+   "nr": "8",
+   "aussage": "ChatGPT sucht im Hintergrund auf Englisch: Bei deutschen Prompts liefen 20,4 % der Fan-out-Suchanfragen von ChatGPT komplett auf Englisch, weitere 3,9 % gemischt. Beispiel: Aus „Wie lange baut Mercedes noch den GLB?“ wurde „Mercedes GLB production end 2026 successor electric GLB“. Besonders bei internationalen Marken, Technik und Unterhaltung.",
+   "beleg": "Ahrefs, L. Linehan u. a.: „Query Fan-out: Wie ChatGPT sucht – mit 15 Mio. Suchanfragen und deutschen Daten“, 11.11.2026, aktualisiert 01.12.2026",
+   "links": [
+    {
+     "text": "„Query Fan-out: Wie ChatGPT sucht – mit 15 Mio. Suchanfragen und deutschen Daten“",
+     "url": "https://ahrefs.com/de/blog/query-fan-out-chatgpt/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Basis: 1,24 Mio. ChatGPT-Antworten aus dem deutschen Prompt-Set von Ahrefs Brand Radar, davon 53.029 mit Websuche (4,3 %), 65.247 Fan-outs, Crawls 26.07.–29.09.2026. Größe und Ziehung der Sprachstichprobe nennt Ahrefs nicht. Passt zu F65 #18 (28 % Englisch, B2B, 25 Prompts)."
+  },
+  {
+   "nr": "9",
+   "aussage": "Englische Quellen in deutschen KI-Antworten, Beispiele: In deutschen AI Overviews (November 2026) steht en.wikipedia.org auf Rang 7 der meistzitierten Domains (2,41 % der Zitate), bei ChatGPT auf Rang 18 (1,80 %). Bei ChatGPT taucht zusätzlich das Cambridge Dictionary auf (Rang 21, 1,63 %). Gleichzeitig stehen viele deutsche Domains in beiden Listen (de.wikipedia.org, duden.de, verbraucherzentrale.de).",
+   "beleg": "Ahrefs, M. Butterweck: „Google AI Overviews vs. ChatGPT: Welche Quellen zitieren KI-Systeme in Deutschland?“, 11.08.2026, aktualisiert 04.12.2026",
+   "links": [
+    {
+     "text": "„Google AI Overviews vs. ChatGPT: Welche Quellen zitieren KI-Systeme in Deutschland?“",
+     "url": "https://ahrefs.com/de/blog/ai-overviews-vs-chatgpt-quellen/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. 16,2 Mio. AIO-Zitate und 386.095 ChatGPT-Zitate, nur die Top 50 je Modell ausgewertet. Einen Gesamtanteil englischer Quellen nennt Ahrefs nicht. Ehrlich sagen: Die beste deutsche Zahl dazu ist SISTRIX (#7), und die misst nur Kernquellen."
+  },
+  {
+   "nr": "10",
+   "aussage": "Die unterschätzte Fremdsprache heißt Österreichisch: 15,8 % der deutschen AI Overviews zitieren mindestens eine österreichische oder Schweizer Quelle (Österreich 9,2 %, Schweiz 7,7 %, nach Suchvolumen gewichtet 12,1 %). Bei länderabhängigen Fragen sind es 11,7 %. Umgekehrt zitieren 75,9 % der österreichischen und 67,1 % der Schweizer AI Overviews mindestens eine deutsche Quelle.",
+   "beleg": "Ahrefs, M. Butterweck & S. Buck Leymann: „Falsches Land, falsche Antwort: AT und CH in deutschen AI Overviews“, 01.12.2026",
+   "links": [
+    {
+     "text": "„Falsches Land, falsche Antwort: AT und CH in deutschen AI Overviews“",
+     "url": "https://ahrefs.com/de/blog/ai-overviews-falsches-land/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. 20.122 Antworten mit Quellen aus 748.931 AI Overviews, Stichtag 27.10.2026, nur Fragen mit ≥ 600 Suchen/Monat (keine Zufallsstichprobe). Land per URL-Pfad oder Domainendung zugeordnet. Die Länderfragesets unterscheiden sich, AT/CH-Werte sind nicht direkt vergleichbar."
+  },
+  {
+   "nr": "11",
+   "aussage": "Wie oft das falsch wird: Rund 0,6 % der deutschen AI Overviews enthalten eine unmarkierte Aussage aus AT/CH, die für Deutschland nicht stimmen könnte, hochgerechnet etwa 4.700 Antworten. Von 544 länderabhängigen Antworten mit AT/CH-Quelle nannten nur 5 % das Land. Bei 35 gezielt nachgeprüften Fällen waren 27 für Deutschland korrekt, 5 nannten das Land, 3 waren falsch.",
+   "beleg": "wie #10",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Vorprüfung per KI („Verdachtscheck, kein Faktencheck“), Nachprüfung gezielt, nicht zufällig. „3 von 35“ ist keine Fehlerquote, das sagen die Autoren selbst. Die Ahrefs-Studie nennt dazu Markennamen mit Anteilen (z. B. Anteil von .at-Domains an den Zitaten einer Handelsmarke), siehe Rechtscheck."
+  },
+  {
+   "nr": "12",
+   "aussage": "Die Fragesprache entscheidet, welche Anbieter genannt werden: Buchhaltungssoftware für Freiberufler, sechs Sprachen, vier Server-Standorte (u. a. Berlin). Wurde in der Landessprache gefragt, kam in 1 von 24 Läufen ein globaler Anbieter. Auf Englisch über Istanbul und Tallinn kam in 12 Läufen kein lokaler Anbieter. Türkisch aus Berlin brachte deutsche Anbieter (5/6). Fazit: „query language decides which national supplier set a generative interface is willing to name“.",
+   "beleg": "Żatuchin, D. (2026): The Language of the Question Selects the Market. arXiv 2608.30052. PDF",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://arxiv.org/pdf/2608.30052"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Volltext geprüft. 234 Läufe, 29.–30.08.2026, ChatGPT-Weboberfläche und API. Kleine Fallzahlen (Deutschland-Vergleich p = 0,06, Deutschland und Norwegen zusammen p = 0,002). Die Top-Empfehlung wechselte bei 4 von 6 Prompts in jedem Arm. Kontrollkategorie (Projektmanagement) brachte nie einen heimischen Anbieter, laut Autor ein Hinweis auf Regulierung (Steuerrecht) als Treiber. Interessenkonflikt: Autor ist CEO von Rankfor.AI (KI-Sichtbarkeitsmessung), offengelegt. Die Sprache der zitierten Quellen wurde nicht ausgewertet."
+  },
+  {
+   "nr": "13",
+   "aussage": "Bei globalen Produkten ist die Sprache weniger wichtig: Sechs Szenarien (u. a. Kopfhörer, Saugroboter, Projektmanagement-Software), fünf Sprachen, je 40 Läufe. Bei Fluggesellschaften und Hotels schwankten die Empfehlungen stark je Sprache. Die vier anderen Kategorien blieben „largely stable“, etwa Roborock bei Saugrobotern mit 87,5 bis 97,5 %.",
+   "beleg": "R. Moaiandin (SALT.agency): „Lost in Translation: How Language Changes Which Brand AI Recommends“, Search Engine Journal, 13.10.2026",
+   "links": [
+    {
+     "text": "„Lost in Translation: How Language Changes Which Brand AI Recommends“",
+     "url": "https://searchenginejournal.com/lost-in-translation-how-language-changes-which-brand-ai-recommends/591585"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Deutsch wurde nicht getestet (Englisch, Arabisch, Russisch, Chinesisch, Persisch). Agenturstudie, 1.650 Antworten, Markenerkennung per Textabgleich, rund 40 Antworten manuell geprüft. Der Autor warnt selbst vor kleinen Fallzahlen. Nur als Hinweis: Globale Markenkategorien sind sprachstabiler als lokale."
+  },
+  {
+   "nr": "14",
+   "aussage": "Global oder lokal? Ist das Heimatland vorgegeben, schlagen LLMs überwiegend lokale Marken vor: GPT-4o in 75,0 %, Llama-3 in 85,0 %, Mistral in 76,4 % der Fälle. Gemma ist die Ausnahme (76,8 % global). Getestet wurde nur auf Englisch.",
+   "beleg": "Kamruzzaman, M., Nguyen, H. M. & Kim, G. L. (2024): „Global is Good, Local is Bad?“: Understanding Brand Bias in LLMs. arXiv 2406.13997. HTML",
+   "links": [
+    {
+     "text": "HTML",
+     "url": "https://arxiv.org/html/2406.13997v1"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Am Volltext geprüft. Preprint ohne Begutachtung, nur englische Prompts, lokale Marken aus 15 Ländern, ohne Websuche. Zeigt: Das Land im Prompt wirkt, unabhängig von der Sprache. Für das Skript eine Randnotiz."
+  },
+  {
+   "nr": "15",
+   "aussage": "Wie viel KI-Suche Deutschland überhaupt hat: In Deutschland erschien eine AI Overview bei 28,5 % der von Ahrefs verfolgten Keywords (Rang 36 von 50 Ländern). In der weltweiten AIO-Stichprobe sind 51,77 % der Datensätze englisch, 2,66 % deutsch.",
+   "beleg": "Ahrefs, E. Sarissky: „AI Overviews International“, Erstveröffentlichung 04.11.2025, aktualisiert 29.10.2026",
+   "links": [
+    {
+     "text": "„AI Overviews International“",
+     "url": "https://ahrefs.com/blog/ai-overviews-international"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Die Seite nennt widersprüchlich 217 Mio. bzw. 108 Mio. AIO-Abfragen als Basis. Der Sprachanteil bezieht sich auf die Ahrefs-Datenbank, nicht auf echte Suchanfragen. Nur als Kontext."
+  },
+  {
+   "nr": "16",
+   "aussage": "Deutsche Gesundheitsfragen, Herkunft der Quellen: Bei 50.807 deutschsprachigen Gesundheitsanfragen (Dezember 2025) war youtube.com mit 4,4 % die meistzitierte Domain, deutsche Behörden kamen auf 0,39 %, Fachzeitschriften auf 0,48 %.",
+   "beleg": "SE Ranking, über MFK-Studiendatenbank und F49",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Bereits in F49 verwendet. Nur verweisen, wenn das Skript zeigen will, dass „deutschsprachig“ nicht „deutsche Fachquelle“ heißt."
+  }
+ ]
+}

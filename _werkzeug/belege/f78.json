@@ -1,0 +1,211 @@
+{
+ "nummer": 78,
+ "thema": "Empfehlungsmarketing: Was ein geworbener Kunde wirklich wert ist",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Die Schlüsselstudie, deutsche Bank: Geworbene Kunden brachten nach Kontrollen 7,6 Cent pro Tag mehr Deckungsbeitrag, rund 27,74 € pro Jahr oder etwa 25 % über dem Schnitt nicht geworbener Kunden (30 Cent/Tag).",
+   "beleg": "Schmitt, P., Skiera, B. & Van den Bulte, C. (2011): Referral Programs and Customer Value. Journal of Marketing 75(1), 46–59. Volltext (Wharton), S. 52 · MFK-Studiendatenbank",
+   "links": [
+    {
+     "text": "Volltext (Wharton)",
+     "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Schmitt-Skiera-vandenBulte-2011-Referral-Programs-Customer-Value.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Volltext geprüft. Daten: 5.181 geworbene Kunden (Programm Jan.–Dez. 2006) und 4.633 zufällig gezogene, anders gewonnene Kunden derselben Monate, Beobachtung bis 09/2008 (33 Monate), nach Ausreißern 9.495. Keine Randomisierung, Kontrolle für Demografie und Akquisemonat. Name der Bank wird nicht genannt."
+  },
+  {
+   "nr": "2",
+   "aussage": "Der Margenvorsprung schmilzt: Der Unterschied sinkt um 23,1 Cent pro 1.000 Tage und ist nach rund 857 Tagen (etwa 29 Monaten) rechnerisch weg.",
+   "beleg": "wie #1, S. 52–53",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Am Volltext geprüft. Wichtig gegen die Erzählung „geworbene Kunden sind einfach bessere Kunden“: Der Vorsprung bei der Marge ist vorübergehend."
+  },
+  {
+   "nr": "3",
+   "aussage": "Treuer, und das bleibt: Das Abwanderungsrisiko geworbener Kunden ist nach Kontrollen rund 18 % niedriger, die Bleibequote nach 33 Monaten 82,0 % gegenüber 79,2 %. Anders als die Marge erodiert dieser Vorsprung nicht signifikant.",
+   "beleg": "wie #1, S. 53",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Am Volltext geprüft. In absoluten Zahlen sind das knapp 3 Prozentpunkte (eigene Rechnung), relativ 18 % beim Abwanderungsrisiko. Im Skript beides nennen, sonst klingt es größer, als es ist."
+  },
+  {
+   "nr": "4",
+   "aussage": "Was ein geworbener Kunde wert ist: Über sechs Jahre rund 40 € mehr Kundenwert, etwa 16 % über dem Schnitt nicht geworbener Kunden (253 €), nach Akquisekosten rund 25 %. Beobachtet über 33 Monate waren es 49 € (rund 25 %). Bei 25 € Prämie schätzen die Autoren eine Rendite von etwa 60 % über sechs Jahre.",
+   "beleg": "wie #1, S. 54 und 56",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Am Volltext geprüft. Prämie im Programm: 25-€-Gutschein je Empfehlung, ohne Mindestlaufzeit (S. 49). Die Autoren: Der Wertunterschied ist die Obergrenze für die Prämie. Der Effekt ist nicht gleich verteilt: schwächer oder nicht vorhanden bei Kunden über 55 und bei margenschwachen Kunden (S. 54–55)."
+  },
+  {
+   "nr": "5",
+   "aussage": "Der Werber ist der Anker: Dieselbe Bank, 1.799 Werber-Geworbenen-Paare. Geworbene haben ein rund 40 % niedrigeres Abwanderungsrisiko, aber nur, solange der Werber selbst Kunde bleibt. Kündigt der Werber, ist ihr Risiko rund 280 % höher als bei nicht geworbenen Kunden. Wörtlich: „referrals exhibit lower churn only as long as their referrer has not churned.“",
+   "beleg": "Van den Bulte, C., Bayer, E., Skiera, B. & Schmitt, P. (2018): How Customer Referral Programs Turn Social Capital into Economic Capital. Journal of Marketing Research 55(1). Volltext (Wharton)",
+   "links": [
+    {
+     "text": "Volltext (Wharton)",
+     "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/07/VdB-et-al.-JMR-2018.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Volltext geprüft. Zusätzlich 3.663 nicht geworbene Kunden, 01/2006–09/2008. Gleiche Bank und Datenbasis wie #1, keine unabhängige Replikation. Empfehlung der Autoren: Werber gezielt unter Kunden suchen, die seit mindestens sechs Monaten dabei sind, hohe Margen haben und selten kündigen (nicht experimentell getestet)."
+  },
+  {
+   "nr": "6",
+   "aussage": "Geworbene werben mehr: Geworbene Kunden empfehlen selbst 31–58 % häufiger als andere Kunden (je nach Schätzmethode, ohne Kontrollen 75 %). In 19 von 20 Unternehmen eines Referral-Software-Datensatzes zeigte sich dasselbe Muster. Wer das ignoriert, unterschätzt laut Autoren 20–36 % des Wertunterschieds.",
+   "beleg": "Gershon, R. & Jiang, Z.: Referral Contagion: Downstream Benefits of Customer Referrals. Journal of Marketing Research, DOI 10.1177/00222437241257886. Accepted Manuscript (Wharton)",
+   "links": [
+    {
+     "text": "Accepted Manuscript (Wharton)",
+     "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2020/06/gershon-jiang-2024-express-referral-contagion-downstream-benefits-of-customer-referrals.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Manuskript geprüft. Hauptdaten: eine Mobile-Cashback-Firma mit 41,2 Mio. Kunden, 2012–2022 (Stufe 3). Dazu ein Feldexperiment mit rund 10 Mio. geworbenen Kunden: Ein Push-Hinweis „Sie kamen über eine Empfehlung“ hob die Empfehlungsrate um etwa 21 % (Stufe 1). Erscheinungsjahr im Manuskript nicht genannt (Dateiname: 2024)."
+  },
+  {
+   "nr": "7",
+   "aussage": "Was das Werben mit dem Werber macht (Mobilfunk): Im Feldexperiment sank die Abwanderung von Kunden, die jemanden geworben hatten, innerhalb eines Jahres von 19 % auf 7 %, ihr monatlicher Umsatz stieg um 11,4 % gegenüber einer gematchten Kontrollgruppe. Am stärksten bei kurzer Kundenbeziehung.",
+   "beleg": "Garnefeld, I., Eggert, A., Helm, S. V. & Tax, S. S. (2013): Growing Existing Customers' Revenue Streams Through Customer Referral Programs. Journal of Marketing 77(4), 17–32. Abstract (Arizona State, Center for Services Leadership) · Eintrag Uni Paderborn",
+   "links": [
+    {
+     "text": "Abstract (Arizona State, Center for Services Leadership)",
+     "url": "https://csl.wpcarey.asu.edu/growing-existing-customers-revenue-streams-through-customer-referral-programs"
+    },
+    {
+     "text": "Eintrag Uni Paderborn",
+     "url": "https://ris.uni-paderborn.de/record/4851"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Nur das Abstract geprüft. Daten eines „global cellular telecom provider“, Land und Fallzahl nicht im Abstract (deutsches Autorenteam, Deutschland nicht bestätigt). „Gematchte Kontrollgruppe“ heißt: Die Werber haben sich selbst entschieden zu werben. Selbstselektion bleibt möglich, daher nicht reine Stufe 1. Laborteil: Höhere Prämien stärkten auch die Einstellung, kleine nur das Verhalten."
+  },
+  {
+   "nr": "8",
+   "aussage": "Prämien wirken vor allem bei schwachen Marken und losen Kontakten: Eine Prämie hob die Empfehlungswahrscheinlichkeit bei der schwächeren Marke um mehr als 20 Prozentpunkte, bei der stärkeren um weniger als 10. Enge Freunde empfiehlt man auch ohne Prämie, bei entfernteren Bekannten wirkt sie stärker.",
+   "beleg": "Ryu, G. & Feick, L. (2007): A Penny for Your Thoughts: Referral Reward Programs and Referral Likelihood. Journal of Marketing 71(1) (Jahrgang/Heft nicht am Original geprüft). Wiedergabe: Baylor Keller Center, Zusammenfassung 2008",
+   "links": [
+    {
+     "text": "Baylor Keller Center, Zusammenfassung 2008",
+     "url": "https://kellercenter.hankamer.baylor.edu/news/story/2008/insider-referral-reward-programs-and-referral-likelihood"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Aus zweiter Hand (Hochschul-Zusammenfassung, Original nicht geprüft). Vier Experimente, gemessen wird Empfehlungs*absicht*. Fallzahlen und Prämienhöhen unbekannt."
+  },
+  {
+   "nr": "9",
+   "aussage": "Prämie für den Freund statt für den Werber: In zwei Feldexperimenten und einem Laborexperiment gewannen Prämien, die der Geworbene bekommt, mehr Neukunden als Prämien für den Werber. Grund: Der Werber hat dabei einen Reputationsgewinn, der Geworbene einen Grund, die Mühe des Abschlusses auf sich zu nehmen.",
+   "beleg": "Gershon, R., Cryder, C. & John, L. K. (2020): Why Prosocial Referral Incentives Work: The Interplay of Reputational Benefits and Action Costs. Journal of Marketing Research 57(1), 156–172. Abstract (WashU)",
+   "links": [
+    {
+     "text": "Abstract (WashU)",
+     "url": "https://profiles.wustl.edu/en/publications/why-prosocial-referral-incentives-work-the-interplay-of-reputatio/"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Nur Abstract geprüft, Fallzahlen und Effektgrößen nicht übernommen. Laut Abstract nutzen Unternehmen solche Prämien selten. Für das Skript die klarste kausale Evidenz zur Prämiengestaltung."
+  },
+  {
+   "nr": "10",
+   "aussage": "Prämien können schaden, bei Innovationen: Bei innovativen Angeboten senkte eine öffentlich sichtbare Prämie die Empfehlungsbereitschaft (Studie 5: 78,60 ohne gegen 47,73 mit Prämie für den Werber). Bei wenig innovativen Angeboten half sie. Verdeckte Prämien und Prämien für beide Seiten hoben den negativen Effekt auf.",
+   "beleg": "Dose, D. B., Walsh, G., Beatty, S. E. & Elsner, R. (2019): Unintended reward costs: The effectiveness of customer referral reward programs for innovative products and services. Journal of the Academy of Marketing Science 47(3), 438–459. Volltext (Springer) · Zitation (IDEAS)",
+   "links": [
+    {
+     "text": "Volltext (Springer)",
+     "url": "https://link.springer.com/article/10.1007/s11747-019-00635-z"
+    },
+    {
+     "text": "Zitation (IDEAS)",
+     "url": "https://ideas.repec.org/a/spr/joamsc/v47y2019i3d10.1007_s11747-019-00635-z.html"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Am Volltext geprüft (Studienübersicht). Studie 1 ist ein Feldexperiment mit einem deutschen Online-Shop (n = 480), Studien 2–5 Online-Experimente (n = 230 bis 334). Mechanismus: Wer für eine Empfehlung bezahlt wird, kann sich weniger als „Entdecker“ fühlen. Die Skala der Mittelwerte ist im geprüften Text nicht genannt."
+  },
+  {
+   "nr": "11",
+   "aussage": "Wie stark Mundpropaganda im Vergleich wirkt (Ursprung einer Mythenzahl): Bei einem sozialen Netzwerk lag die Langfrist-Elastizität der Neuanmeldungen auf Einladungen bei 0,53, auf Events bei 0,026, auf Medienberichte bei 0,017, also rund 20- bzw. 30-mal höher. Einladungen wirkten etwa drei Wochen, Events drei bis sieben Tage. Wert einer Einladung: etwa 75 Cent pro Jahr (Obergrenze).",
+   "beleg": "Trusov, M., Bucklin, R. E. & Pauwels, K. (2009): Effects of Word-of-Mouth Versus Traditional Marketing: Findings from an Internet Social Networking Site. Journal of Marketing 73(5), 90–102. Working Paper vom 24.04.2008 (CORE) · MFK-Studiendatenbank",
+   "links": [
+    {
+     "text": "Working Paper vom 24.04.2008 (CORE)",
+     "url": "https://core.ac.uk/download/67674082.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Working Paper geprüft, nicht an der Endfassung. Tagesdaten eines anonymen Netzwerks, Februar bis Oktober 2005 (VAR-Modell). Ein Fall, in dem Einladungen der Kern des Produkts sind. Der oft zitierte „Faktor 20“ gilt für diesen Fall und für relative Elastizitäten, nicht für Marken allgemein. Die verbreitete Zahl „0,83 $ pro Empfehlung“ fanden wir im Working Paper nicht."
+  },
+  {
+   "nr": "12",
+   "aussage": "Nicht die Fans, die Lauwarmen: Im großen Feldtest einer US-Restaurantkette brachte die von der Firma angestoßene Mundpropaganda weniger loyaler Kunden mehr Umsatz als die der treuesten, und zwar vor allem zwischen Bekannten, nicht zwischen engen Freunden.",
+   "beleg": "Godes, D. & Mayzlin, D. (2009): Firm-Created Word-of-Mouth Communication: Evidence from a Field Test. Marketing Science 28(4), 721–739. Abstract (IDEAS)",
+   "links": [
+    {
+     "text": "Abstract (IDEAS)",
+     "url": "https://ideas.repec.org/a/inm/ormksc/v28y2009i4p721-739.html"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Nur das Abstract geprüft (dort: „a national firm“, Branche nicht genannt). Die Restaurantkette ist nicht bestätigt, im Skript „ein US-Unternehmen“ sagen. Produkt mit geringer Bekanntheit. Passt zu #8 (lose Kontakte)."
+  },
+  {
+   "nr": "13",
+   "aussage": "Wie viele Käufe auf Gespräche zurückgehen sollen: Im Schnitt 19 % der Käufe seien Gesprächen über die Marke zuzuschreiben (10 % offline, 9 % online).",
+   "beleg": "Fay, B., Keller, E. & Larkin, R. (2019), Journal of Advertising Research 59(4), über MFK-Studiendatenbank und F44",
+   "links": [],
+   "stufe": "5",
+   "anmerkung": "Bereits in F44 verwendet. Alle Autoren arbeiteten beim Anbieter von Gesprächsmessung (Engagement Labs). Modellwerte, keine Absatzdaten. Höchstens als „laut einem Anbieter“."
+  },
+  {
+   "nr": "14",
+   "aussage": "Das meistzitierte Vertrauens-Argument: 83 % der Online-Befragten vertrauen Empfehlungen von Bekannten voll oder eher, 66 % Verbrauchermeinungen im Netz, 46 % Anzeigen in sozialen Netzwerken.",
+   "beleg": "Nielsen: Global Trust in Advertising 2015, über MFK-Studiendatenbank. Nielsen",
+   "links": [
+    {
+     "text": "Nielsen",
+     "url": "https://www.nielsen.com/insights/2015/global-trust-in-advertising-2015-2/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Über die Studiendatenbank (dort geprüft), hier nicht erneut abgerufen. Über 30.000 Online-Befragte, 60 Länder, Februar/März 2015. Misst geäußertes Vertrauen, nicht Kaufwirkung. Ältere Wellen kursieren mit anderen Werten."
+  },
+  {
+   "nr": "15",
+   "aussage": "Online-Mundpropaganda wirkt schwächer als gedacht: mittlere Korrelation zwischen eWOM und Absatz r = 0,091 (96 Studien).",
+   "beleg": "Babić Rosario, A. et al. (2016), Journal of Marketing Research 53(3), über MFK-Studiendatenbank und F34",
+   "links": [],
+   "stufe": "2",
+   "anmerkung": "Bereits F34. Nur als Kontrast nennen: Persönliche Empfehlung im Programm (#1–#7) ist etwas anderes als Sterne im Netz."
+  },
+  {
+   "nr": "16",
+   "aussage": "Rechtliche Grenze im Versicherungsvertrieb: Versicherer und Vermittler dürfen Versicherungsnehmern keine Sondervergütungen gewähren. Ausgenommen sind geringwertige Belohnungen oder Geschenke zur Anbahnung oder zum Abschluss bis 15 € pro Versicherungsverhältnis und Kalenderjahr.",
+   "beleg": "§ 48b VAG (gesetze-im-internet.de)",
+   "links": [
+    {
+     "text": "§ 48b VAG (gesetze-im-internet.de)",
+     "url": "https://www.gesetze-im-internet.de/vag_2016/__48b.html"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Gesetzestext geprüft. Ob und wie eine Werberprämie für Bestandskunden, die Dritte werben, darunter fällt, ist eine Auslegungsfrage (Tippgeber-Konstellation) und nicht geprüft. Im Skript nur: „Bei Versicherungen gibt es dafür enge gesetzliche Grenzen.“ Für Banken und Telekommunikation gibt es keine vergleichbare Sonderregel (nicht vollständig geprüft)."
+  },
+  {
+   "nr": "17",
+   "aussage": "Hintergrund, warum Menschen empfehlen: Eine Übersicht nennt sechs Treiber des Weitererzählens: Selbstdarstellung, Verfügbarkeit im Kopf, Gefühlsregulation, Informationssuche, soziale Bindung und Überzeugen anderer.",
+   "beleg": "Berger, J. (2025): What Gets Shared, and Why? Interpersonal Communication and Word of Mouth. Annual Review of Psychology 76. Manuskript (Wharton)",
+   "links": [
+    {
+     "text": "Manuskript (Wharton)",
+     "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/WOM-Annual-Rev-of-Psych.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Manuskript geprüft. Übersichtsarbeit, keine eigene Messung. Erklärt #9 und #10: Empfehlen ist auch Selbstdarstellung, eine sichtbare Prämie kann das stören. Die ältere Übersicht Berger (2014, Journal of Consumer Psychology) wurde nicht geprüft."
+  }
+ ]
+}
