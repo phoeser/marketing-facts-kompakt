@@ -1,0 +1,251 @@
+{
+ "nummer": 80,
+ "thema": "Ist Fernsehen tot? Lineares TV, Streaming und Connected TV im Vergleich",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Lineares TV schrumpft, aber von hohem Niveau: 2025 sahen die Deutschen ab 3 Jahren im Schnitt 158 Minuten pro Tag linear fern (2024: 171, −7,7 %). Bei den 14- bis 49-Jährigen 67 Minuten (2024: 79). Das AGF-gemessene Videostreaming kam auf 8 Minuten (2024: 6).",
+   "beleg": "AGF, Pressemitteilung Video-Jahresbilanz 2025, 08.01.2026 (PDF)",
+   "links": [
+    {
+     "text": "AGF, Pressemitteilung Video-Jahresbilanz 2025, 08.01.2026 (PDF)",
+     "url": "https://www.agf.de/fileadmin/agf/service/Pressemitteilungen/2026/260108_PM_Jahresbilanz/260108_AGF_PM_Video_Jahresbilanz_2025_final.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. AGF SCOPE 1.14, Marktstandard Bewegtbild, Durchschnitt über alle (auch Nichtseher). Achtung: Die 8 Streaming-Minuten umfassen nur Angebote, die sich von der AGF messen lassen (Mediatheken, Sender-Plattformen, seit 01.11.2025 Prime Video). Netflix und YouTube sind dort nicht vollständig enthalten. Nicht als „Streaming insgesamt“ zitieren."
+  },
+  {
+   "nr": "2",
+   "aussage": "Tagesreichweite: Im Schnitt erreichte lineares TV täglich 55,5 % der Bevölkerung ab 3 Jahren, 43,8 Mio. Menschen (mindestens 1 Minute am Stück). Rund 36 % der linearen Nutzung entfielen auf Informationsformate.",
+   "beleg": "wie #1",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft."
+  },
+  {
+   "nr": "3",
+   "aussage": "Die großen Abende sind weiter linear: Meistgesehene Sendung 2025 war das Frauen-EM-Spiel Deutschland–Spanien (23.07., Das Erste) mit 14,57 Mio. Zuschauern (57,0 % Marktanteil), bei 14–49 sogar 68,2 %. Zwei „Tatort“-Folgen kamen auf 12,5 und 12,2 Mio.",
+   "beleg": "wie #1",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. Deutsche WM-Reichweiten 2026 stehen in F44 #20, nicht doppeln."
+  },
+  {
+   "nr": "4",
+   "aussage": "Streaming-Reichweiten nach Anbietern (AGF): durchschnittliche tägliche Nettoreichweite 2025: ARD 3,49 Mio., Amazon 2,85 Mio., ZDF-Verbund 2,48 Mio., RTL Deutschland 2,17 Mio., Joyn 1,14 Mio.",
+   "beleg": "wie #1",
+   "links": [],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. Prime Video ist erst seit 01.11.2025 im AGF-Ausweis (Server-to-Server-Messung), der Amazon-Wert deckt also nicht das ganze Jahr ab. Netflix und YouTube fehlen in dieser Liste. Streaming-Daten laut AGF teils noch nicht konsolidiert."
+  },
+  {
+   "nr": "5",
+   "aussage": "Was auf dem Fernseher läuft (Smart-Meter): Im Juni 2026 lag die TV-Nutzung gesamt bei 152 Minuten pro Tag. Gemessen wurden zusätzlich Netflix 7 Minuten, YouTube 6 Minuten, Disney+ 2 Minuten.",
+   "beleg": "AGF Smart Meter Report Juni 2026 (PDF), 10.07.2026",
+   "links": [
+    {
+     "text": "AGF Smart Meter Report Juni 2026 (PDF)",
+     "url": "https://www.agf.de/fileadmin/agf/daten/downloads/Smart_Meter_Report/2026/260710_Smart_Meter_Report_Juni_2026.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. Passive Router-Messung in Haushalten des AGF-Panels (4.080 Router, 3.760 berichtend, Rest imputiert). Ob die Plattformminuten in „TV gesamt“ enthalten sind, geht aus dem Report nicht eindeutig hervor. Deshalb keine Anteile ausrechnen, nur Minuten nebeneinanderstellen. Juni ist ein Sommermonat."
+  },
+  {
+   "nr": "6",
+   "aussage": "Wer überhaupt streamt (Befragung): In den letzten vier Wochen nutzten 75,6 % der Befragten ab 14 Video-on-Demand-Plattformen, 61,0 % YouTube, 44,7 % Online-Angebote der Sender, 37,5 % Netflix und 28,8 % Prime Video (Herbstwelle 2025).",
+   "beleg": "AGF Plattformstudie 2025-II, Pressemitteilung 21.01.2026 (PDF)",
+   "links": [
+    {
+     "text": "AGF Plattformstudie 2025-II, Pressemitteilung 21.01.2026 (PDF)",
+     "url": "https://www.agf.de/fileadmin/agf/service/Pressemitteilungen/2026/260121_PM_Plattform/260121_PM_AGF_Plattformstudie_2025-II_docx.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Original geprüft. Kantar für AGF, n = 2.526 Interviews in TV-Haushalten, 14.07.–15.09.2025, mit Geräteprüfung. „Genutzt in vier Wochen“ ist Reichweite, nicht Zeit. Neben #1 zeigt das: Viele streamen, aber im Schnitt nur wenige Minuten pro Tag."
+  },
+  {
+   "nr": "7",
+   "aussage": "Bewegtbild insgesamt (öffentlich-rechtliche Studie): 199 Minuten Bewegtbild pro Tag (ab 14). Wöchentliche Reichweite: lineares Fernsehen 71 %, YouTube 47 %, Streamingdienste 46 %. Bei Jüngeren dominieren nicht-lineare Angebote.",
+   "beleg": "ZDF Medienforschung: ARD/ZDF-Medienstudie 2026",
+   "links": [
+    {
+     "text": "ZDF Medienforschung: ARD/ZDF-Medienstudie 2026",
+     "url": "https://www.zdf.de/zdfunternehmen/medienforschung-studien-122.html"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "An der Übersichtsseite geprüft, Vollstudie (ard-zdf-medienstudie.de) nicht. n = 2.462, deutschsprachige Bevölkerung ab 14. Aufteilung der Minuten linear/nicht-linear und Werte nach Alter fehlen auf der Seite, vor dem Skript in der Vollstudie nachlesen. Absender sind ARD und ZDF, also lineare Sender. Die frühere „ARD/ZDF-Onlinestudie“ heißt heute Medienstudie."
+  },
+  {
+   "nr": "8",
+   "aussage": "Wohin das Werbegeld geht: Netto-Werbeumsatz Fernsehen 2025 3,25 Mrd. € (−9,2 %), Instream-Video (Werbung in gestreamten Videos) 2,22 Mrd. € (+22,3 %). Bewegtbild gesamt 5,47 Mrd. € (+1,4 %). Prognose 2026: TV 3,12 Mrd. € (−4 %), Instream-Video 2,61 Mrd. € (+18 %). Rund 72 % des Instream-Volumens 2026 sollen auf Alphabet/YouTube, Amazon, ByteDance und Meta entfallen.",
+   "beleg": "VAUNET: Audio- und audiovisuelle Werbung in Deutschland 2025/2026 (PDF), Mai 2026",
+   "links": [
+    {
+     "text": "VAUNET: Audio- und audiovisuelle Werbung in Deutschland 2025/2026 (PDF)",
+     "url": "https://vau.net/wp-content/uploads/2026/05/VAUNET-Publikation_Audio-und-Audiovisuelle-Werbung-in-Deutschland-2025-2026.pdf"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Am Original geprüft. Basis ZAW-Nettozahlen plus VAUNET-Prognose. Instream-Werte 2023/24 wurden revidiert, ältere Vergleiche nicht übernehmen. VAUNET ist der Verband der Privatsender und -radios. „Instream-Video“ ist nicht gleich „CTV“, ein eigener CTV-Wert fehlt."
+  },
+  {
+   "nr": "9",
+   "aussage": "Netflix mit Werbung in Deutschland: „Basis-Abo mit Werbung“ seit 03.11.2022 für 4,99 € im Monat.",
+   "beleg": "Netflix, Ankündigung 02.11.2022",
+   "links": [
+    {
+     "text": "Netflix, Ankündigung 02.11.2022",
+     "url": "https://about.netflix.com/de/news/our-newest-plan-now-available-from-4-99-eur-a-month"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Werbeminuten pro Stunde nennt die Seite nicht. Heutigen Preis vor Sendung prüfen."
+  },
+  {
+   "nr": "10",
+   "aussage": "Netflix-Werbereichweite weltweit: „more than 250M global monthly active viewers“ im Werbe-Abo (Upfront, 13.05.2026, Vorwert 190 Mio.).",
+   "beleg": "Netflix Upfront 2026 · Vorwert laut Variety",
+   "links": [
+    {
+     "text": "Netflix Upfront 2026",
+     "url": "https://about.netflix.com/en/news/netflix-upfront-2026-get-closer"
+    },
+    {
+     "text": "Variety",
+     "url": "https://au.variety.com/2026/tv/news/netflix-claims-ad-tier-reaches-250-million-viewers-36559/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Upfront-Seite geprüft, Vorwert nur aus der Schlagzeile. „Monthly active viewers“ ist eine eigene Netflix-Metrik (Zuschauer, nicht Abos) und auf der Seite nicht definiert. Kein Deutschland-Wert."
+  },
+  {
+   "nr": "11",
+   "aussage": "Wie viele in Deutschland das Werbe-Abo haben: Rund 20 % der Netflix-Abos in Deutschland liefen 2024 im Werbe-Abo, bei Disney+ 14 %.",
+   "beleg": "W&V, 10.07.2024, Streaming-Studie von Simon-Kucher",
+   "links": [
+    {
+     "text": "W&V, 10.07.2024",
+     "url": "https://www.wuv.de/specials/screenforce-days-2024/netflix-kundschaft-fluechtet-in-die-werbeabos"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Nur aus zweiter Hand (W&V), Studie selbst nicht geprüft. Befragung einer Beratung, Methode unbekannt, Stand 2024. Höchstens als Größenordnung."
+  },
+  {
+   "nr": "12",
+   "aussage": "Prime Video mit Werbung und vor Gericht: Seit 05.02.2024 zeigt Prime Video in Deutschland Werbung, werbefrei kostet 2,99 € im Monat extra. Laut Amazon „einige wenige“ Spots, deutlich weniger als im linearen TV. Am 17.12.2025 entschied das LG München I auf Klage des vzbv, Amazon habe die Vertragsbedingungen nicht einseitig so ändern dürfen, die Ankündigungs-Mail sei irreführend gewesen. Nicht rechtskräftig.",
+   "beleg": "ifun.de zum Start · Bericht zum Urteil (Yahoo/Reuters-Meldung), 17.12.2025",
+   "links": [
+    {
+     "text": "ifun.de zum Start",
+     "url": "https://www.ifun.de/prime-video-mit-werbespots-startet-am-5-februar-in-deutschland-224799/"
+    },
+    {
+     "text": "Bericht zum Urteil (Yahoo/Reuters-Meldung), 17.12.2025",
+     "url": "https://www.yahoo.com/news/articles/amazon-not-allowed-impose-advertising-182524724.html"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Beide Berichte geprüft, Urteil und Aktenzeichen nicht. Prüfpunkt vor Sendung: Berufung eingelegt? Stand des Verfahrens? Nicht als „Amazon hat Kunden getäuscht“ formulieren, sondern als Gerichtsentscheidung, nicht rechtskräftig."
+  },
+  {
+   "nr": "13",
+   "aussage": "Was ein TV-Kontakt kostet, ein Beispiel: In einer vom ZDF-Werbefernsehen dokumentierten Kampagne (Mai 2025, 22 Spots, 148.000 € brutto) lag der Tausend-Kontakt-Preis bei Erwachsenen ab 14 bei 3,14 € (10-Sekunden-Spot) bzw. 9,43 € (30 Sekunden), bei Frauen ab 40 bei 5,27 € bzw. 15,80 €.",
+   "beleg": "ZDF Werbefernsehen: TV-Planungsbegriffe und Kennzahlen (PDF), Stand 15.07.2025",
+   "links": [
+    {
+     "text": "ZDF Werbefernsehen: TV-Planungsbegriffe und Kennzahlen (PDF)",
+     "url": "https://www.zdf-werbefernsehen.de/fileadmin/user_upload/zdfwerb/pdf/sonstiges/20250715_TV_Planungsbegriffe_Kennzahlen.pdf"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Am Original geprüft. Eine Kampagne eines Vermarkters, Bruttopreise, kein Marktdurchschnitt. Für Streaming/CTV fanden wir keinen belastbaren TKP für Deutschland. Der BVDW sagt nur qualitativ, CTV-Kampagnen seien netto „häufig teurer“ ([Big-Screen-Kompass](https://www.bvdw.org/wp-content/uploads/2026/03/Big-Screen-Kompass.pdf)). Preisvergleich im Skript deshalb nur so."
+  },
+  {
+   "nr": "14",
+   "aussage": "Wirkung, der große Datensatz (→ F32): Bei 288 US-Konsumgütermarken (2010–2014) liegt die Median-Elastizität von TV-Werbung bei 0,014, rund zwei Drittel der Schätzungen sind nicht von null verschieden. Der letzte investierte Dollar hat bei über 80 % der Marken einen negativen ROI, der tatsächliche Werbeplan ist nur bei etwa einem Drittel insgesamt profitabel.",
+   "beleg": "Shapiro, B. T., Hitsch, G. J. & Tuchman, A. E. (2021): TV Advertising Effectiveness and Profitability: Generalizable Results from 288 Brands. Econometrica 89(4), 1855–1879. Manuskript (UPenn)",
+   "links": [
+    {
+     "text": "Manuskript (UPenn)",
+     "url": "https://www.econ.upenn.edu/system/files/2021-02/Ad-Effects-Generalizable-Robust-Revision-3-Jan-29.pdf"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Am Manuskript geprüft. Quasi-experimentell über Grenzen von Fernsehmärkten. Bereits F32 #11, nur verweisen. „Marginal negativ“ heißt nicht „TV lohnt sich nicht“, sondern „viele Marken werben zu viel“."
+  },
+  {
+   "nr": "15",
+   "aussage": "Neue Messung mit Smart-TV-Daten: Sekundengenaue Sehdaten von 1,4 Mio. US-Smart-TV-Haushalten, verknüpft mit Bestellungen eines Lieferdienstes. Lineare TV-Spots wirken messbar, aber einfache Auswertungen überschätzen die Wirkung um rund 55 % (30-Tage-Elastizität 0,143 statt 0,222). Wörtlich: „TV faces the measurement problem even more so than digital media.“",
+   "beleg": "Hsieh, T.-Y., Du, R. Y. & Lu, S. (2026): Leveraging Large-Scale Granular Single-Source Data for TV Advertising: An Identification Strategy. Marketing Science 45(3). Bericht UT Austin · Verlag · MFK-Studiendatenbank",
+   "links": [
+    {
+     "text": "Bericht UT Austin",
+     "url": "https://news.mccombs.utexas.edu/research/do-tv-ads-work-ask-smart-tvs/"
+    },
+    {
+     "text": "Verlag",
+     "url": "https://pubsonline.informs.org/doi/fpi/10.1287/mksc.2023.0582"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "55 % und Datenbasis am Hochschulbericht geprüft, Elastizitäten (0,143/0,222) nur aus der Studiendatenbank. Eine Marke, eine Kategorie, nur lineares TV, November 2020 bis März 2021. Daten von LG Ad Solutions."
+  },
+  {
+   "nr": "16",
+   "aussage": "Kurzfristige Web-Spitzen täuschen: Regionaler Feldtest eines Online-Reiseportals. TV-Spots steigern Besuche und Buchungen sofort („instantaneous increase in online browsing and sales“), ein Teil davon wäre aber ohnehin später gekommen (zeitliche Verlagerung). Laut Studiendatenbank war der Effekt über die ganze Kampagne nicht signifikant.",
+   "beleg": "Lambrecht, A., Tucker, C. & Zhang, X. (2024): TV Advertising and Online Sales: A Case Study of Intertemporal Substitution Effects for an Online Travel Platform. Journal of Marketing Research 61(2). Abstract (LBS) · MFK-Studiendatenbank",
+   "links": [
+    {
+     "text": "Abstract (LBS)",
+     "url": "https://lbsresearch.london.edu/id/eprint/2886"
+    }
+   ],
+   "stufe": "1",
+   "anmerkung": "Abstract geprüft. Die Aussage „insgesamt nicht signifikant“ und die Eckdaten (11 von 126 Landkreisen, 15 Tage, 2015) nur aus der Studiendatenbank. Test- und Kontrollregionen, synthetisches Difference-in-Differences. Zeigt nicht, dass TV nicht wirkt, sondern dass Minuten-Attribution irreführt."
+  },
+  {
+   "nr": "17",
+   "aussage": "TV treibt Online: Bei 20 US-Marken (1.224 Spots) stiegen Website-Besuche und Online-Käufe in den Minuten nach einer Ausstrahlung. Spots mit Handlungsaufforderung trieben Traffic, informierende und emotionale Spots senkten Traffic, erhöhten aber Käufe.",
+   "beleg": "Liaukonyte, J., Teixeira, T. & Wilbur, K. C. (2015): Television Advertising and Online Shopping. Marketing Science (2015). Verlag · MFK-Studiendatenbank",
+   "links": [
+    {
+     "text": "Verlag",
+     "url": "https://pubsonline.informs.org/doi/fpi/10.1287/mksc.2014.0899"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Nur über die Studiendatenbank, hier nicht erneut am Original geprüft. Misst nur die Sofortreaktion von Menschen mit Zweitbildschirm. Gegenstück zu #16."
+  },
+  {
+   "nr": "18",
+   "aussage": "Die Vermarkter-Sicht, UK-Ökonometrie (→ F32): TV erzielte in Profit Ability 2 54,7 % des werbegetriebenen Gewinns bei 43,6 % der Investitionen (141 Marken, 1,8 Mrd. £).",
+   "beleg": "Thinkbox (2024): Profit Ability 2, über MFK-Studiendatenbank und F32 #13–#14. Thinkbox",
+   "links": [
+    {
+     "text": "Thinkbox",
+     "url": "https://www.thinkbox.tv/news-and-opinion/newsroom/profit-ability-2"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Interessent: Auftraggeber ist der Vermarkterverband des britischen Werbefernsehens, die rechnenden Agenturen verkaufen Ökonometrie. Methode der Langzeitschätzung nicht offen. Nur UK. Bereits F32, nur verweisen."
+  },
+  {
+   "nr": "19",
+   "aussage": "Die Vermarkter-Sicht, Medienvergleich: In einer Bewertung von Mediengattungen nach Belegen lag TV auf Platz 1, Radio auf 2, Online-Display am Ende. Werbungtreibende überschätzten Online-Video und Paid Social, unterschätzten außer TV alle klassischen Medien.",
+   "beleg": "Ebiquity: Re-evaluating Media, im Auftrag von Radiocentre. Radiocentre",
+   "links": [
+    {
+     "text": "Radiocentre",
+     "url": "https://www.radiocentre.org/research/re-evaluating-media/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft, Bericht selbst nicht. Erscheinungsjahr auf der Seite nicht genannt (laut Fachpresse 2018, nicht geprüft). Interessent: Radiocentre ist der Verband der britischen Privatradios. Scores nur in Grafiken. Expertenurteil über Literatur, keine eigene Wirkungsmessung."
+  }
+ ]
+}

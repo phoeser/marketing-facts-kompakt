@@ -7,6 +7,22 @@ if not _bos.path.exists(_BSRC):
     _r = urllib.request.Request("https://raw.githubusercontent.com/phoeser/marketing-facts-kompakt/main/_werkzeug/belege.json", headers={"User-Agent": "mfk-site-builder"})
     open(_BSRC, "wb").write(urllib.request.urlopen(_r, timeout=60).read())
 _BELEGE = _bjson.load(open(_BSRC, encoding="utf-8"))
+# Zusätzliche Belege je Folge: _werkzeug/belege/fNN.json (ersetzen gleichnamige Einträge aus belege.json)
+_BDIR = _bos.path.join(_bos.path.dirname(_bos.path.abspath(__file__)), "belege")
+try:
+    if not _bos.path.isdir(_BDIR):
+        _bos.makedirs(_BDIR, exist_ok=True)
+        _r = urllib.request.Request("https://api.github.com/repos/phoeser/marketing-facts-kompakt/contents/_werkzeug/belege", headers={"User-Agent": "mfk-site-builder"})
+        for _e in _bjson.load(urllib.request.urlopen(_r, timeout=60)):
+            if _e.get("name", "").endswith(".json") and _e.get("download_url"):
+                _r2 = urllib.request.Request(_e["download_url"], headers={"User-Agent": "mfk-site-builder"})
+                open(_bos.path.join(_BDIR, _e["name"]), "wb").write(urllib.request.urlopen(_r2, timeout=60).read())
+    for _n in sorted(_bos.listdir(_BDIR)):
+        if _n.endswith(".json"):
+            _d = _bjson.load(open(_bos.path.join(_BDIR, _n), encoding="utf-8"))
+            _BELEGE[str(_d["nummer"])] = _d
+except Exception as _err:
+    print("Hinweis: Zusatzbelege nicht geladen:", _err)
 
 STUFEN = {"1": "Feldexperiment mit Kontrollgruppe", "2": "Meta-Analyse oder Laborexperiment", "3": "Beobachtungsstudie oder Paneldaten",
           "4": "Fallsammlung, Essay oder Behördentext", "5": "Anbieter- oder Plattformzahl"}

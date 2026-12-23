@@ -1,0 +1,236 @@
+{
+ "nummer": 79,
+ "thema": "Sprachassistenten mit KI: Alexa+, Siri und Gemini als neue Suchmaschine",
+ "stand": "23.12.2026.",
+ "belege": [
+  {
+   "nr": "1",
+   "aussage": "Alexa+, Ankündigung: Amazon stellte Alexa+ am 26.02.2025 vor. Das System sei „model agnostic“ und nutze je Aufgabe das passende Modell, darunter Amazons eigene Nova-Modelle und Modelle von Anthropic.",
+   "beleg": "TechCrunch, 26.02.2025",
+   "links": [
+    {
+     "text": "TechCrunch, 26.02.2025",
+     "url": "https://techcrunch.com/2025/02/26/amazon-says-that-alexa-is-model-agnostic"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Herstellerangaben. Preis und US-Starttermin nennt dieser Artikel nicht. In den USA kostet Alexa+ ohne Prime 19,99 $ im Monat, mit Prime ist es inklusive (laut [TNW, 18.05.2026](https://thenextweb.com/news/amazon-alexa-podcasts-ai-generated-episodes))."
+  },
+  {
+   "nr": "2",
+   "aussage": "Alexa+ in Deutschland: Offizieller Start am 07.05.2026 als Early Access mit Einladung (Anmeldung über amazon.de/neuealexa). Preis 22,99 € im Monat, mit Prime kostenlos, im Early Access ganz kostenlos. Läuft auf fast allen Echo-Geräten außer einigen der ersten Generation.",
+   "beleg": "mobiFlip, 07.05.2026",
+   "links": [
+    {
+     "text": "mobiFlip, 07.05.2026",
+     "url": "https://www.mobiflip.de/amazon-alexa-plus-deutschland/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Angaben laut Amazon Deutschland an die Redaktion, keine Amazon-Pressemitteilung geprüft. Prüfpunkt vor Sendung: Ist Alexa+ in Deutschland noch Early Access oder allgemein verfügbar? Nutzerzahlen für Deutschland nennt Amazon nicht."
+  },
+  {
+   "nr": "3",
+   "aussage": "Woher Alexa+ Antworten holt (USA): Amazon hat Lizenzverträge mit mehr als 200 Nachrichtenorganisationen geschlossen, darunter AP, Reuters, Washington Post, Time, Forbes, Business Insider, Politico, USA Today, Condé Nast, Hearst und Vox Media sowie über 200 US-Lokalzeitungen. Daraus sollen personalisierte KI-Nachrichtenbriefings entstehen.",
+   "beleg": "TNW, 18.05.2026",
+   "links": [
+    {
+     "text": "TNW, 18.05.2026",
+     "url": "https://thenextweb.com/news/amazon-alexa-podcasts-ai-generated-episodes"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft, Amazon-Originalmitteilung nicht. Gilt für die USA. Ob es solche Verträge mit deutschen Verlagen gibt, haben wir nicht gefunden. Wichtig für die These „Sprach-KI wählt Quellen“: Bei Alexa+ ist ein Teil der Quellen vertraglich lizenziert, nicht frei gesucht."
+  },
+  {
+   "nr": "4",
+   "aussage": "Vorsicht Namensfalle: „Alexa for Shopping“ ist der im Mai 2026 umbenannte Shopping-Assistent Rufus. Amazon meldet für Q3 2026 „more than 400 million customers“ in den letzten zwölf Monaten (Ende Juli: 350 Mio.). Nutzer gäben 50 % mehr aus als Nicht-Nutzer.",
+   "beleg": "Modern Retail, 29.10.2026 (Telefonkonferenz zu den Q3-Zahlen)",
+   "links": [
+    {
+     "text": "Modern Retail, 29.10.2026",
+     "url": "https://www.modernretail.co/operations/amazon-says-more-than-400m-customers-have-used-alexa-for-shopping-in-the-last-12-months/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Ob das per Sprache oder per Text geschieht, sagt die Quelle nicht. Die 400 Mio. sind deshalb kein Beleg für Voice-Commerce. Die „50 % mehr“ sind eine Korrelation: Vielkäufer nutzen eher Shopping-Hilfen. Bereits F33 (Rufus), F59 (ungeprüft)."
+  },
+  {
+   "nr": "5",
+   "aussage": "Siri mit Gemini, Ankündigung: Google-Cloud-Chef Thomas Kurian sagte auf der Cloud Next am 22.04.2026, Googles Modelle würden „future Apple Intelligence features including a more personalized Siri coming later this year“ antreiben.",
+   "beleg": "MacRumors, 22.04.2026",
+   "links": [
+    {
+     "text": "MacRumors, 22.04.2026",
+     "url": "https://www.macrumors.com/2026/04/22/google-gemini-powered-siri-2026"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Aussage von Google, keine gemeinsame Erklärung mit Apple auf der Seite. Laut MacRumors hatte Apple ein Frühjahrsziel verfehlt."
+  },
+  {
+   "nr": "6",
+   "aussage": "Siri AI ist da, aber nicht in Deutschland auf dem iPhone: Apple veröffentlichte im September 2026 die neue „Siri AI“, laut Berichten auf Basis von Gemini-Modellen (teils auf dem Gerät, teils in Apples Private Cloud Compute). Apple: „Siri AI wird in der EU unter iOS, iPadOS und watchOS zunächst nicht verfügbar sein.“ Auf Mac und Vision Pro in der EU nur mit unterstützter Sprache, zunächst nur Englisch.",
+   "beleg": "The Decoder, 15.09.2026 · Notebookcheck, 15.09.2026 (zitiert Apple Newsroom)",
+   "links": [
+    {
+     "text": "The Decoder, 15.09.2026",
+     "url": "https://the-decoder.com/apple-brings-a-fully-revamped-siri-built-on-googles-gemini-but-not-to-the-eu/"
+    },
+    {
+     "text": "Notebookcheck, 15.09.2026",
+     "url": "https://www.notebookcheck.com/Apple-Siri-AI-In-Deutschland-nur-auf-dem-Mac-und-auf-Englisch.1399697.0.html"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Beide Artikel geprüft, Apple-Newsroom selbst nicht. Prüfpunkt: Apple-Originalmitteilung zur EU-Ausnahme lesen und den Gemini-Bezug dort bestätigen."
+  },
+  {
+   "nr": "7",
+   "aussage": "Deutsch fehlt weiter: Mit iOS 27.2 (26.10.2026) kamen Französisch, Japanisch, Koreanisch, Portugiesisch und Spanisch dazu, bis Jahresende sollen Chinesisch (traditionell), Norwegisch, Türkisch und Vietnamesisch folgen. Deutsch ist nicht dabei. Apple begründet die EU-Verzögerung laut Bericht mit dem Digital Markets Act: „Apple is working constructively with the EU in an attempt to find a path forward.“",
+   "beleg": "TNW, 27.10.2026",
+   "links": [
+    {
+     "text": "TNW, 27.10.2026",
+     "url": "https://thenextweb.com/news/ios-27-2-siri-ai-memory-languages-excluded-apps-eu"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Das DMA-Argument ist Apples Darstellung, keine Feststellung der EU. Im Skript als „laut Apple“ formulieren."
+  },
+  {
+   "nr": "8",
+   "aussage": "Gemini ersetzt den Google Assistant auf dem Handy: Seit Anfang September 2026 stellt Google den Assistant auf Smartphones ab, laut Google-Support können Nutzer „no longer“ zurückwechseln, auch nicht auf Tablets, Uhren, Kopfhörern und Android Auto. In den USA und Europa war der Assistant auf allen geprüften Geräten weg. Auf Nest- und Google-Home-Lautsprechern gab es zum Artikelzeitpunkt noch keine Änderung.",
+   "beleg": "9to5Google, 28.09.2026",
+   "links": [
+    {
+     "text": "9to5Google, 28.09.2026",
+     "url": "https://www.9to5google.com/2026/09/28/google-assistant-gemini-android/"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft, Google-Ankündigung vom August nicht im Original. Damit ist Gemini auf Android-Handys in Deutschland der Standard-Sprachassistent. Für Smart Speaker (Gemini for Home) Stand bis Sendung prüfen."
+  },
+  {
+   "nr": "9",
+   "aussage": "Der 50-%-Mythos, Ursprung: Andrew Ng, damals Chefwissenschaftler bei Baidu, sagte 2014: „In five years, we think 50 percent of queries will be on speech or images.“ Damals kamen laut Ng etwa eine von zehn Baidu-Anfragen per Sprache.",
+   "beleg": "VentureBeat, 20.09.2014",
+   "links": [
+    {
+     "text": "VentureBeat, 20.09.2014",
+     "url": "https://venturebeat.com/business/ai-expert-predicts-half-of-web-searches-will-soon-be-speech-and-images"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "An der Seite geprüft. Die Prognose galt für Baidu/China und umfasste Sprache und Bilder, nicht nur Sprache. Bekannt wurde sie über ein Fast-Company-Interview (nicht geprüft) und Mary Meekers Internet Trends Report."
+  },
+  {
+   "nr": "10",
+   "aussage": "comScore hat es nie gesagt: Die verbreitete Version „comScore: 50 % aller Suchen per Sprache bis 2020“ lässt sich nicht belegen. SISTRIX: Die comScore-Studie „The Future of Voice“ erwähnt keine 50-%-Zahl. Brodie Clark: „Comscore never released the infamous ‚Voice Search will be 50% by 2020‘ statistic. It never existed!“",
+   "beleg": "SISTRIX, J. Beus, 26.11.2019 (aktualisiert 27.04.2020) · Brodie Clark, 17.01.2020",
+   "links": [
+    {
+     "text": "SISTRIX, J. Beus, 26.11.2019 (aktualisiert 27.04.2020)",
+     "url": "https://www.sistrix.com/?p=63230"
+    },
+    {
+     "text": "Brodie Clark, 17.01.2020",
+     "url": "https://brodieclark.com/?p=7200"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Beide Seiten geprüft, die comScore-Studie selbst nicht. Briefing-Prüfauftrag erfüllt: Die comScore-Zuschreibung ist falsch, die Zahl stammt von Ng (#9)."
+  },
+  {
+   "nr": "11",
+   "aussage": "Weitere Mythenzahlen: Sundar Pichais „20 % der mobilen US-Suchen sind Sprachsuchen“ (2016) schloss laut SISTRIX Gerätebefehle wie „Ruf X an“ ein. Gartners „30 % der Browser-Sitzungen ohne Bildschirm bis 2020“ ging auf einen Google-Artikel zurück, der solche Prozente nicht enthielt.",
+   "beleg": "SISTRIX",
+   "links": [
+    {
+     "text": "SISTRIX",
+     "url": "https://www.sistrix.com/?p=63230"
+    }
+   ],
+   "stufe": "4",
+   "anmerkung": "Aus zweiter Hand (SISTRIX), Originale nicht geprüft. Nur als „auch andere Zahlen bröckeln“ verwenden."
+  },
+  {
+   "nr": "12",
+   "aussage": "Die Messung danach: SISTRIX befragte per Google Surveys im Dezember 2017 (26.720 Antworten) und November 2019 (7.620 Antworten) Menschen in Deutschland, Spanien, Großbritannien und den USA. Fazit: Die Nutzung der Sprachsuche „doesn't seem to have grown significantly“.",
+   "beleg": "SISTRIX",
+   "links": [
+    {
+     "text": "SISTRIX",
+     "url": "https://www.sistrix.com/?p=63230"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "Geprüft, Einzelwerte nur im Diagramm (nicht abgelesen). Befragung, keine Logdaten. Anbieter verkauft SEO-Software, hat aber kein Interesse an kleinen Voice-Zahlen."
+  },
+  {
+   "nr": "13",
+   "aussage": "Deutschland heute, Nutzung: 53 % der Deutschen ab 16 nutzen Sprachassistenten zumindest ab und zu. Von ihnen nutzen 89 % sie für Musik, Hörbücher oder Radio, 75 % zum Telefonieren und 75 % für Smart-Home-Steuerung. 59 % für Suchanfragen oder Recherche, 37 % für das Wetter.",
+   "beleg": "Bitkom, Pressemitteilung 29.11.2024",
+   "links": [
+    {
+     "text": "Bitkom, Pressemitteilung 29.11.2024",
+     "url": "https://www.bitkom.org/Presse/Presseinformation/Musik-Anrufe-Smart-Home-Sprachsteuerung"
+    }
+   ],
+   "stufe": "3",
+   "anmerkung": "An der Seite geprüft. Telefonbefragung von Bitkom Research, n = 1.205, KW 13–19 2024, repräsentativ. Selbstauskunft „ab und zu“. Einkaufen per Sprache wird nicht abgefragt. Die Werte gelten vor Alexa+ und Siri AI. Bitkom ist der Digitalverband (Interesse an „Digitalisierung wächst“)."
+  },
+  {
+   "nr": "14",
+   "aussage": "Voice-Commerce, die Prognose: OC&C sagte im März 2018 voraus, Voice Shopping in den USA und Großbritannien wachse von rund 2 Mrd. $ auf „$40 billion-plus“ bis 2022. Damals hatten 13 % der US- und 10 % der UK-Haushalte einen Smart Speaker.",
+   "beleg": "TechCrunch, 02.03.2018 (zitiert OC&C Strategy Consultants)",
+   "links": [
+    {
+     "text": "TechCrunch, 02.03.2018",
+     "url": "https://techcrunch.com/2018/03/02/voice-shopping-estimated-to-hit-40-billion-across-u-s-and-u-k-by-2022"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft, OC&C-Bericht selbst nicht. Beratungsprognose. Eine spätere Bestätigung, dass die 40 Mrd. $ 2022 erreicht wurden, fanden wir nicht."
+  },
+  {
+   "nr": "15",
+   "aussage": "Voice-Commerce, die Realität 2018: Nur rund 2 % der Besitzer der etwa 50 Mio. Alexa-Geräte hatten 2018 bis August per Sprache eingekauft, von ihnen kauften rund 90 % kein zweites Mal per Sprache. Amazon widersprach: „We do not agree with the numbers represented in the article.“",
+   "beleg": "Retail Dive, 08.08.2018, Bericht über The Information (zwei Insider)",
+   "links": [
+    {
+     "text": "Retail Dive, 08.08.2018",
+     "url": "https://www.retaildive.com/news/the-information-only-2-of-alexa-users-reportedly-purchase-off-the-devices/529608"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "Geprüft an Retail Dive, das Originalstück von The Information (Paywall) nicht. Interne Zahlen aus anonymen Quellen, von Amazon bestritten. Trotzdem die einzige harte Gegenzahl zur Prognose. Im Skript beide Seiten nennen."
+  },
+  {
+   "nr": "16",
+   "aussage": "Wie Sprachantworten Quellen wählten (vor der KI-Ära): Bei 10.000 Google-Home-Antworten stammten 40,7 % aus einem Featured Snippet (bezogen auf Antworten mit Quelle, rund 70 %). Eine Antwort war im Schnitt 29 Wörter lang, auf etwa Lesestufe der 9. Klasse.",
+   "beleg": "B. Dean, Backlinko Voice Search Study, 28.02.2018",
+   "links": [
+    {
+     "text": "Backlinko Voice Search Study, 28.02.2018",
+     "url": "https://backlinko.com/voice-search-seo-study"
+    }
+   ],
+   "stufe": "5",
+   "anmerkung": "An der Seite geprüft. Korrelationen, englisch, 2018, Backlinko gehört heute Semrush. Kernpunkt für die Folge: Sprache liefert eine Antwort, nicht zehn Links. Ob Alexa+, Siri AI und Gemini ähnlich auswählen, ist nicht gemessen."
+  },
+  {
+   "nr": "17",
+   "aussage": "Reihenfolge entscheidet beim Hören: In sechs Experimenten mit über 1.000 Teilnehmenden veränderte die Reihenfolge, in der ein Sprachassistent Produkte vorliest, die Wahl. Wird eine starke Marke zuerst genannt, konzentrieren sich die Entscheidungen auf die ersten Angebote. Kommt eine schwache Marke zuerst, entsteht eine zweigipflige Verteilung. Die Muster weichen deutlich vom visuellen Onlineshop ab.",
+   "beleg": "Halbauer, I., Jacob, S. & Klarmann, M. (2022): Brand presentation order in voice shopping: Understanding the effects of sequential product presentation. Journal of Retailing 98(4), 759–778. Abstract (IDEAS)",
+   "links": [
+    {
+     "text": "Abstract (IDEAS)",
+     "url": "https://ideas.repec.org/a/eee/jouret/v98y2022i4p759-778.html"
+    }
+   ],
+   "stufe": "2",
+   "anmerkung": "Nur Abstract geprüft, Effektgrößen nicht übernommen. Laborexperimente mit vorgelesenen Angebotslisten, keine echten Assistenten. Stärkster begutachteter Beleg dafür, dass die Position in einer Sprachantwort mehr zählt als auf dem Bildschirm."
+  }
+ ]
+}
